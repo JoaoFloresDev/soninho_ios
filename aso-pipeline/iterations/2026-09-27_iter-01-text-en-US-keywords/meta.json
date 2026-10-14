@@ -2,7 +2,7 @@
   "iter_id": "2026-09-27_iter-01-text-en-US-keywords",
   "type": "text",
   "locale": "en-US",
-  "status": "staged",
+  "status": "live",
   "started_at": "2026-09-27",
   "planned_close_at": "2026-10-25",
   "actual_closed_at": null,
@@ -58,7 +58,7 @@
     "go_no_go_threshold": "installs 4 stores média 14d ≥ 2,3/dia no D28. Abaixo: próxima alavanca é conversão (CPP-1/2) + ratings, não texto."
   },
   "research_done": true,
-  "deployed": false,
+  "deployed": true,
   "deploy_commit": null,
   "results": {
     "baseline": {
@@ -305,7 +305,7 @@
     "MX"
   ],
   "deploy_timestamp": "2026-09-28T23:36:26Z",
-  "live_at": null,
+  "live_at": "2026-10-02",
   "measurement_note": "Sinal atribuível = RANK por termo (Astro, por store). Efeito em downloads é CONJUNTO com os prints novos (39 idiomas), paywall/assinaturas e prompt nativo de review da 1.4.0 — não é separável do texto; e o tráfego está abaixo do piso de 100 installs 1*/30d em todos os países-alvo, então nenhum veredito de installs é legível. João aceitou isso explicitamente em 28/09.",
   "deploy": {
     "at": "2026-09-28T23:36:26Z",
@@ -444,5 +444,6 @@
       "empty_slot_value": "sem tráfego suficiente — slot fica vazio (nunca chutar um locale)"
     },
     "covered_by": "2026-09-28_iter-02-text-fr-FR-keywords (fr-FR alvo, de-DE controle sem mudança)"
-  }
+  },
+  "live_at_source": "versão portadora 1.4.0 READY_FOR_SALE (iTunes currentVersionReleaseDate 2026-10-02T00:12Z); keywords/name/subtitle da 1.4.0 conferidas na ASC em 2026-10-14 = proposed/ (de-DE é controle, texto intocado)"
 }

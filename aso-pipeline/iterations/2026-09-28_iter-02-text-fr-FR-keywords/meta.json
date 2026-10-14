@@ -145,14 +145,14 @@
   },
   "approach": "single-variable (keywords fr-FR) com controle interno (de-DE sem mudança)",
   "approach_rationale": "Rating-first: 0 ratings em fr/de (1 no app, br). Iteração conservadora: 2 apostas novas no fr-FR, nada com ranking sai, name/subtitle intocados (todo volume astro-only → regra 10 do composer não sobe token pra campo de peso maior). de-DE: os 10 tokens estão no mapa de proteção e sobram 4 chars sem token honesto ≤3 letras. Volume sem search terms do ASC nem Apple Ads → pop não confiável; métrica atribuível = rank por termo.",
-  "status": "staged",
+  "status": "live",
   "carrier_version": {
     "version": "1.4.0",
     "id": "64ed2a05-d40f-4e2d-b8c4-77cf5db9bc6e",
     "state": "PREPARE_FOR_SUBMISSION"
   },
   "carrier_note": "A 1.4.0 também carrega prints novos em 39 locales e o texto da iter-01 (en-US/pt-BR/es-ES/es-MX): efeito em downloads é conjunto; o sinal do texto é o rank por termo, e o DE (sem texto novo) é o controle dos prints.",
-  "live_at": null,
+  "live_at": "2026-10-02",
   "quarantine_override": {
     "by": "João",
     "reason": "Pediu explicitamente em 28/09: só keywords, sem título/subtítulo; aceita que o efeito não é mensurável (tráfego abaixo do piso, entra junto com prints/paywall da 1.4.0)",
@@ -531,7 +531,7 @@
     "research/discovery_fr_de_summary_2026-09-28.txt",
     "metrics/2026-09-28_baseline.csv"
   ],
-  "deployed": false,
+  "deployed": true,
   "deploy_commit": null,
   "metrics": {
     "d00_baseline": null,
@@ -644,5 +644,6 @@
       ],
       "note": "appInfo 1dc33c78 agora devolve estado READY_FOR_DISTRIBUTION (antes READY_FOR_SALE) — só rótulo da API, dados iguais"
     }
-  }
+  },
+  "live_at_source": "versão portadora 1.4.0 READY_FOR_SALE (iTunes currentVersionReleaseDate 2026-10-02T00:12Z); keywords/name/subtitle da 1.4.0 conferidas na ASC em 2026-10-14 = proposed/ (de-DE é controle, texto intocado)"
 }
