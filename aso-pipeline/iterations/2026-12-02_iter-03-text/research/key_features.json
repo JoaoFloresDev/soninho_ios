@@ -1,0 +1,920 @@
+{
+ "app": "Sunrise Alarm Clock: Wake Up (soninho) - App Store 6758740138",
+ "store_build": "1.4.0 (build 14) = tag release/1.4.0-b14 = 427cf30 (HEAD of fix/wake-experience 3305099 is NOT in the store)",
+ "generated": "2026-12-02 (aso-fit-checker, iter-03)",
+ "features": [
+  {
+   "id": "wake_missions",
+   "name": "Wake-up missions to turn the alarm off - math is free; shake, typing and memory are Sunrise Premium; easy/medium/hard; snooze also passes the mission",
+   "in_prints_1_3": true,
+   "prints": "live control print 1 (ringing screen + math '24 + 17', 'WAKE UP. / STAY UP.'), print 5 (mission picker); PPO-02 (running, 75% traffic) T1/T2 print 3, T3 print 1",
+   "reachable": true,
+   "chain": "SoninhoApp -> AlarmRingingView -> MathMissionView (Presentation/SmartAlarm/Components/MathMissionView.swift:13) | Shake/Typing/MemoryMissionView (:13/:14/:13); picker: SoninhoApp -> MainTabView -> SmartAlarmView -> AlarmEditSheet -> WakeUpSettingsSection (Presentation/SmartAlarm/Components/WakeUpSettingsSection.swift:13)",
+   "claim_limits": "say math is free and shake/typing/memory are Premium (WakeMissionModel.swift:46-51); 4 missions, not '10+'; no photo/QR/squat missions",
+   "terms": {
+    "en": [
+     "mission",
+     "challenge",
+     "\\bmath"
+    ],
+    "pt": [
+     "miss(ão|ões|ao|oes)",
+     "desafio",
+     "matem[aá]tic",
+     "\\bconta\\b"
+    ],
+    "es": [
+     "misi(ón|ones|on)",
+     "\\breto",
+     "desaf[ií]o",
+     "matem[aá]tic"
+    ],
+    "de": [
+     "mission",
+     "aufgabe",
+     "mathe",
+     "rätsel",
+     "herausforderung"
+    ],
+    "fr": [
+     "mission",
+     "d[ée]fi",
+     "calcul",
+     "\\bmaths?\\b"
+    ],
+    "it": [
+     "mission[ei]",
+     "sfid[ae]",
+     "matematic",
+     "calcol"
+    ],
+    "nl": [
+     "missie",
+     "uitdaging",
+     "rekensom",
+     "wiskunde"
+    ],
+    "ca": [
+     "missi(ó|ons)",
+     "repte",
+     "matemàtic",
+     "càlcul"
+    ],
+    "cs": [
+     "mise",
+     "úkol",
+     "výzv",
+     "příklad",
+     "matematick"
+    ],
+    "da": [
+     "mission",
+     "opgave",
+     "udfordring",
+     "regnestykke",
+     "matematik"
+    ],
+    "fi": [
+     "tehtäv",
+     "haaste",
+     "lasku",
+     "matematii"
+    ],
+    "hr": [
+     "misij",
+     "izazov",
+     "zadat",
+     "matemati",
+     "račun"
+    ],
+    "hu": [
+     "küldetés",
+     "kihívás",
+     "feladat",
+     "matek",
+     "matematik",
+     "számol"
+    ],
+    "id": [
+     "\\bmisi\\b",
+     "tantangan",
+     "matematika",
+     "hitung"
+    ],
+    "ms": [
+     "\\bmisi\\b",
+     "cabaran",
+     "matematik",
+     "kira"
+    ],
+    "no": [
+     "oppdrag",
+     "utfordring",
+     "regnestykke",
+     "matte"
+    ],
+    "pl": [
+     "misj",
+     "wyzwani",
+     "zadani",
+     "matematy",
+     "działani"
+    ],
+    "ro": [
+     "misiun",
+     "provoc",
+     "matematic",
+     "calcul"
+    ],
+    "sk": [
+     "misi",
+     "úloh",
+     "výzv",
+     "príklad",
+     "matematick"
+    ],
+    "sv": [
+     "uppdrag",
+     "utmaning",
+     "matte",
+     "räkne"
+    ],
+    "tr": [
+     "görev",
+     "meydan okuma",
+     "matematik",
+     "işlem"
+    ],
+    "vi": [
+     "nhiệm vụ",
+     "thử thách",
+     "toán",
+     "phép tính"
+    ],
+    "ar": [
+     "مهم",
+     "تحد",
+     "مسألة",
+     "حساب",
+     "رياضي"
+    ],
+    "el": [
+     "αποστολ",
+     "πρόκληση",
+     "μαθηματικ",
+     "άσκηση"
+    ],
+    "he": [
+     "משימ",
+     "אתגר",
+     "תרגיל",
+     "חשבון"
+    ],
+    "hi": [
+     "मिशन",
+     "चुनौती",
+     "गणित"
+    ],
+    "ja": [
+     "ミッション",
+     "チャレンジ",
+     "計算",
+     "課題"
+    ],
+    "ko": [
+     "미션",
+     "챌린지",
+     "계산",
+     "수학"
+    ],
+    "ru": [
+     "мисси",
+     "задани",
+     "пример",
+     "математ"
+    ],
+    "uk": [
+     "місі",
+     "завданн",
+     "приклад",
+     "математ"
+    ],
+    "th": [
+     "ภารกิจ",
+     "โจทย์",
+     "คณิต",
+     "ความท้าทาย"
+    ],
+    "zh": [
+     "任务",
+     "任務",
+     "挑战",
+     "挑戰",
+     "数学",
+     "數學",
+     "算术",
+     "题",
+     "題"
+    ],
+    "en-US": [
+     "mission",
+     "challenge",
+     "\\bmath"
+    ],
+    "pt-BR": [
+     "miss(ão|ões|ao|oes)",
+     "desafio",
+     "matem[aá]tic",
+     "\\bconta\\b"
+    ],
+    "es-ES": [
+     "misi(ón|ones|on)",
+     "\\breto",
+     "desaf[ií]o",
+     "matem[aá]tic"
+    ],
+    "es-MX": [
+     "misi(ón|ones|on)",
+     "\\breto",
+     "desaf[ií]o",
+     "matem[aá]tic"
+    ],
+    "de-DE": [
+     "mission",
+     "aufgabe",
+     "mathe",
+     "rätsel",
+     "herausforderung"
+    ],
+    "fr-FR": [
+     "mission",
+     "d[ée]fi",
+     "calcul",
+     "\\bmaths?\\b"
+    ]
+   }
+  },
+  {
+   "id": "smart_alarm",
+   "name": "Smart alarm - rings at the lightest moment inside a 15/30/45/60-min window, estimated from movement and sound",
+   "in_prints_1_3": true,
+   "prints": "live control print 2 (alarm list + '30 min window' + 'smart wake-up on'); PPO-02 T1/T2 print 1",
+   "reachable": true,
+   "chain": "toggle: SoninhoApp -> MainTabView -> SmartAlarmView -> AlarmEditSheet (AlarmEditSheet.swift:103); engine: SoninhoApp -> SleepAutoStart -> SmartAlarmAutoArm (Data/Services/SmartAlarmAutoArm.swift:19) / MotionSleepMonitor -> SmartWakeDecider (Data/Services/SmartWakeDecider.swift:21); iOS 26 early ring via SystemAlarmScheduler.fireNow (SystemAlarmScheduler.swift:91)",
+   "claim_limits": "needs the app left running overnight (not force-quit) and the phone on the bed; it is an estimate from movement + sound - never 'guaranteed', 'scientific' or 'accurate'. Live description says 'up to 30 min' (code: up to 60)",
+   "terms": {
+    "en": [
+     "smart (wake|alarm)",
+     "light(est)? sleep",
+     "wake[- ]up window"
+    ],
+    "pt": [
+     "inteligente",
+     "sono (mais )?leve"
+    ],
+    "es": [
+     "inteligente",
+     "sueño (más )?ligero"
+    ],
+    "de": [
+     "intelligent",
+     "weckfenster",
+     "leicht\\w* schlaf",
+     "leichtesten"
+    ],
+    "fr": [
+     "intelligent",
+     "sommeil (le plus )?l[ée]ger",
+     "fen[êe]tre de r[ée]veil"
+    ],
+    "it": [
+     "intelligente",
+     "sonno (più )?leggero"
+    ],
+    "nl": [
+     "\\bslim",
+     "lichtste slaap",
+     "lichte slaap",
+     "wekvenster"
+    ],
+    "ca": [
+     "intel·ligent",
+     "son (més )?lleuger"
+    ],
+    "cs": [
+     "chytr",
+     "nejlehčí",
+     "lehk\\w* spán"
+    ],
+    "da": [
+     "smart",
+     "letteste søvn",
+     "let søvn",
+     "vækkevindue"
+    ],
+    "fi": [
+     "älykä",
+     "kevyimm",
+     "kevye",
+     "herätysikkuna"
+    ],
+    "hr": [
+     "pamet",
+     "najlakš",
+     "lagan\\w* s"
+    ],
+    "hu": [
+     "okos",
+     "legkönnyebb",
+     "könnyű alvás",
+     "ébresztési ablak"
+    ],
+    "id": [
+     "pintar",
+     "tidur (paling )?ringan"
+    ],
+    "ms": [
+     "pintar",
+     "tidur (paling )?ringan"
+    ],
+    "no": [
+     "smart",
+     "letteste søvn",
+     "lett søvn",
+     "vekkevindu"
+    ],
+    "pl": [
+     "inteligentn",
+     "najpłytsz",
+     "płytki"
+    ],
+    "ro": [
+     "inteligent",
+     "somn (cel mai )?u[șs]or"
+    ],
+    "sk": [
+     "inteligent",
+     "najľahš",
+     "ľahk\\w* spán"
+    ],
+    "sv": [
+     "smart",
+     "lättaste sömn",
+     "lätt sömn",
+     "väckningsfönster"
+    ],
+    "tr": [
+     "akıllı",
+     "hafif uyku"
+    ],
+    "vi": [
+     "thông minh",
+     "ngủ nông"
+    ],
+    "ar": [
+     "ذكي",
+     "الخفيف",
+     "أخف"
+    ],
+    "el": [
+     "έξυπν",
+     "ελαφρ"
+    ],
+    "he": [
+     "חכמ",
+     "שינה קלה",
+     "הקל ביותר"
+    ],
+    "hi": [
+     "स्मार्ट",
+     "हल्की नींद"
+    ],
+    "ja": [
+     "スマート",
+     "浅い"
+    ],
+    "ko": [
+     "스마트",
+     "얕은 수면"
+    ],
+    "ru": [
+     "умн",
+     "лёгк",
+     "легк"
+    ],
+    "uk": [
+     "розумн",
+     "легк"
+    ],
+    "th": [
+     "อัจฉริยะ",
+     "หลับตื้น"
+    ],
+    "zh": [
+     "智能",
+     "智慧",
+     "浅睡",
+     "淺眠",
+     "最浅",
+     "最淺"
+    ],
+    "en-US": [
+     "smart (wake|alarm)",
+     "light(est)? sleep",
+     "wake[- ]up window"
+    ],
+    "pt-BR": [
+     "inteligente",
+     "sono (mais )?leve"
+    ],
+    "es-ES": [
+     "inteligente",
+     "sueño (más )?ligero"
+    ],
+    "es-MX": [
+     "inteligente",
+     "sueño (más )?ligero"
+    ],
+    "de-DE": [
+     "intelligent",
+     "weckfenster",
+     "leicht\\w* schlaf",
+     "leichtesten"
+    ],
+    "fr-FR": [
+     "intelligent",
+     "sommeil (le plus )?l[ée]ger",
+     "fen[êe]tre de r[ée]veil"
+    ]
+   }
+  },
+  {
+   "id": "sleep_report",
+   "name": "Night report & history - score, duration, bedtime/wake time, trends; an ESTIMATE from the phone's motion sensor and microphone",
+   "in_prints_1_3": true,
+   "prints": "live control print 3 (report: score 86, phases, efficiency - 'SLEEP / BETTER'); PPO-02 T1/T2 print 2",
+   "reachable": true,
+   "chain": "SoninhoApp -> MainTabView -> SleepTrackerView (Presentation/SleepTracker/Views/SleepTrackerView.swift:11); report: SoninhoApp -> MainTabView -> StatisticsView -> SleepDetailView -> SleepAnalysisCard (Presentation/Common/Components/SleepAnalysisView.swift:13); score: StatisticsView -> SleepScoreRing (SleepScoreRing.swift:11)",
+   "honesty": "store build shows deep/REM as if measured but they are heuristic labels (SleepStagingEngine.swift:17-28, 401-423) and the score is built on them (SleepQualityScorer.swift:15-25); the CA 1-star review says tracking is not accurate. Until FIX-SLEEP ships: describe as 'an estimate from your phone's motion and sound', never 'accurate', never 'sleep phases/REM/deep sleep' as measurements, no 'sleep tracker' accuracy claims (term_fit: sleep tracker = EXPECTED).",
+   "terms": {
+    "en": [
+     "sleep (score|track|report|statistic|stats|history|cycle|estimate|log)"
+    ],
+    "pt": [
+     "(ciclo|relat[oó]rio|estat[ií]stica|nota|pontua[cç][aã]o|an[aá]lise|hist[oó]rico|acompanh\\w*|registro)s? d[eo]s? sono"
+    ],
+    "es": [
+     "(ciclo|seguimiento|registro|estad[ií]stica|puntuaci[oó]n|an[aá]lisis|historial|informe)s? del? sueño"
+    ],
+    "de": [
+     "schlaf(zykl|tracking|statistik|analyse|bericht|wert|score|verlauf|protokoll)"
+    ],
+    "fr": [
+     "(suivi|cycle|statistique|score|analyse|historique|rapport|estimation)s? d[eu]s? sommeil"
+    ],
+    "it": [
+     "(monitoraggio|cicli|ciclo|statistiche|punteggio|analisi|cronologia) del sonno"
+    ],
+    "nl": [
+     "slaap(cycli|cyclus|score|statistiek|analyse|rapport|geschiedenis)"
+    ],
+    "ca": [
+     "(seguiment|cicle|estadístiques|puntuació|anàlisi|historial)s? (del|de) son"
+    ],
+    "cs": [
+     "spánk",
+     "spánkov"
+    ],
+    "da": [
+     "søvn(cyklus|cykler|cyklusser|score|statistik|analyse|historik)"
+    ],
+    "fi": [
+     "uni(sykl|statist|piste|analyy)",
+     "unen seuran"
+    ],
+    "hr": [
+     "(ciklus|praćenje|statistik|ocjen|analiz)\\w* sna"
+    ],
+    "hu": [
+     "alvás"
+    ],
+    "id": [
+     "(siklus|pelacakan|statistik|skor|analisis|riwayat) tidur"
+    ],
+    "ms": [
+     "(kitaran|penjejakan|statistik|skor|analisis|sejarah) tidur"
+    ],
+    "no": [
+     "søvn(syklus|sykluse|score|statistikk|analyse|historikk)"
+    ],
+    "pl": [
+     "(cykl|śledzenie|statystyk|wynik|analiz)\\w* snu"
+    ],
+    "ro": [
+     "(cicl|monitoriz|statistic|scor|analiz)\\w* (de )?somn"
+    ],
+    "sk": [
+     "spánk",
+     "spánkov"
+    ],
+    "sv": [
+     "sömn(cykl|poäng|statistik|analys|historik)"
+    ],
+    "tr": [
+     "uyku (döngü|takib|istatist|puan|analiz|geçmiş)"
+    ],
+    "vi": [
+     "(chu kỳ|theo dõi|thống kê|điểm|phân tích) giấc ngủ"
+    ],
+    "ar": [
+     "النوم"
+    ],
+    "el": [
+     "ύπν"
+    ],
+    "he": [
+     "שינה"
+    ],
+    "hi": [
+     "नींद"
+    ],
+    "ja": [
+     "睡眠"
+    ],
+    "ko": [
+     "수면"
+    ],
+    "ru": [
+     "сна\\b",
+     "сон"
+    ],
+    "uk": [
+     "сну\\b",
+     "сон"
+    ],
+    "th": [
+     "การนอน"
+    ],
+    "zh": [
+     "睡眠"
+    ],
+    "en-US": [
+     "sleep (score|track|report|statistic|stats|history|cycle|estimate|log)"
+    ],
+    "pt-BR": [
+     "(ciclo|relat[oó]rio|estat[ií]stica|nota|pontua[cç][aã]o|an[aá]lise|hist[oó]rico|acompanh\\w*|registro)s? d[eo]s? sono"
+    ],
+    "es-ES": [
+     "(ciclo|seguimiento|registro|estad[ií]stica|puntuaci[oó]n|an[aá]lisis|historial|informe)s? del? sueño"
+    ],
+    "es-MX": [
+     "(ciclo|seguimiento|registro|estad[ií]stica|puntuaci[oó]n|an[aá]lisis|historial|informe)s? del? sueño"
+    ],
+    "de-DE": [
+     "schlaf(zykl|tracking|statistik|analyse|bericht|wert|score|verlauf|protokoll)"
+    ],
+    "fr-FR": [
+     "(suivi|cycle|statistique|score|analyse|historique|rapport|estimation)s? d[eu]s? sommeil"
+    ]
+   }
+  },
+  {
+   "id": "heavy_sleeper_loud",
+   "name": "Loud ring for heavy sleepers - media volume forced to max at ring, plays through the silent switch; AlarmKit system alarm through Focus (iOS 26)",
+   "in_prints_1_3": false,
+   "reachable": true,
+   "chain": "SoninhoApp -> SystemVolume (Core/Utils/SystemVolume.swift:16), setMax called at NotificationService.swift:347 / BackgroundAlarmPlayer.swift:159; SoninhoApp -> BackgroundAlarmPlayer -> SystemAlarmScheduler (SystemAlarmScheduler.swift:24)",
+   "claim_limits": "10 built-in tones, no siren/own music; FIX-TONES lowers tone loudness to -17 dBFS A (max volume kept)",
+   "terms": {
+    "en": [
+     "\\bloud",
+     "heavy sleeper"
+    ],
+    "pt": [
+     "\\balto",
+     "\\bforte",
+     "sono pesado"
+    ],
+    "es": [
+     "fuerte",
+     "sueño (pesado|profundo)"
+    ],
+    "de": [
+     "\\blaut",
+     "tiefschläfer"
+    ],
+    "fr": [
+     "\\bfort",
+     "puissant",
+     "gros dormeur"
+    ],
+    "en-US": [
+     "\\bloud",
+     "heavy sleeper"
+    ],
+    "pt-BR": [
+     "\\balto",
+     "\\bforte",
+     "sono pesado"
+    ],
+    "es-ES": [
+     "fuerte",
+     "sueño (pesado|profundo)"
+    ],
+    "es-MX": [
+     "fuerte",
+     "sueño (pesado|profundo)"
+    ],
+    "de-DE": [
+     "\\blaut",
+     "tiefschläfer"
+    ],
+    "fr-FR": [
+     "\\bfort",
+     "puissant",
+     "gros dormeur"
+    ]
+   }
+  },
+  {
+   "id": "gradual_sunrise_screen",
+   "name": "Gradual wake: on-screen sunrise gradient + volume fade (1/2/3/5 min) - CONDITIONAL",
+   "in_prints_1_3": false,
+   "prints": "live control print 4 ('EASE INTO / YOUR MORNING'); PPO-02 print 4 ('Sound and light increase gradually')",
+   "reachable": true,
+   "conditional": true,
+   "chain": "SoninhoApp -> AlarmRingingView -> SunriseBackground (Presentation/SmartAlarm/Components/SunriseBackground.swift:12); fade: NotificationService.swift:369-375, BackgroundAlarmPlayer.swift:181-186; toggle: AlarmEditSheet -> WakeUpSettingsSection (WakeUpSettingsSection.swift:108-127)",
+   "claim_limits": "Store build: no light BEFORE the alarm, no screen-brightness or keep-awake code; the gradient starts when the alarm is already ringing (AlarmRingingView.swift:253-261) and is visible only with the app open in the foreground (overlay soninhoApp.swift:70-75); on iOS 26 AlarmKit rings the system default sound at full volume first (no sound param, SystemAlarmScheduler.swift:139-153) and the sunrise/fade only start after Stop reopens the app (StopAlarmIntent.swift:21, soninhoApp.swift:85-98). Do NOT write 'wake up with light', 'sunrise light', 'light rises before your alarm' or 'volume always ramps up' until FIX-LIGHT/FIX-RAMP ship and pass reachability.py. Live description 'SUNRISE ON YOUR SCREEN: Light and volume rise together like a sunrise' overstates it.",
+   "terms": {
+    "en": [
+     "sunrise",
+     "gradual",
+     "gently",
+     "ramps? up"
+    ],
+    "pt": [
+     "amanhecer",
+     "nascer do sol",
+     "aos poucos",
+     "gradual"
+    ],
+    "es": [
+     "amanecer",
+     "gradual",
+     "poco a poco"
+    ],
+    "de": [
+     "sonnenaufgang",
+     "allmählich",
+     "sanft"
+    ],
+    "fr": [
+     "lever de soleil",
+     "progressiv",
+     "en douceur"
+    ],
+    "en-US": [
+     "sunrise",
+     "gradual",
+     "gently",
+     "ramps? up"
+    ],
+    "pt-BR": [
+     "amanhecer",
+     "nascer do sol",
+     "aos poucos",
+     "gradual"
+    ],
+    "es-ES": [
+     "amanecer",
+     "gradual",
+     "poco a poco"
+    ],
+    "es-MX": [
+     "amanecer",
+     "gradual",
+     "poco a poco"
+    ],
+    "de-DE": [
+     "sonnenaufgang",
+     "allmählich",
+     "sanft"
+    ],
+    "fr-FR": [
+     "lever de soleil",
+     "progressiv",
+     "en douceur"
+    ]
+   }
+  },
+  {
+   "id": "anti_relapse_steps",
+   "name": "Anti-relapse check - after dismissing, walk 15 steps within 120 s or the alarm rings again",
+   "in_prints_1_3": false,
+   "reachable": true,
+   "chain": "SoninhoApp -> AlarmRingingView -> WakeConfirmationView -> StepWakeMonitor (Data/Services/WakeMotionService.swift:64; WakeMissionModel.swift:166-168)",
+   "claim_limits": "it is a post-dismiss check, not a dismiss mission (live description says 'take a few steps to turn the alarm off')",
+   "terms": {
+    "en": [
+     "steps",
+     "walk"
+    ],
+    "pt": [
+     "passos",
+     "caminh"
+    ],
+    "es": [
+     "pasos",
+     "camin"
+    ],
+    "de": [
+     "schritte"
+    ],
+    "fr": [
+     "pas\\b",
+     "marche"
+    ],
+    "en-US": [
+     "steps",
+     "walk"
+    ],
+    "pt-BR": [
+     "passos",
+     "caminh"
+    ],
+    "es-ES": [
+     "pasos",
+     "camin"
+    ],
+    "es-MX": [
+     "pasos",
+     "camin"
+    ],
+    "de-DE": [
+     "schritte"
+    ],
+    "fr-FR": [
+     "pas\\b",
+     "marche"
+    ]
+   }
+  },
+  {
+   "id": "snooze_control",
+   "name": "Snooze length and limit per alarm (0 = no snooze)",
+   "in_prints_1_3": false,
+   "reachable": true,
+   "chain": "SoninhoApp -> MainTabView -> SmartAlarmView -> AlarmEditSheet -> SnoozeSettingsSection (Presentation/SmartAlarm/Components/SnoozeSettingsSection.swift:12)",
+   "terms": {
+    "en": [
+     "snooz"
+    ],
+    "pt": [
+     "soneca"
+    ],
+    "es": [
+     "posponer|soneca|snooze"
+    ],
+    "de": [
+     "schlummer|snooze"
+    ],
+    "fr": [
+     "rappel|snooze|répétition"
+    ],
+    "en-US": [
+     "snooz"
+    ],
+    "pt-BR": [
+     "soneca"
+    ],
+    "es-ES": [
+     "posponer|soneca|snooze"
+    ],
+    "es-MX": [
+     "posponer|soneca|snooze"
+    ],
+    "de-DE": [
+     "schlummer|snooze"
+    ],
+    "fr-FR": [
+     "rappel|snooze|répétition"
+    ]
+   }
+  },
+  {
+   "id": "bedtime_reminder",
+   "name": "Bedtime reminder (notification with 'start sleep' action) + auto-start tracking at bedtime when the app is alive",
+   "in_prints_1_3": false,
+   "reachable": true,
+   "chain": "SoninhoApp -> MainTabView -> SettingsView -> SettingsViewModel (scheduleBedtimeReminder, SettingsViewModel.swift:63); SoninhoApp -> SleepAutoStart (Core/Intents/SleepAutoStart.swift:15)",
+   "terms": {
+    "en": [
+     "bedtime"
+    ],
+    "pt": [
+     "hora de dormir"
+    ],
+    "es": [
+     "hora de dormir"
+    ],
+    "de": [
+     "schlafenszeit"
+    ],
+    "fr": [
+     "coucher"
+    ],
+    "en-US": [
+     "bedtime"
+    ],
+    "pt-BR": [
+     "hora de dormir"
+    ],
+    "es-ES": [
+     "hora de dormir"
+    ],
+    "es-MX": [
+     "hora de dormir"
+    ],
+    "de-DE": [
+     "schlafenszeit"
+    ],
+    "fr-FR": [
+     "coucher"
+    ]
+   }
+  },
+  {
+   "id": "sleep_tips",
+   "name": "Sleep tips - daily tip + catalogue by category",
+   "in_prints_1_3": false,
+   "reachable": true,
+   "chain": "SoninhoApp -> MainTabView -> SettingsView -> SleepTipsView (Presentation/Tips/Views/SleepTipsView.swift:11) -> SleepTipsService (:41)",
+   "terms": {
+    "en": [
+     "sleep tips"
+    ],
+    "pt": [
+     "dicas de sono"
+    ],
+    "es": [
+     "consejos (de|para) (dormir|sueño)"
+    ],
+    "de": [
+     "schlaftipps"
+    ],
+    "fr": [
+     "conseils (de|pour le) sommeil"
+    ],
+    "en-US": [
+     "sleep tips"
+    ],
+    "pt-BR": [
+     "dicas de sono"
+    ],
+    "es-ES": [
+     "consejos (de|para) (dormir|sueño)"
+    ],
+    "es-MX": [
+     "consejos (de|para) (dormir|sueño)"
+    ],
+    "de-DE": [
+     "schlaftipps"
+    ],
+    "fr-FR": [
+     "conseils (de|pour le) sommeil"
+    ]
+   }
+  }
+ ],
+ "not_features": [
+  "light before the alarm / screen-brightness ramp / keep-screen-on (N1)",
+  "lamp, smart bulb, Philips Hue (N2)",
+  "custom sound or volume ramp on the iOS 26 AlarmKit ring (N3)",
+  "widget (N4)",
+  "Apple Watch (N5)",
+  "Apple Health (N6)",
+  "own music / Spotify / radio / custom ringtones (N7)",
+  "photo/QR/squat/talking missions (N8)",
+  "sleep sounds / white noise / sleep timer (N9)",
+  "snore report (N10)",
+  "validated sleep stages (N11)",
+  "nap/timer/weather/sun-times (N12)",
+  "bedside clock / night light / flashlight (N13)",
+  "morning routine / AI (N14)",
+  "cloud sync / account (N16)",
+  "free trial (N17)"
+ ],
+ "fixes_pending": {
+  "FIX-LIGHT": "bedside sunrise light: app left open on the nightstand keeps the screen awake and dim, shows a clock, ramps colour+brightness over the last 10/20/30 min before the alarm - ONLY with the app open in the foreground (commit 3305099, not in store)",
+  "FIX-RAMP": "WakeRampPlayer: tone rises from -36 dB to the alarm volume ending at the alarm time, in bedside mode or background keep-alive (app alive); AlarmKit still rings the system default sound at the alarm time",
+  "FIX-TONES": "10 tones re-synthesized offline, bundled CAF, loudness-matched -17 dBFS A, seamless loops, gentlest first",
+  "FIX-SLEEP": "report shows still/restless/awake as an estimate; no deep/REM as measurements; score no longer rewards invented stage bands; copy (tracker, onboarding, paywall rows, mic/motion usage strings) stops claiming phases/accuracy"
+ },
+ "monetization": {
+  "monetized": true,
+  "evidence": "soninhoApp.swift:24-27 StoreKitManager.configure(weekly, yearly) (PaywallKit, StoreKit 2) + WakeUpSettingsSection.swift:66-68 premium gate -> PaywallView + Products.storekit (com.gambitstudio.soninho.premium.weekly / .yearly)",
+  "gate": "only the shake, typing and memory missions (WakeMissionModel.swift:46-51); everything else is free",
+  "trial": "none live - all intro offers deleted in ASC (Joao 02/12); trial badge/CTA render only if StoreKit returns an intro offer (PaywallContent.swift:46-57, PaywallView.swift:85-89); local Products.storekit still has a 3-day weekly trial (test only)",
+  "free_qualifier": "free to download with an optional Sunrise Premium subscription (C4: never an absolute 'free')"
+ }
+}

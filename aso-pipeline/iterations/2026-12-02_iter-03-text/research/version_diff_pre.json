@@ -1,0 +1,10 @@
+{
+  "prev": "IOS 1.4.0 (READY_FOR_SALE)",
+  "next": "IOS 1.5.0 (PREPARE_FOR_SUBMISSION)",
+  "regressions": {},
+  "missing_locales": [],
+  "whats_new_empty": [],
+  "changed": {},
+  "restore": {},
+  "ok": true
+}

@@ -1,0 +1,2362 @@
+{
+  "alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:18:55+00:00",
+    "store": "de",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:20:10+00:00",
+    "store": "de",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:21:25+00:00",
+    "store": "de",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm clock & sleep tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock for heavy sleepers": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock free": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock offline": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm for heavy sleepers": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm free": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm für tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm mit aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm music": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm sounds": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm task": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme fur tiefschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufgaben wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufstehen wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwach wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwachen im morgenlicht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwachen mit licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwachlicht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aufwachmissionen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "bed time alarm light": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "besser aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "bewegungs wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "birdsong alarm bird sounds": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "clock alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "extrem lauter wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "früh aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "fruh aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "früh aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "heavy sleeper alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "intelligenter wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "kein snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "kopfrechnen wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "langschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "langschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "laut": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "laute alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "laute alarme für tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "laute wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lauter alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lauter wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lauter wecker für tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lauter wecker mit aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "leichter aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "leichtes aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "licht aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "licht tiefschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "licht wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "licht wecker app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lichtwecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lichtwecker app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lichtwecker mit sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lichtwecker sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe aufgaben wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mein mathe wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission alarm clock pro": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgen wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgenlicht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgenroutine": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgens aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "morgens aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "musik wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "natürlich aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "offline wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ohne schlummern": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ohne snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "puzzle alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "puzzle alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "rätsel wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "rechenaufgaben wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil avec mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil avec missions": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanft aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanft wecken": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanfter alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanfter wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanfter wecker sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanftes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanftes aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanftes licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sanftes licht tiefschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlaf": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlaf tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlaf zyklus": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafanalyse": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafphasen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafphasen wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafphasenwecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlaftracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlaftracker wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafzyklus": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlafzyklus wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlummerfunktion": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "schlummern": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sehr lauter wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sleep cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sleep tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm clock control": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm clock for watch": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "snooze stoppen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgang licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgang simulation": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgang wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgang-wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnenaufgangswecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock -": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise gentle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise gentle alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise simulator": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sleep": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sunset alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tageslichtwecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "the sunrise alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tiefschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tiefschläfer wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tiefschläfer-wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "uhr wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "uhr wecker kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up light": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "waking up": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "weck aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker app kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker app laut": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker app mit aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker app mit musik": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker bewegung": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker custom": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker erstellen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker extrem": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker extrem laut": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker für langschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker fur leichtes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker für schlafmützen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker für tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker fur tiefschlafer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker gegen verschlafen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker iphone kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker kein snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker klingelton": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker klingeltöne": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker kostenlos aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker kostenlos musik": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker langschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker laut": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker laut kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mathe": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mathe aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker missionen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit aufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit aufgaben kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit herausforderungen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit licht": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit mathe": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit missionen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit musik": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit musik kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit rätsel": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit rechenaufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker mit sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker morgen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker musik": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker natur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker ohne schlummerfunktion": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker ohne schlummern": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker ohne snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker rätsel": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker rechenaufgaben": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker rechnen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker sanft": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker schlafphase": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker schlafphasen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker schlafzyklus": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker song": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker sonnenaufgang": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker sound": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker spiel": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker tiefschläfer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker ton": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker töne": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker töne kostenlos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker uhr": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker und schlaf": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker vibration": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker vögel": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker zum aufstehen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wecker zum aufwachen": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "de",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  }
+}

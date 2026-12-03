@@ -1,0 +1,38 @@
+# Sunrise Alarm Clock (6758740138) · pt-BR · sentences that are true only WITH fix/wake-experience (3305099)
+# Planned carrier: 1.5.0 built from fix/wake-experience. Tags: FIX-LIGHT = bedside sunrise light (app open on
+# the nightstand, charging) · FIX-RAMP = WakeRampPlayer soft start ending at alarm time · FIX-TONES = 10 bundled,
+# loudness-matched tones, gentlest first · FIX-SLEEP = still/restless/awake estimate, no deep/REM.
+# If the carrier is a text-only rebuild of release/1.4.0-b14 (427cf30):
+#   1. description.txt: delete every line under [description] (exact whole-line match, tag column excluded),
+#      then collapse the blank lines left behind to a single empty line.
+#   2. promotional_text.txt / whats_new.txt: replace with the [fallback ...] blocks (whole field).
+#   That fallback text passed listing_check.py against the release/1.4.0-b14 source (exit 0).
+# Count: 14 fix-dependent sentences = description 10 (the 10 lines below; 1 of them is a section header and counts 0) + promotional_text 1 + whats_new 3.
+
+[description]
+FIX-LIGHT,FIX-RAMP	Quer manhãs sem susto? Deixe o Sunrise aberto na mesa de cabeceira com o iPhone carregando: a tela fica quase preta a noite toda e, nos últimos 10, 20 ou 30 minutos, brilha do vermelho ao branco quente; nos minutos finais, seu som sobe baixinho até o volume máximo na hora do alarme.
+FIX-LIGHT	LUZ DO AMANHECER NA MESA DE CABECEIRA
+FIX-LIGHT	- A tela do iPhone vira uma luz de amanhecer, do vermelho ao branco quente, cada vez mais clara perto da hora de acordar
+FIX-LIGHT	- Deixe o Sunrise aberto, com a tela virada para você e o iPhone na tomada, para a tela ficar acesa a noite toda
+FIX-LIGHT	- Se você fechar o app ou bloquear o iPhone, o alarme toca na hora do mesmo jeito, só que sem a luz
+FIX-RAMP	- Seu toque começa baixinho antes do alarme e chega ao volume máximo na hora certa, com o Sunrise aberto ou em segundo plano
+FIX-TONES	- 10 toques próprios, o mais suave primeiro: nascer do sol, pássaros, ondas, piano, chuva, marimba e outros
+FIX-SLEEP	- Veja quanto tempo você ficou parado, agitado ou acordado, estimado pelos seus movimentos e pelos sons do quarto
+FIX-SLEEP	- Sem fases de sono profundo ou REM: o Sunrise mostra só o que o celular consegue perceber
+FIX-SLEEP,FIX-LIGHT	- Noites com o iPhone na mesa de cabeceira ficam marcadas como limitadas e fora das suas médias
+
+[promotional_text] whole field · FIX-LIGHT,FIX-RAMP
+Acorde com luz, não com susto: deixe o Sunrise aberto na mesa de cabeceira, carregando, e a tela vai do vermelho ao branco quente; no fim, o som sobe baixinho.
+
+[whats_new] whole field · FIX-LIGHT,FIX-RAMP,FIX-TONES,FIX-SLEEP
+Acorde com luz — deixe o Sunrise aberto na mesa de cabeceira, carregando, e a tela vai do vermelho ao branco quente.
+Seu som agora começa baixinho e chega ao máximo na hora do alarme, com 10 toques novos e mais suaves.
+O relatório do sono agora mostra tempo parado, agitado e acordado — estimado pelo movimento e pelo som.
+
+[fallback promotional_text] use if the fix does not ship
+Sono pesado? Resolva uma missão rápida de matemática antes de desligar ou adiar o alarme e esteja acordado antes de voltar a dormir.
+
+[fallback whats_new] use if the fix does not ship (text-only rebuild; no feature claimed)
+Seus alarmes, missões e histórico de sono continuam exatamente como você deixou.
+A matemática segue grátis — sacudir, digitar e memória vêm com o Sunrise Premium.
+Obrigado por cada avaliação — é ela que guia a próxima atualização.

@@ -1,0 +1,4325 @@
+{
+ "acordar com luz": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 3,
+  "result_count": 8,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 6820490370,
+    "name": "Huetone: Foco com Luz e Som",
+    "seller": "GEO SPOR HIZMETLERI YAZILIM DIJITAL PAZARLAMA SANAYI VE TICARET A.S.",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6832104837,
+    "name": "Stirwise: Despertador com luz",
+    "seller": "Cihat Salik",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6809384601,
+    "name": "Solwake: Alarme Nascer do Sol",
+    "seller": "Ozgur Gurcan",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:35:56Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">181 (absent)",
+  "result_count": 181,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 956,
+    "avg": 4.49268,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 823532916,
+    "name": "Mathe Alarm Clock -Despertador",
+    "seller": "Jarig Duval",
+    "ratings": 698,
+    "avg": 4.7765,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1460664069,
+    "name": "Alarmify™ Alarme e Despertador",
+    "seller": "Make It Count LTD",
+    "ratings": 471,
+    "avg": 4.67516,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:35:59Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme amanhecer": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 4,
+  "result_count": 30,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6740041253,
+    "name": "Glow Alarm - Luz despertar",
+    "seller": "Lewis Moss",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6760930651,
+    "name": "Rampit: alarme sem adiar",
+    "seller": "Dmitrii Zaitsev",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 657785777,
+    "name": "Alarme Despertador: Ambience",
+    "seller": "Infinite Wave Media, LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 6770122101,
+    "name": "Despertador,Alarme,Clock Tock",
+    "seller": "Toss it Online",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6762366429,
+    "name": "Alarms Pro: Despertar Musical",
+    "seller": "MOBILE ALCHEMY LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1191365122,
+    "name": "SolarWatch Nascer Pôr do Sol",
+    "seller": "Fifteen Jugglers Software UG",
+    "ratings": 51,
+    "avg": 4.7451,
+    "genre": "Photo & Video"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:04Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme ciclo do sono": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 37,
+  "result_count": 65,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 1490078804,
+    "name": "ShutEye: Rastreador de sono",
+    "seller": "ENERJOY PTE. LTD.",
+    "ratings": 29085,
+    "avg": 4.80736,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 1164801111,
+    "name": "AutoSleep – Rastreador de sono",
+    "seller": "TANTSISSA HOLDINGS PTY LTD",
+    "ratings": 2547,
+    "avg": 4.70749,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 1064910141,
+    "name": "Sleepzy - Relógio Despertador",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 5032,
+    "avg": 4.51212,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1460664069,
+    "name": "Alarmify™ Alarme e Despertador",
+    "seller": "Make It Count LTD",
+    "ratings": 471,
+    "avg": 4.67516,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 1668639153,
+    "name": "Sleep Cycle: Sono & Dormir",
+    "seller": "Kai Oelfke",
+    "ratings": 465,
+    "avg": 4.83011,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 966981091,
+    "name": "Ciência do Sono HQ-Despertador",
+    "seller": "Phase4 Mobile, Inc.",
+    "ratings": 24,
+    "avg": 4.20833,
+    "genre": "Medical"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:10Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme com luz": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 4,
+  "result_count": 11,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 315010649,
+    "name": "Alarm.com",
+    "seller": "Alarm.com",
+    "ratings": 26,
+    "avg": 3.76923,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6832104837,
+    "name": "Stirwise: Despertador com luz",
+    "seller": "Cihat Salik",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6761255670,
+    "name": "Invited: Lembretes com IA",
+    "seller": "Kraftos Tech Solutions LLP",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 9,
+    "id": 6809384601,
+    "name": "Solwake: Alarme Nascer do Sol",
+    "seller": "Ozgur Gurcan",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6748143162,
+    "name": "Sleepy Phone – Babá Eletrônica",
+    "seller": "BlueBranch GmbH",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:14Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme com matematica": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 16,
+  "result_count": 69,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6780170278,
+    "name": "Risen: Despertador com Desafio",
+    "seller": "Anh Nguyen",
+    "ratings": 6,
+    "avg": 4.83333,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6773507112,
+    "name": "Alarme com Desafios - UpAlarm",
+    "seller": "Beijing Beauty Face PSL Attraction Information Technology Co., Ltd.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6451311364,
+    "name": "Alarme Despertador: Svegliare",
+    "seller": "Nitin Gohel",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 4,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6811612572,
+    "name": "Wakeful: Alarme com Missões",
+    "seller": "Esei Gherzgiher",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6745803646,
+    "name": "FixSleep: Alarme com Missões",
+    "seller": "Serigne Falilou Khouma",
+    "ratings": 3,
+    "avg": 4.66667,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6801167923,
+    "name": "Reveil: Alarme com tarefas",
+    "seller": "Mikhail Chelbaev",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6791535362,
+    "name": "Rooster: Alarme Sono Pesado",
+    "seller": "Billion Web Pte. Ltd.",
+    "ratings": 29,
+    "avg": 4.48276,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6762615332,
+    "name": "Wakely: Alarme Despertador",
+    "seller": "ONUR KUSAKSIZOGLU",
+    "ratings": 4,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 6760979022,
+    "name": "RiseUp: Alarme com Missoes",
+    "seller": "Boris Spiro",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:19Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme com missoes": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 36,
+  "result_count": 78,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6761457623,
+    "name": "Kairo: Alarme com missões",
+    "seller": "Eder Junior Rosa Dos Santos",
+    "ratings": 933,
+    "avg": 4.67846,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6762573248,
+    "name": "ByeBed - Alarme com missões",
+    "seller": "Louis Hubert Cottineau",
+    "ratings": 95,
+    "avg": 4.38947,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6757531088,
+    "name": "WakeNow: Alarme Despertador",
+    "seller": "Daniel De Azcarate Munoz",
+    "ratings": 7,
+    "avg": 3.42857,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6760979022,
+    "name": "RiseUp: Alarme com Missoes",
+    "seller": "Boris Spiro",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 6764564683,
+    "name": "Alarme Despertador: OwlRoutine",
+    "seller": "MARIN CAPRANOV",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6791310839,
+    "name": "Mornsy: Alarme com Missões",
+    "seller": "MEHMET PEKER",
+    "ratings": 1,
+    "avg": 1,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6768498893,
+    "name": "Ryli: Despertador com Missões",
+    "seller": "Hung Le Ngoc",
+    "ratings": 11,
+    "avg": 4.63636,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:25Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme despertador": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "reused: research/itunes_search_rank_2026-12-02.json (same API, limit=200)",
+  "our_rank": 71,
+  "result_count": 186,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21218,
+    "avg": 4.8422,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 955,
+    "avg": 4.49214,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3817,
+    "avg": 4.65785,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6802657759,
+    "name": "KUKO: Despertador sem Soneca",
+    "seller": "Gustavo Vendramin Borges",
+    "ratings": 4,
+    "avg": 3,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1460664069,
+    "name": "Alarmify™ Alarme e Despertador",
+    "seller": "Make It Count LTD",
+    "ratings": 471,
+    "avg": 4.67516,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-02T22:43:35Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme para acordar cedo": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 38,
+  "result_count": 127,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6751428380,
+    "name": "Erly: Acorde cedo",
+    "seller": "Glacier Labs LLC",
+    "ratings": 101,
+    "avg": 4.85149,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6796615944,
+    "name": "Arun Alarme Alto: Acorde Cedo",
+    "seller": "Pakorn Supakiat",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6762573248,
+    "name": "ByeBed - Alarme com missões",
+    "seller": "Louis Hubert Cottineau",
+    "ratings": 95,
+    "avg": 4.38947,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6758020025,
+    "name": "Despertador Alto: Acordar Cedo",
+    "seller": "LEAN ASIA CO., LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 6,
+    "id": 6760258259,
+    "name": "BedOut Now - Alarme e Missões",
+    "seller": "Simon GUILLAUME--ROQUIGNY",
+    "ratings": 25,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 7,
+    "id": 6777745482,
+    "name": "Jolt: Despertador para Acordar",
+    "seller": "FLUENT SOURCE LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6775059385,
+    "name": "Wakeify: Despertador de Música",
+    "seller": "Yuval Fatal",
+    "ratings": 30,
+    "avg": 4.66667,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6774967496,
+    "name": "Risly: Alarme Despertador",
+    "seller": "Belle Etoile Labs LLC",
+    "ratings": 6,
+    "avg": 4.33333,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6802657759,
+    "name": "KUKO: Despertador sem Soneca",
+    "seller": "Gustavo Vendramin Borges",
+    "ratings": 4,
+    "avg": 3,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:32Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "anti soneca": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 3,
+  "result_count": 6,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6755408493,
+    "name": "WakeWalk: Alarme Anti-Soneca",
+    "seller": "Giovanni Fernandes",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6833302532,
+    "name": "ForceWake - Despertador forte",
+    "seller": "ST.ARKID, K.K.",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6748348654,
+    "name": "Despertador-Rastreador de Sono",
+    "seller": "珍珍 项",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 6789583954,
+    "name": "PushWake Despertador Missão",
+    "seller": "Vincent Acard",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6807406775,
+    "name": "Push Up Clock: Alarme relógio",
+    "seller": "Saif Rehman",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:36Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "ciclo": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">181 (absent)",
+  "result_count": 181,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1038369065,
+    "name": "Calendário Menstrual Flo",
+    "seller": "FLO HEALTH UK LIMITED",
+    "ratings": 922843,
+    "avg": 4.8567,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 896501514,
+    "name": "Calendário Menstrual, Ovulação",
+    "seller": "ABISHKKING LIMITED.",
+    "ratings": 156404,
+    "avg": 4.942,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 657189652,
+    "name": "Clue Calendário Menstrual",
+    "seller": "BioWink GmbH",
+    "ratings": 204373,
+    "avg": 4.84181,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 1459096552,
+    "name": "Calendário menstrual Meu Ciclo",
+    "seller": "Aleksei Neiman",
+    "ratings": 64872,
+    "avg": 4.86692,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 1032267351,
+    "name": "Meu Calendario Ciclo Menstrual",
+    "seller": "AppManage LLC",
+    "ratings": 13771,
+    "avg": 4.81534,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 492534636,
+    "name": "Maya - Período & Saúde",
+    "seller": "Plackal Techno Systems Pvt. Ltd.",
+    "ratings": 17250,
+    "avg": 4.83129,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 1423628793,
+    "name": "Clover - Calendário Menstrual",
+    "seller": "Wachanga LTD",
+    "ratings": 31380,
+    "avg": 4.80848,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6806774551,
+    "name": "LunaCat: Ciclo, Ovulação, TPM",
+    "seller": "JINTAE IM",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 1608870986,
+    "name": "MeetYou -Rastreador de Período",
+    "seller": "Hangzhou Youzijie Information Technology Co., Ltd.",
+    "ratings": 12310,
+    "avg": 4.8026,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 577187307,
+    "name": "Calendário Menstrual - Cycles",
+    "seller": "Perigee AB",
+    "ratings": 8017,
+    "avg": 4.77834,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:43Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "reused: research/itunes_search_rank_2026-12-02.json (same API, limit=200)",
+  "our_rank": 90,
+  "result_count": 183,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21218,
+    "avg": 4.8422,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3817,
+    "avg": 4.65785,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 955,
+    "avg": 4.49214,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-02T22:43:35Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador amanhecer": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 11,
+  "result_count": 23,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6740041253,
+    "name": "Glow Alarm - Luz despertar",
+    "seller": "Lewis Moss",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 657785777,
+    "name": "Alarme Despertador: Ambience",
+    "seller": "Infinite Wave Media, LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 1628535474,
+    "name": "Among Gods! RPG Adventure",
+    "seller": "DianDian Interactive Holding",
+    "ratings": 215,
+    "avg": 4.80464,
+    "genre": "Games"
+   },
+   {
+    "pos": 8,
+    "id": 6770122101,
+    "name": "Despertador,Alarme,Clock Tock",
+    "seller": "Toss it Online",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6762366429,
+    "name": "Alarms Pro: Despertar Musical",
+    "seller": "MOBILE ALCHEMY LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 6774000666,
+    "name": "Asayume: Despertador Suave",
+    "seller": "Ryutaro Nakano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:48Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador ciclo": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 31,
+  "result_count": 71,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 1064910141,
+    "name": "Sleepzy - Relógio Despertador",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 5032,
+    "avg": 4.51212,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 1460664069,
+    "name": "Alarmify™ Alarme e Despertador",
+    "seller": "Make It Count LTD",
+    "ratings": 471,
+    "avg": 4.67516,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6764564683,
+    "name": "Alarme Despertador: OwlRoutine",
+    "seller": "MARIN CAPRANOV",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6783308810,
+    "name": "Tock: Despertador e Sono",
+    "seller": "Wildframe FZ-LLC",
+    "ratings": 82,
+    "avg": 4.95122,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 1164801111,
+    "name": "AutoSleep – Rastreador de sono",
+    "seller": "TANTSISSA HOLDINGS PTY LTD",
+    "ratings": 2547,
+    "avg": 4.70749,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6759457939,
+    "name": "Phase: Ciclo do Sono e Rotina",
+    "seller": "Youssef Ismaili",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:53Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador ciclo do sono": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 35,
+  "result_count": 62,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 1064910141,
+    "name": "Sleepzy - Relógio Despertador",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 5032,
+    "avg": 4.51212,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 1164801111,
+    "name": "AutoSleep – Rastreador de sono",
+    "seller": "TANTSISSA HOLDINGS PTY LTD",
+    "ratings": 2547,
+    "avg": 4.70749,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 1460664069,
+    "name": "Alarmify™ Alarme e Despertador",
+    "seller": "Make It Count LTD",
+    "ratings": 471,
+    "avg": 4.67516,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 966981091,
+    "name": "Ciência do Sono HQ-Despertador",
+    "seller": "Phase4 Mobile, Inc.",
+    "ratings": 24,
+    "avg": 4.20833,
+    "genre": "Medical"
+   },
+   {
+    "pos": 9,
+    "id": 6759457939,
+    "name": "Phase: Ciclo do Sono e Rotina",
+    "seller": "Youssef Ismaili",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6740623258,
+    "name": "Sleep Tracker - Ciclo do sono",
+    "seller": "TROSTUN LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:36:58Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador com luz": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 6,
+  "result_count": 9,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6832104837,
+    "name": "Stirwise: Despertador com luz",
+    "seller": "Cihat Salik",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6760245363,
+    "name": "Command for Philips Hue",
+    "seller": "Leporati Holdings, LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6809384601,
+    "name": "Solwake: Alarme Nascer do Sol",
+    "seller": "Ozgur Gurcan",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6819765874,
+    "name": "Squishies: despertador fofo",
+    "seller": "the playbook (Apps)",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:02Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador com matematica": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 36,
+  "result_count": 67,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6451311364,
+    "name": "Alarme Despertador: Svegliare",
+    "seller": "Nitin Gohel",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 3,
+    "id": 6780170278,
+    "name": "Risen: Despertador com Desafio",
+    "seller": "Anh Nguyen",
+    "ratings": 6,
+    "avg": 4.83333,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6834039844,
+    "name": "Mornip: Despertador com Pet",
+    "seller": "Konrad Roj",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6762258779,
+    "name": "Wakup!: Despertador com",
+    "seller": "AppRover",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 6,
+    "id": 6773507112,
+    "name": "Alarme com Desafios - UpAlarm",
+    "seller": "Beijing Beauty Face PSL Attraction Information Technology Co., Ltd.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6762615332,
+    "name": "Wakely: Alarme Despertador",
+    "seller": "ONUR KUSAKSIZOGLU",
+    "ratings": 4,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6829748825,
+    "name": "KALK: Despertador com Desafio",
+    "seller": "Baran KUTLU",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6827439089,
+    "name": "Wokn: Despertador com Desafio",
+    "seller": "Yorgi Del Rio",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6811136484,
+    "name": "Wakin: Despertador com Missão",
+    "seller": "Illia Yushchenko",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:07Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador com missoes": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 36,
+  "result_count": 51,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6824535504,
+    "name": "Despertador com Missões",
+    "seller": "YongHoon Jeong",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6761457623,
+    "name": "Kairo: Alarme com missões",
+    "seller": "Eder Junior Rosa Dos Santos",
+    "ratings": 933,
+    "avg": 4.67846,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6768498893,
+    "name": "Ryli: Despertador com Missões",
+    "seller": "Hung Le Ngoc",
+    "ratings": 11,
+    "avg": 4.63636,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6451311364,
+    "name": "Alarme Despertador: Svegliare",
+    "seller": "Nitin Gohel",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 6,
+    "id": 6762573248,
+    "name": "ByeBed - Alarme com missões",
+    "seller": "Louis Hubert Cottineau",
+    "ratings": 95,
+    "avg": 4.38947,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6745803646,
+    "name": "FixSleep: Alarme com Missões",
+    "seller": "Serigne Falilou Khouma",
+    "ratings": 3,
+    "avg": 4.66667,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6829748825,
+    "name": "KALK: Despertador com Desafio",
+    "seller": "Baran KUTLU",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6761498684,
+    "name": "Sprung: Alarme com Missões",
+    "seller": "Redline Digital Ltd",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6833118097,
+    "name": "Arisen: Alarme com Missões",
+    "seller": "Efe GURKAN",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:12Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador dorminhoco": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 17,
+  "result_count": 39,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6762258779,
+    "name": "Wakup!: Despertador com",
+    "seller": "AppRover",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 2,
+    "id": 6799883840,
+    "name": "Rooster: Despertador e Alarme",
+    "seller": "ORBIT STUDIOS TEKNOLOJI LIMITED SIRKETI",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6754607871,
+    "name": "Despertador: Reveille Missão",
+    "seller": "Ali Ali",
+    "ratings": 8,
+    "avg": 4.375,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6762615332,
+    "name": "Wakely: Alarme Despertador",
+    "seller": "ONUR KUSAKSIZOGLU",
+    "ratings": 4,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 6463197045,
+    "name": "WakeyClips: Despertador Vídeo",
+    "seller": "Sungjun Hong",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 6760731917,
+    "name": "Wakekin: Alarme Despertador",
+    "seller": "Alican Uver",
+    "ratings": 2,
+    "avg": 4,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 6759845811,
+    "name": "MathWake: Despertador e Alarme",
+    "seller": "Ali Eser Koca",
+    "ratings": 3,
+    "avg": 3.66667,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6761607907,
+    "name": "Despertador Desafio: Awaken",
+    "seller": "Kuba Poprawski",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6791197311,
+    "name": "WakeYa: Despertador falante IA",
+    "seller": "Inan Software OG",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 6761406425,
+    "name": "WakeQuest: Despertador",
+    "seller": "Meta Innovation Limited",
+    "ratings": 3,
+    "avg": 5,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:17Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador iphone": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 83,
+  "result_count": 182,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 956,
+    "avg": 4.49268,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:25Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador para acordar cedo": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 52,
+  "result_count": 113,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6751428380,
+    "name": "Erly: Acorde cedo",
+    "seller": "Glacier Labs LLC",
+    "ratings": 101,
+    "avg": 4.85149,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 3,
+    "id": 6802657759,
+    "name": "KUKO: Despertador sem Soneca",
+    "seller": "Gustavo Vendramin Borges",
+    "ratings": 4,
+    "avg": 3,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6775059385,
+    "name": "Wakeify: Despertador de Música",
+    "seller": "Yuval Fatal",
+    "ratings": 30,
+    "avg": 4.66667,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6756242951,
+    "name": "IronWake: Despertador Fitness",
+    "seller": "Marc Schrefel",
+    "ratings": 48,
+    "avg": 4.70833,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6777745482,
+    "name": "Jolt: Despertador para Acordar",
+    "seller": "FLUENT SOURCE LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 6818399002,
+    "name": "Alawako - Despertador alto",
+    "seller": "Vovi Enterprises Inc.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6758020025,
+    "name": "Despertador Alto: Acordar Cedo",
+    "seller": "LEAN ASIA CO., LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6774967496,
+    "name": "Risly: Alarme Despertador",
+    "seller": "Belle Etoile Labs LLC",
+    "ratings": 6,
+    "avg": 4.33333,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6788111837,
+    "name": "Wakea – Despertador que acorda",
+    "seller": "Milena Marketing EOOD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:31Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador sunrise": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 5,
+  "result_count": 17,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 1467538196,
+    "name": "Wake Up Light: Despertador Luz",
+    "seller": "Andreas Ganske",
+    "ratings": 2,
+    "avg": 3,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6449421897,
+    "name": "Despertador para Spotify",
+    "seller": "LightApps OU",
+    "ratings": 384,
+    "avg": 4.48698,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 6746360038,
+    "name": "Ringtone Maker & Despertador",
+    "seller": "Sargis Khachatryan",
+    "ratings": 1,
+    "avg": 1,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:35Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "luz do amanhecer": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 10,
+  "result_count": 24,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 1191365122,
+    "name": "SolarWatch Nascer Pôr do Sol",
+    "seller": "Fifteen Jugglers Software UG",
+    "ratings": 51,
+    "avg": 4.7451,
+    "genre": "Photo & Video"
+   },
+   {
+    "pos": 3,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 6740041253,
+    "name": "Glow Alarm - Luz despertar",
+    "seller": "Lewis Moss",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6817117221,
+    "name": "Soltide: Luz ao Nascer do Sol",
+    "seller": "Kamil Popczyk",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 1575153106,
+    "name": "Bússola • GPS e Nível",
+    "seller": "Tevfik Yucek",
+    "ratings": 11,
+    "avg": 4.72727,
+    "genre": "Navigation"
+   },
+   {
+    "pos": 8,
+    "id": 6711351809,
+    "name": "Sundown: Planejador solar",
+    "seller": "Recursive Ink Ltd",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6760570399,
+    "name": "WakeUp Sun -Despertador solar",
+    "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:40Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "matematica": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">168 (absent)",
+  "result_count": 168,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1540872304,
+    "name": "Aprender matemática & Frações",
+    "seller": "Adam Drzewiecki",
+    "ratings": 1551,
+    "avg": 4.80077,
+    "genre": "Education"
+   },
+   {
+    "pos": 2,
+    "id": 919087726,
+    "name": "Photomath",
+    "seller": "Google LLC",
+    "ratings": 47262,
+    "avg": 4.85788,
+    "genre": "Education"
+   },
+   {
+    "pos": 3,
+    "id": 1542571008,
+    "name": "Gauth: Companheiro com IA",
+    "seller": "GAUTHTECH PTE. LTD.",
+    "ratings": 40449,
+    "avg": 4.855,
+    "genre": "Education"
+   },
+   {
+    "pos": 4,
+    "id": 1147801802,
+    "name": "Matematica: Brain Out・IQ Test",
+    "seller": "Genioworks Consulting und It-Services UG haftungsbeschraenkt",
+    "ratings": 403,
+    "avg": 4.65261,
+    "genre": "Games"
+   },
+   {
+    "pos": 5,
+    "id": 1469686172,
+    "name": "Cálculo Mental",
+    "seller": "Fabio Jorge Conceicao Sousa",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Games"
+   },
+   {
+    "pos": 6,
+    "id": 1671991909,
+    "name": "Math Puzzle Games - Cross Math",
+    "seller": "Guru Smart Holding Limited",
+    "ratings": 16738,
+    "avg": 4.95489,
+    "genre": "Games"
+   },
+   {
+    "pos": 7,
+    "id": 6504324231,
+    "name": "Matemática: Jogos Educativos!",
+    "seller": "PLAY AND LEARN EDUCATIONAL GAMES FOR KIDS PLEI END LERN EDYUKESHINAL GEIMS FO KIDS, TOO",
+    "ratings": 120,
+    "avg": 4.49167,
+    "genre": "Education"
+   },
+   {
+    "pos": 8,
+    "id": 1207248361,
+    "name": "Tabuada, matemática",
+    "seller": "Alexey Korobov",
+    "ratings": 8275,
+    "avg": 4.62622,
+    "genre": "Education"
+   },
+   {
+    "pos": 9,
+    "id": 570060128,
+    "name": "Duolingo – Aprenda idiomas",
+    "seller": "Duolingo, Inc",
+    "ratings": 1193290,
+    "avg": 4.86231,
+    "genre": "Education"
+   },
+   {
+    "pos": 10,
+    "id": 1148728253,
+    "name": "Math Learner: Matemática Fácil",
+    "seller": "Wildlife Studios, Inc",
+    "ratings": 20023,
+    "avg": 4.30135,
+    "genre": "Education"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:47Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "missao": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">161 (absent)",
+  "result_count": 161,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6738333271,
+    "name": "Projeto Missão",
+    "seller": "PROJETO MISSAO CONCURSOS LTDA",
+    "ratings": 21,
+    "avg": 4.14286,
+    "genre": "Education"
+   },
+   {
+    "pos": 2,
+    "id": 6754971234,
+    "name": "Jogo de Polícia: Moto e Carro",
+    "seller": "SIALVI GAMES (SMC-PRIVATE) LIMITED",
+    "ratings": 9,
+    "avg": 2.22222,
+    "genre": "Games"
+   },
+   {
+    "pos": 3,
+    "id": 1201642309,
+    "name": "INSIDE da Playdead",
+    "seller": "Playdead ApS",
+    "ratings": 6062,
+    "avg": 4.02755,
+    "genre": "Games"
+   },
+   {
+    "pos": 4,
+    "id": 1499322051,
+    "name": "Gangs Town Story: Grand Crime",
+    "seller": "Evgeni Vasilec",
+    "ratings": 20217,
+    "avg": 4.6593,
+    "genre": "Games"
+   },
+   {
+    "pos": 5,
+    "id": 1571469643,
+    "name": "jogo de crime carro simulador",
+    "seller": "MINOR BUGS",
+    "ratings": 179,
+    "avg": 4.36313,
+    "genre": "Games"
+   },
+   {
+    "pos": 6,
+    "id": 389801252,
+    "name": "Instagram",
+    "seller": "Instagram, Inc.",
+    "ratings": 11554084,
+    "avg": 4.78221,
+    "genre": "Photo & Video"
+   },
+   {
+    "pos": 7,
+    "id": 6825280529,
+    "name": "Mundo Gato: Gatinho",
+    "seller": "Amir Hanif Rana",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Games"
+   },
+   {
+    "pos": 8,
+    "id": 1296230690,
+    "name": "Segunda Guerra Mundial: Tiro",
+    "seller": "muhammad tahir ul nasir",
+    "ratings": 10,
+    "avg": 3.7,
+    "genre": "Games"
+   },
+   {
+    "pos": 9,
+    "id": 6824890688,
+    "name": "Ordenação de Peças: Mahjong",
+    "seller": "Amir Hanif Rana",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Games"
+   },
+   {
+    "pos": 10,
+    "id": 1626316829,
+    "name": "Jogos de Missão de Comando",
+    "seller": "Farzana Ahmad",
+    "ratings": 1,
+    "avg": 1,
+    "genre": "Games"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:37:54Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "relogio": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">178 (absent)",
+  "result_count": 178,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6748332790,
+    "name": "Relógio Mundial",
+    "seller": "Draunt LLC",
+    "ratings": 5,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1181028777,
+    "name": "Relógio Flip: Mesa & Widget",
+    "seller": "翠玲 施",
+    "ratings": 12207,
+    "avg": 4.76923,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 1455617149,
+    "name": "FitPro",
+    "seller": "Shenzhen Well fitness Management Technology Co., Ltd.",
+    "ratings": 3910,
+    "avg": 2.51662,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 1512947756,
+    "name": "Wearfit Pro",
+    "seller": "Shenzhen Wakeup technology Co., Ltd.",
+    "ratings": 3208,
+    "avg": 2.12001,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 284815942,
+    "name": "Google",
+    "seller": "Google LLC",
+    "ratings": 1280420,
+    "avg": 4.77156,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1447215452,
+    "name": "HryFine",
+    "seller": "Shenzhen United Power Technology Co., Ltd.",
+    "ratings": 2527,
+    "avg": 2.14997,
+    "genre": "Sports"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:02Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "relogio despertador": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 149,
+  "result_count": 174,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 956,
+    "avg": 4.49268,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 1567718618,
+    "name": "Analog Clock - Desk Widget",
+    "seller": "Amit Verma",
+    "ratings": 51,
+    "avg": 4.68627,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 8,
+    "id": 6477709832,
+    "name": "Relógio Simples",
+    "seller": "Seung-Un Ham",
+    "ratings": 1,
+    "avg": 2,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1435058152,
+    "name": "mostrador relógio - analógico",
+    "seller": "化媚 席",
+    "ratings": 1189,
+    "avg": 4.57527,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:09Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "relogio despertador alto": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 43,
+  "result_count": 70,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 1168457945,
+    "name": "Despertador: acordar de manhã",
+    "seller": "DylogicApps Pvt Ltd",
+    "ratings": 23,
+    "avg": 4.34783,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 6480463426,
+    "name": "Super Alarm - Alarme e Relógio",
+    "seller": "Jiseop Han",
+    "ratings": 57,
+    "avg": 4.80701,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 823532916,
+    "name": "Mathe Alarm Clock -Despertador",
+    "seller": "Jarig Duval",
+    "ratings": 698,
+    "avg": 4.7765,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6818399002,
+    "name": "Alawako - Despertador alto",
+    "seller": "Vovi Enterprises Inc.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 593567385,
+    "name": "Despertador e Alarme Bem Alto",
+    "seller": "Infinite Wave Media, LLC",
+    "ratings": 5,
+    "avg": 4.59999,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6813832642,
+    "name": "Despertador Alto ◦ Acorde Já",
+    "seller": "Valera Satsura",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1168461644,
+    "name": "Despertador Pro: acordar manhã",
+    "seller": "DylogicApps Pvt Ltd",
+    "ratings": 3,
+    "avg": 5,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:15Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "relogio despertador forte": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 26,
+  "result_count": 39,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6748179827,
+    "name": "Despertador Forte: Dias Úteis",
+    "seller": "颖 周",
+    "ratings": 50,
+    "avg": 4.5,
+    "genre": "Business"
+   },
+   {
+    "pos": 4,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 5,
+    "id": 6451311364,
+    "name": "Alarme Despertador: Svegliare",
+    "seller": "Nitin Gohel",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 6,
+    "id": 6761587358,
+    "name": "Capybara: Relógio despertador",
+    "seller": "Sergei Kakhidze",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6833302532,
+    "name": "ForceWake - Despertador forte",
+    "seller": "ST.ARKID, K.K.",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6822497839,
+    "name": "Upa - Despertador Alarme Forte",
+    "seller": "GANAVO LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 6762615332,
+    "name": "Wakely: Alarme Despertador",
+    "seller": "ONUR KUSAKSIZOGLU",
+    "ratings": 4,
+    "avg": 5,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:19Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "sono": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">178 (absent)",
+  "result_count": 178,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1490078804,
+    "name": "ShutEye: Rastreador de sono",
+    "seller": "ENERJOY PTE. LTD.",
+    "ratings": 29082,
+    "avg": 4.80734,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6480136315,
+    "name": "Suno: Criar Música & Canção IA",
+    "seller": "Suno Inc.",
+    "ratings": 56111,
+    "avg": 4.9309,
+    "genre": "Music"
+   },
+   {
+    "pos": 3,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6771,
+    "avg": 4.84759,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 1491340863,
+    "name": "Napper: Horário do sono",
+    "seller": "Napper AB",
+    "ratings": 18343,
+    "avg": 4.95633,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 1668639153,
+    "name": "Sleep Cycle: Sono & Dormir",
+    "seller": "Kai Oelfke",
+    "ratings": 465,
+    "avg": 4.83011,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6514310473,
+    "name": "Remly: Monitor de Sono",
+    "seller": "CODEWAY TECHNOLOGIES - FZCO",
+    "ratings": 7562,
+    "avg": 4.83933,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 878691772,
+    "name": "Pillow: Rastreador de sono",
+    "seller": "Neybox Digital Ltd.",
+    "ratings": 6478,
+    "avg": 4.67551,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 1551928101,
+    "name": "Sleep Tracker - Dormir Melhor",
+    "seller": "Leap Health Fitness Limited",
+    "ratings": 1855,
+    "avg": 4.89111,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 529443604,
+    "name": "SnoreLab : Grave seu ronco",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 4500,
+    "avg": 4.76689,
+    "genre": "Medical"
+   },
+   {
+    "pos": 10,
+    "id": 6770339826,
+    "name": "Sonequinha: Sono do Bebê",
+    "seller": "Jonathan Santos",
+    "ratings": 360,
+    "avg": 4.68056,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:23Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "sunrise alarm": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "reused: research/itunes_search_rank_2026-12-02.json (same API, limit=200)",
+  "our_rank": 16,
+  "result_count": 164,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1360309647,
+    "name": "Sunrise Alarm - Surprise Clock",
+    "seller": "Joey Tawadrous",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 2,
+    "id": 1551202072,
+    "name": "Light Alarm — Wake-Up Light",
+    "seller": "Pavel Alekseev",
+    "ratings": 2,
+    "avg": 4.5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 1665297599,
+    "name": "The Sunrise Alarm",
+    "seller": "David Balcher",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 1467538196,
+    "name": "Wake Up Light: Despertador Luz",
+    "seller": "Andreas Ganske",
+    "ratings": 2,
+    "avg": 3,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6753186201,
+    "name": "Dawn - Sunrise Alarm Lite",
+    "seller": "Benjamin Perschon",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6740041253,
+    "name": "Glow Alarm - Luz despertar",
+    "seller": "Lewis Moss",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 1536097037,
+    "name": "Breaking Dawn Alarm",
+    "seller": "satoshi kuwahara",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1552029686,
+    "name": "DawnLight - Sunrise Alarm",
+    "seller": "Martin Vaclavik",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Productivity"
+   }
+  ],
+  "pulled_at": "2026-12-02T22:43:35Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "sunrise alarm clock": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 3,
+  "result_count": 172,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6499276780,
+    "name": "Sunrise Alarm Clock  -",
+    "seller": "Nathaniel Tedesco",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 6758740138,
+    "name": "Sunrise Alarm Clock Alarme",
+    "seller": "Joao Victor Flores da Costa LTDA",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 6740041253,
+    "name": "Glow Alarm - Luz despertar",
+    "seller": "Lewis Moss",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6826578356,
+    "name": "Sol: Despertador Nascer do Sol",
+    "seller": "Emilia Elgfors",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 1551202072,
+    "name": "Light Alarm — Wake-Up Light",
+    "seller": "Pavel Alekseev",
+    "ratings": 2,
+    "avg": 4.5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 6765754738,
+    "name": "Sunrise - Alarm Clock",
+    "seller": "AppUnwrapped Ltd",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 9,
+    "id": 6820216689,
+    "name": "Sunwake: Despertador com Luz",
+    "seller": "Lennox Kornmann",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 594319670,
+    "name": "Sunrise Alarm Clock – Dawn Simulator",
+    "seller": "Lost Ego Studios Limited",
+    "ratings": 1,
+    "avg": 1,
+    "genre": "Medical"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:31Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "sunrise": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "reused: research/itunes_search_rank_2026-12-02.json (same API, limit=200)",
+  "our_rank": ">172 (absent)",
+  "result_count": 172,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 466738063,
+    "name": "My Sunrise",
+    "seller": "Sunrise UPC GmbH",
+    "ratings": 65,
+    "avg": 4.63077,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6474884002,
+    "name": "Sunrise Esportes de Areia",
+    "seller": "Pedro Carvalho",
+    "ratings": 2,
+    "avg": 5,
+    "genre": "Sports"
+   },
+   {
+    "pos": 3,
+    "id": 6769171148,
+    "name": "Sunrise Workout",
+    "seller": "ALISSON FRANK",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 1605833771,
+    "name": "Sunrise School",
+    "seller": "Mongaba Solucoes de Tecnologia Ltda. - ME",
+    "ratings": 56,
+    "avg": 4.64286,
+    "genre": "Education"
+   },
+   {
+    "pos": 5,
+    "id": 1620510695,
+    "name": "Sun Position Nascer do Sol",
+    "seller": "Stonekick Limited",
+    "ratings": 249,
+    "avg": 4.83936,
+    "genre": "Photo & Video"
+   },
+   {
+    "pos": 6,
+    "id": 6822654125,
+    "name": "Sunrise: Gentle Wake Alarm",
+    "seller": "Michael Sheehy",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 552754407,
+    "name": "Sun Surveyor Lite",
+    "seller": "Adam Ratana",
+    "ratings": 26,
+    "avg": 4.65385,
+    "genre": "Photo & Video"
+   },
+   {
+    "pos": 8,
+    "id": 6812821231,
+    "name": "Despertador Luz: Amanhecer",
+    "seller": "Miguel Lopez Soriano",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 463577395,
+    "name": "The Sun - Rise and Fall",
+    "seller": "Team Lundsgard AB",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Weather"
+   },
+   {
+    "pos": 10,
+    "id": 978589174,
+    "name": "Sunset Predictions: Alpenglow",
+    "seller": "Andrew Yates",
+    "ratings": 9,
+    "avg": 4.88889,
+    "genre": "Weather"
+   }
+  ],
+  "pulled_at": "2026-12-02T22:43:35Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador com desafio": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">85 (absent)",
+  "result_count": 85,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6762573248,
+    "name": "ByeBed - Alarme com missões",
+    "seller": "Louis Hubert Cottineau",
+    "ratings": 95,
+    "avg": 4.38947,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6757531088,
+    "name": "WakeNow: Alarme Despertador",
+    "seller": "Daniel De Azcarate Munoz",
+    "ratings": 7,
+    "avg": 3.42857,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6768498893,
+    "name": "Ryli: Despertador com Missões",
+    "seller": "Hung Le Ngoc",
+    "ratings": 11,
+    "avg": 4.63636,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 6827439089,
+    "name": "Wokn: Despertador com Desafio",
+    "seller": "Yorgi Del Rio",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6829748825,
+    "name": "KALK: Despertador com Desafio",
+    "seller": "Baran KUTLU",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6758871228,
+    "name": "Unsnooze: Alarme com desafios",
+    "seller": "Chikaosolu Nnadozie",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 6773507112,
+    "name": "Alarme com Desafios - UpAlarm",
+    "seller": "Beijing Beauty Face PSL Attraction Information Technology Co., Ltd.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:36Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme gratis": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">192 (absent)",
+  "result_count": 192,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1584215688,
+    "name": "Clock",
+    "seller": "Apple Inc.",
+    "ratings": 1654,
+    "avg": 2.56651,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 1168457945,
+    "name": "Despertador: acordar de manhã",
+    "seller": "DylogicApps Pvt Ltd",
+    "ratings": 23,
+    "avg": 4.34783,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 6,
+    "id": 1067755201,
+    "name": "Alarme & Temporizador",
+    "seller": "KAZUTERU YOKOI",
+    "ratings": 840,
+    "avg": 4.61548,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6636471837,
+    "name": "Clock - Wake Up Gently",
+    "seller": "Neon Apps",
+    "ratings": 62,
+    "avg": 4.54839,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1250038849,
+    "name": "Despertador Alarme Inteligente",
+    "seller": "Denis Sonin",
+    "ratings": 106,
+    "avg": 4.32075,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:44Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme alto": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 104,
+  "result_count": 178,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6480463426,
+    "name": "Super Alarm - Alarme e Relógio",
+    "seller": "Jiseop Han",
+    "ratings": 57,
+    "avg": 4.80701,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 4,
+    "id": 6762345359,
+    "name": "Alarme Alto e Inteligente",
+    "seller": "CodeWerm LLC",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 982640826,
+    "name": "Toques de alarme alto",
+    "seller": "jeff fagen",
+    "ratings": 18,
+    "avg": 3.61111,
+    "genre": "Entertainment"
+   },
+   {
+    "pos": 6,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6762615332,
+    "name": "Wakely: Alarme Despertador",
+    "seller": "ONUR KUSAKSIZOGLU",
+    "ratings": 4,
+    "avg": 5,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 6761406425,
+    "name": "WakeQuest: Despertador",
+    "seller": "Meta Innovation Limited",
+    "ratings": 3,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 823532916,
+    "name": "Mathe Alarm Clock -Despertador",
+    "seller": "Jarig Duval",
+    "ratings": 698,
+    "avg": 4.7765,
+    "genre": "Utilities"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:51Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador alto": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 107,
+  "result_count": 184,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 2,
+    "id": 6480463426,
+    "name": "Super Alarm - Alarme e Relógio",
+    "seller": "Jiseop Han",
+    "ratings": 57,
+    "avg": 4.80701,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6813832642,
+    "name": "Despertador Alto ◦ Acorde Já",
+    "seller": "Valera Satsura",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 5,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6796858830,
+    "name": "Tiko Alarm: Despertador alto",
+    "seller": "Mansoor Majeed",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6758020025,
+    "name": "Despertador Alto: Acordar Cedo",
+    "seller": "LEAN ASIA CO., LTD",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 9,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 6803491083,
+    "name": "Alarme e Despertador: WakeUp",
+    "seller": "UTKU ZIP",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:38:59Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador inteligente": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">183 (absent)",
+  "result_count": 183,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 823532916,
+    "name": "Mathe Alarm Clock -Despertador",
+    "seller": "Jarig Duval",
+    "ratings": 698,
+    "avg": 4.7765,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 1163786766,
+    "name": "Alarmy: Alarme Forte e Relogio",
+    "seller": "Delight Room Co., Ltd.",
+    "ratings": 21219,
+    "avg": 4.84222,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 1565509007,
+    "name": "Sleepwave: Despertador e Sono",
+    "seller": "Reviva Softworks Ltd",
+    "ratings": 1190,
+    "avg": 4.81344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6780170278,
+    "name": "Risen: Despertador com Desafio",
+    "seller": "Anh Nguyen",
+    "ratings": 6,
+    "avg": 4.83333,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 749124884,
+    "name": "Despertador para mim.",
+    "seller": "Mosaic S.r.l.",
+    "ratings": 29319,
+    "avg": 4.66052,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 1350722971,
+    "name": "Despertador com música e radio",
+    "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+    "ratings": 3818,
+    "avg": 4.65794,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 1605131517,
+    "name": "Despertador: Acorde com Música",
+    "seller": "Appenvision Ltd",
+    "ratings": 956,
+    "avg": 4.49268,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 1450948569,
+    "name": "Rádio Despertador Inteligente",
+    "seller": "ManoMaya",
+    "ratings": 191,
+    "avg": 4.50785,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:07Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "som de alarme": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">166 (absent)",
+  "result_count": 166,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1525054507,
+    "name": "Criador toque - extrair áudio",
+    "seller": "俐 马",
+    "ratings": 967,
+    "avg": 4.61531,
+    "genre": "Music"
+   },
+   {
+    "pos": 2,
+    "id": 6799883840,
+    "name": "Rooster: Despertador e Alarme",
+    "seller": "ORBIT STUDIOS TEKNOLOJI LIMITED SIRKETI",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 3,
+    "id": 982640826,
+    "name": "Toques de alarme alto",
+    "seller": "jeff fagen",
+    "ratings": 18,
+    "avg": 3.61111,
+    "genre": "Entertainment"
+   },
+   {
+    "pos": 4,
+    "id": 1329898610,
+    "name": "Buzina de Ar",
+    "seller": "Milen Kirkov",
+    "ratings": 131,
+    "avg": 4.22137,
+    "genre": "Entertainment"
+   },
+   {
+    "pos": 5,
+    "id": 1168457945,
+    "name": "Despertador: acordar de manhã",
+    "seller": "DylogicApps Pvt Ltd",
+    "ratings": 23,
+    "avg": 4.34783,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6763922437,
+    "name": "Ringtones e Toques: RingOS",
+    "seller": "mohammed amehry",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Entertainment"
+   },
+   {
+    "pos": 7,
+    "id": 1618728796,
+    "name": "Ringtone Master: Extrair Áudio",
+    "seller": "章健 杨",
+    "ratings": 32,
+    "avg": 4.59375,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 8,
+    "id": 982639362,
+    "name": "Som engraçado placa de som",
+    "seller": "jeff fagen",
+    "ratings": 40,
+    "avg": 4.125,
+    "genre": "Entertainment"
+   },
+   {
+    "pos": 9,
+    "id": 314498713,
+    "name": "BetterSleep: sono e meditação",
+    "seller": "BetterSleep Health, LLC",
+    "ratings": 4942,
+    "avg": 4.80675,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 1177574580,
+    "name": "Criador de Toques: TUUNES",
+    "seller": "Whitepoint GmbH",
+    "ratings": 1926,
+    "avg": 4.06853,
+    "genre": "Music"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:14Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "alarme sono pesado": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 35,
+  "result_count": 155,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6791535362,
+    "name": "Rooster: Alarme Sono Pesado",
+    "seller": "Billion Web Pte. Ltd.",
+    "ratings": 29,
+    "avg": 4.48276,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 406141511,
+    "name": "Alarm Clock - Wake up Music",
+    "seller": "Impala Studios B.V.",
+    "ratings": 423,
+    "avg": 4.58865,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 6,
+    "id": 6820856000,
+    "name": "Veralba: Alarme Sono Pesado",
+    "seller": "Ozgr Ylmaz",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 1491016448,
+    "name": "Instant Wake Up - Alarme",
+    "seller": "Jarig Duval",
+    "ratings": 127,
+    "avg": 4.69291,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 8,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6773507112,
+    "name": "Alarme com Desafios - UpAlarm",
+    "seller": "Beijing Beauty Face PSL Attraction Information Technology Co., Ltd.",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 10,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:27Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador sono pesado": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 53,
+  "result_count": 134,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 450993079,
+    "name": "Despertador: Alarmes Altos ◎",
+    "seller": "RV AppStudios LLC",
+    "ratings": 68,
+    "avg": 4.51471,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 2,
+    "id": 6791535362,
+    "name": "Rooster: Alarme Sono Pesado",
+    "seller": "Billion Web Pte. Ltd.",
+    "ratings": 29,
+    "avg": 4.48276,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 3,
+    "id": 6760958938,
+    "name": "Despertador ۬",
+    "seller": "Draunt LLC",
+    "ratings": 288,
+    "avg": 4.43056,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 4,
+    "id": 6758021281,
+    "name": "Wayk: Despertador com Missão",
+    "seller": "Dialed Labs Inc.",
+    "ratings": 735,
+    "avg": 4.74966,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 6,
+    "id": 406141511,
+    "name": "Alarm Clock - Wake up Music",
+    "seller": "Impala Studios B.V.",
+    "ratings": 423,
+    "avg": 4.58865,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 7,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6775059385,
+    "name": "Wakeify: Despertador de Música",
+    "seller": "Yuval Fatal",
+    "ratings": 30,
+    "avg": 4.66667,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6818106469,
+    "name": "Lullabee: Despertador Fofinho",
+    "seller": "Philip Bakker",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 10,
+    "id": 1524736261,
+    "name": "Despertador: Alarmie",
+    "seller": "Jintian Wang",
+    "ratings": 12,
+    "avg": 4.83333,
+    "genre": "Lifestyle"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:34Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "despertador missoes": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": 56,
+  "result_count": 94,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 6760209491,
+    "name": "PushClock: Despertador Missões",
+    "seller": "Kaizen Technologies LLC.",
+    "ratings": 126,
+    "avg": 4.75397,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 2,
+    "id": 6761457623,
+    "name": "Kairo: Alarme com missões",
+    "seller": "Eder Junior Rosa Dos Santos",
+    "ratings": 933,
+    "avg": 4.67846,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6451311364,
+    "name": "Alarme Despertador: Svegliare",
+    "seller": "Nitin Gohel",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Productivity"
+   },
+   {
+    "pos": 4,
+    "id": 6767789239,
+    "name": "Despertador: Missões Diárias",
+    "seller": "Phuc Pham",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 5,
+    "id": 6760968729,
+    "name": "WonUp: Despertador & Missões",
+    "seller": "Saclic Studio",
+    "ratings": 258,
+    "avg": 4.89147,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6768498893,
+    "name": "Ryli: Despertador com Missões",
+    "seller": "Hung Le Ngoc",
+    "ratings": 11,
+    "avg": 4.63636,
+    "genre": "Lifestyle"
+   },
+   {
+    "pos": 7,
+    "id": 6748179827,
+    "name": "Despertador Forte: Dias Úteis",
+    "seller": "颖 周",
+    "ratings": 50,
+    "avg": 4.5,
+    "genre": "Business"
+   },
+   {
+    "pos": 8,
+    "id": 6790747302,
+    "name": "Bedquake: Despertador Missões",
+    "seller": "Dharmaraju Pilli",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Utilities"
+   },
+   {
+    "pos": 9,
+    "id": 6811669820,
+    "name": "Risely: Despertador & Missões",
+    "seller": "ZEYDOMAR CALI",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 6775388844,
+    "name": "Despertador: Wakr",
+    "seller": "DMITRII ZAUSAEV",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Productivity"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:41Z",
+  "state": "ok",
+  "store": "br"
+ },
+ "monitor de sono": {
+  "measured": "itunes-api",
+  "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200, country=br); PROXY — result order of the public API, NOT the App Store app's search order (e.g. 'alarme despertador' BR: Astro 25/11 #19 vs iTunes #71-75)",
+  "source": "measured now (stage 4 analyst)",
+  "our_rank": ">192 (absent)",
+  "result_count": 192,
+  "top10": [
+   {
+    "pos": 1,
+    "id": 1551928101,
+    "name": "Sleep Tracker - Dormir Melhor",
+    "seller": "Leap Health Fitness Limited",
+    "ratings": 1855,
+    "avg": 4.89111,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 2,
+    "id": 320606217,
+    "name": "Sleep Cycle - Ciclo do sono",
+    "seller": "Sleep Cycle AB",
+    "ratings": 6781,
+    "avg": 4.84781,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 3,
+    "id": 6514310473,
+    "name": "Remly: Monitor de Sono",
+    "seller": "CODEWAY TECHNOLOGIES - FZCO",
+    "ratings": 7572,
+    "avg": 4.83967,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 4,
+    "id": 1490078804,
+    "name": "ShutEye: Rastreador de sono",
+    "seller": "ENERJOY PTE. LTD.",
+    "ratings": 29085,
+    "avg": 4.80736,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 5,
+    "id": 1510325113,
+    "name": "Sleep Monitor: Sleep Recorder",
+    "seller": "Xi'an Monster Software Technology Co., Ltd",
+    "ratings": 421,
+    "avg": 4.55344,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 6,
+    "id": 6754220349,
+    "name": "Monitorar Seu Sono: Moonap",
+    "seller": "Kiryl Sadko",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 7,
+    "id": 878691772,
+    "name": "Pillow: Rastreador de sono",
+    "seller": "Neybox Digital Ltd.",
+    "ratings": 6478,
+    "avg": 4.67551,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 8,
+    "id": 6763167106,
+    "name": "Ronco: gravador e monitor sono",
+    "seller": "艳 罗",
+    "ratings": 1,
+    "avg": 5,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 9,
+    "id": 6758273607,
+    "name": "Pofu: Monitor de Sono e Ronco",
+    "seller": "VOLKAN USTEKIDAG",
+    "ratings": 0,
+    "avg": 0,
+    "genre": "Health & Fitness"
+   },
+   {
+    "pos": 10,
+    "id": 1453884781,
+    "name": "RISE: Dormir Melhor",
+    "seller": "Rise Science Inc",
+    "ratings": 3899,
+    "avg": 4.73583,
+    "genre": "Health & Fitness"
+   }
+  ],
+  "pulled_at": "2026-12-03T01:39:50Z",
+  "state": "ok",
+  "store": "br"
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "app_id": "6758740138",
+ "source": "ASC App Store Discovery and Engagement Standard (r14), DAILY, Event=Impression, Source Type='App Store search', field imp (total impressions)",
+ "generator": "impressions.py cache (_GambitStudio/cache/analytics_r14/6758740138) read per territory",
+ "window": [
+  "2026-11-04",
+  "2026-12-01"
+ ],
+ "days_ok": 28,
+ "days_missing": [],
+ "note": "absent territory on an ok day = no row in the r14 file for that day (0 search impressions reported)",
+ "totals_28d": {
+  "US": 756,
+  "BR": 591,
+  "ES": 175,
+  "MX": 35,
+  "DE": 321,
+  "FR": 165,
+  "all_territories": 4817
+ },
+ "per_day_avg": {
+  "US": 27.0,
+  "BR": 21.1,
+  "ES": 6.2,
+  "MX": 1.2,
+  "DE": 11.5,
+  "FR": 5.9,
+  "all_territories": 172.0
+ },
+ "daily": [
+  {
+   "date": "2026-11-04",
+   "state": "ok",
+   "US": 43,
+   "BR": 16,
+   "ES": 1,
+   "MX": 1,
+   "DE": 6,
+   "FR": 4,
+   "all_territories": 177
+  },
+  {
+   "date": "2026-11-05",
+   "state": "ok",
+   "US": 31,
+   "BR": 13,
+   "ES": 19,
+   "MX": 2,
+   "DE": 9,
+   "FR": 2,
+   "all_territories": 168
+  },
+  {
+   "date": "2026-11-06",
+   "state": "ok",
+   "US": 37,
+   "BR": 21,
+   "ES": 2,
+   "MX": 1,
+   "DE": 8,
+   "FR": 4,
+   "all_territories": 132
+  },
+  {
+   "date": "2026-11-07",
+   "state": "ok",
+   "US": 93,
+   "BR": 17,
+   "ES": 4,
+   "MX": 0,
+   "DE": 13,
+   "FR": 2,
+   "all_territories": 218
+  },
+  {
+   "date": "2026-11-08",
+   "state": "ok",
+   "US": 62,
+   "BR": 12,
+   "ES": 9,
+   "MX": 0,
+   "DE": 8,
+   "FR": 12,
+   "all_territories": 218
+  },
+  {
+   "date": "2026-11-09",
+   "state": "ok",
+   "US": 51,
+   "BR": 21,
+   "ES": 7,
+   "MX": 1,
+   "DE": 23,
+   "FR": 6,
+   "all_territories": 190
+  },
+  {
+   "date": "2026-11-10",
+   "state": "ok",
+   "US": 40,
+   "BR": 19,
+   "ES": 6,
+   "MX": 1,
+   "DE": 3,
+   "FR": 2,
+   "all_territories": 151
+  },
+  {
+   "date": "2026-11-11",
+   "state": "ok",
+   "US": 33,
+   "BR": 26,
+   "ES": 1,
+   "MX": 2,
+   "DE": 17,
+   "FR": 5,
+   "all_territories": 161
+  },
+  {
+   "date": "2026-11-12",
+   "state": "ok",
+   "US": 17,
+   "BR": 23,
+   "ES": 4,
+   "MX": 1,
+   "DE": 13,
+   "FR": 7,
+   "all_territories": 166
+  },
+  {
+   "date": "2026-11-13",
+   "state": "ok",
+   "US": 10,
+   "BR": 27,
+   "ES": 6,
+   "MX": 1,
+   "DE": 4,
+   "FR": 4,
+   "all_territories": 110
+  },
+  {
+   "date": "2026-11-14",
+   "state": "ok",
+   "US": 17,
+   "BR": 17,
+   "ES": 4,
+   "MX": 0,
+   "DE": 7,
+   "FR": 4,
+   "all_territories": 142
+  },
+  {
+   "date": "2026-11-15",
+   "state": "ok",
+   "US": 18,
+   "BR": 10,
+   "ES": 18,
+   "MX": 6,
+   "DE": 16,
+   "FR": 10,
+   "all_territories": 179
+  },
+  {
+   "date": "2026-11-16",
+   "state": "ok",
+   "US": 9,
+   "BR": 36,
+   "ES": 10,
+   "MX": 2,
+   "DE": 13,
+   "FR": 8,
+   "all_territories": 166
+  },
+  {
+   "date": "2026-11-17",
+   "state": "ok",
+   "US": 17,
+   "BR": 23,
+   "ES": 4,
+   "MX": 1,
+   "DE": 8,
+   "FR": 8,
+   "all_territories": 171
+  },
+  {
+   "date": "2026-11-18",
+   "state": "ok",
+   "US": 13,
+   "BR": 37,
+   "ES": 11,
+   "MX": 0,
+   "DE": 12,
+   "FR": 6,
+   "all_territories": 190
+  },
+  {
+   "date": "2026-11-19",
+   "state": "ok",
+   "US": 21,
+   "BR": 7,
+   "ES": 7,
+   "MX": 0,
+   "DE": 17,
+   "FR": 4,
+   "all_territories": 154
+  },
+  {
+   "date": "2026-11-20",
+   "state": "ok",
+   "US": 28,
+   "BR": 14,
+   "ES": 4,
+   "MX": 0,
+   "DE": 11,
+   "FR": 2,
+   "all_territories": 157
+  },
+  {
+   "date": "2026-11-21",
+   "state": "ok",
+   "US": 17,
+   "BR": 25,
+   "ES": 4,
+   "MX": 1,
+   "DE": 6,
+   "FR": 4,
+   "all_territories": 135
+  },
+  {
+   "date": "2026-11-22",
+   "state": "ok",
+   "US": 39,
+   "BR": 18,
+   "ES": 8,
+   "MX": 0,
+   "DE": 10,
+   "FR": 13,
+   "all_territories": 235
+  },
+  {
+   "date": "2026-11-23",
+   "state": "ok",
+   "US": 21,
+   "BR": 34,
+   "ES": 5,
+   "MX": 2,
+   "DE": 12,
+   "FR": 6,
+   "all_territories": 171
+  },
+  {
+   "date": "2026-11-24",
+   "state": "ok",
+   "US": 17,
+   "BR": 38,
+   "ES": 7,
+   "MX": 3,
+   "DE": 11,
+   "FR": 8,
+   "all_territories": 173
+  },
+  {
+   "date": "2026-11-25",
+   "state": "ok",
+   "US": 29,
+   "BR": 35,
+   "ES": 13,
+   "MX": 0,
+   "DE": 9,
+   "FR": 8,
+   "all_territories": 227
+  },
+  {
+   "date": "2026-11-26",
+   "state": "ok",
+   "US": 19,
+   "BR": 15,
+   "ES": 4,
+   "MX": 1,
+   "DE": 12,
+   "FR": 4,
+   "all_territories": 138
+  },
+  {
+   "date": "2026-11-27",
+   "state": "ok",
+   "US": 21,
+   "BR": 17,
+   "ES": 1,
+   "MX": 2,
+   "DE": 8,
+   "FR": 3,
+   "all_territories": 125
+  },
+  {
+   "date": "2026-11-28",
+   "state": "ok",
+   "US": 12,
+   "BR": 13,
+   "ES": 1,
+   "MX": 1,
+   "DE": 5,
+   "FR": 12,
+   "all_territories": 147
+  },
+  {
+   "date": "2026-11-29",
+   "state": "ok",
+   "US": 12,
+   "BR": 13,
+   "ES": 4,
+   "MX": 0,
+   "DE": 25,
+   "FR": 9,
+   "all_territories": 203
+  },
+  {
+   "date": "2026-11-30",
+   "state": "ok",
+   "US": 18,
+   "BR": 21,
+   "ES": 5,
+   "MX": 3,
+   "DE": 26,
+   "FR": 6,
+   "all_territories": 228
+  },
+  {
+   "date": "2026-12-01",
+   "state": "ok",
+   "US": 11,
+   "BR": 23,
+   "ES": 6,
+   "MX": 3,
+   "DE": 9,
+   "FR": 2,
+   "all_territories": 185
+  }
+ ],
+ "pulled_at": "2026-12-02T22:35:21Z"
+}

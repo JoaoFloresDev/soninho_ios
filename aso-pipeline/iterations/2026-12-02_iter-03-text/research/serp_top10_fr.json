@@ -1,0 +1,2722 @@
+{
+  "alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:22:40+00:00",
+    "store": "fr",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:23:56+00:00",
+    "store": "fr",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm clock & sleep tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:25:11+00:00",
+    "store": "fr",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "alarm clock for heavy sleepers": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock offline": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm to wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarma despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme avec mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme avec musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme avec sons": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme calcul": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme défi": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme gros dormeur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme intelligente": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme mathématique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme maths": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme missions": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme musical": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme personnalisée": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme pour gros": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme progressive": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil fort": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil gratuit musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil intelligent": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme reveil musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme vibration": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarmes fortes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "analyse du cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "analyse sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "anti snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "anti-snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "application reveil musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aube": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "aurore": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "bien se lever": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "calcul mental": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "cycle de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "cycle du sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "cycle sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "défi": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "défi math": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "defis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "douce sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "douce sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "fort": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle alarm clock & sounds": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gros dormeur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gros dormeurs": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "heavy sleeper alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "horloge alarmes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "horloge réveil gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "horloge sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "intelligent du matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lampe réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "leger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lever de soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lever du soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lever tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "levez-vous tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumière": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumière douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumiere douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumiere douce sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumière du jour": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "lumière réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "maths": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "matin alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "matin alarme horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "matin avec horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mission alarm clock pro": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "musique de réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "musique de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "musique vous reveille": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "phase de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "puzzle alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "puzzle alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil à défis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil à missions": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil alarme forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil alarme maths": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil anti snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil anti-sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil aube": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil aurore": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil avec défis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil avec mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil avec mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil avec missions et défis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil calcul": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil calcul mental": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil casse tête": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil cycle de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil cycle sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil debout": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil défi": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil défis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil difficile": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil doux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil doux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil doux gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil du matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil en douceur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil en douceur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil et sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil facile": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil fort": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil gros dormeur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil gros dormeurs": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil gros dormeurs": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil hebdomadaire par jour": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil intelligent": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil intelligent": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil iphone gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil jeu": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil léger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil leger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lève-tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lever de soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lever du soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lumière": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil lumiere": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lumière douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lumière du jour": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lumière naturelle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil lumineux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil lumineux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil math": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil mathématique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil maths": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil matin et alarme forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil matin gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil matin musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil matin musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil mission": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil missions": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil musical": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil musique": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil musique gratuit": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil naturel": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil naturel doux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil oiseaux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil paresseux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil personnalisée": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil phase sommeil léger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil pour gros dormeur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil pour se lever": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil pour sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil progressif": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil puissant": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil qui sonne fort": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil qui sonne toujours": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sans répétition": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sans snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil science du sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil science du sommeil hq": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sommeil léger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sommeil profond": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sonnerie": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil sunrise": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil tout doux": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveil très fort": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveille matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveille matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveille-matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveille-toi": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "réveiller": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveiller": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ronflement": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sans répétition": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se lever": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se lever le matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se lever tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se réveiller": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se réveiller en douceur": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se réveiller le matin": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "se réveiller tôt": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "simulateur aube": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "simulateur d aube": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "simulateur d'aube": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "simulateur lever de soleil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sleep cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sleep tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm clock control": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "soleil lumiere": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "soleil lumiere douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil avec alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil et réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil horloge": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil léger": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil lourd": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sommeil profond": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie de réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie douce": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sonnerie réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "stop snooze": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "suivi cycle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "suivi de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "suivi du ronflement": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "suivi du sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "suivi sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock & sounds": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock -": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise app": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise lamp": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise réveil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise simulator": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sleep": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sunset alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "the sunrise alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tot": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tracker de sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "tracker sommeil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up light": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:26:26+00:00",
+    "store": "fr",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  }
+}

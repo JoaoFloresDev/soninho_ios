@@ -1,0 +1,642 @@
+{
+  "iter_id": "2026-12-02_iter-03-text",
+  "schema_version": 2,
+  "type": "text",
+  "mode": "small",
+  "mode_basis": {
+    "countries": [
+      "US",
+      "BR",
+      "ES",
+      "MX",
+      "DE",
+      "FR"
+    ],
+    "installs_30d": 49,
+    "by_country": {
+      "US": 13,
+      "BR": 7,
+      "ES": 5,
+      "MX": 0,
+      "DE": 13,
+      "FR": 11
+    },
+    "floor": 100,
+    "window": [
+      "2026-11-02",
+      "2026-12-01"
+    ],
+    "primary_metric": "positions",
+    "reading": "leitura DIRECIONAL — posição nos targets.positions contra termos intocados do mesmo app/store; não é instalação (o RR sai impresso com n como secundário)",
+    "fields_allowed": [
+      "name*",
+      "subtitle*",
+      "keywords"
+    ],
+    "decided_at": "2026-12-02"
+  },
+  "locale": "de-DE",
+  "field": "keywords",
+  "locales_all": [
+    "en-US",
+    "es-ES",
+    "pt-BR",
+    "de-DE",
+    "fr-FR",
+    "es-MX"
+  ],
+  "locales": {
+    "base": [
+      "en-US",
+      "es-ES",
+      "pt-BR"
+    ],
+    "extra": [
+      {
+        "locale": "es-MX",
+        "reason": "oportunidade MX pedida pelo João (fora do top-2: 7 instalações 1*/90d, abaixo do piso 30)",
+        "installs": 7,
+        "share_pct": 1.3
+      }
+    ],
+    "top2_by_installs_90d": {
+      "rule": "João 28/09/2026: base 3 + os 2 locales com mais instalações NOVAS (1*, nunca 7*) em 90 dias; piso 30 por locale",
+      "source": "_GambitStudio/scripts/asc/top_locales.py --app-id 6758740138 --days 90 --json → research/locales.json (generator top_locales.py)",
+      "generator": "top_locales.py",
+      "window": {
+        "start": "2026-09-03",
+        "end": "2026-12-01",
+        "days": 90
+      },
+      "total_installs_1star": 545,
+      "picks": [
+        {
+          "locale": "de-DE",
+          "countries": [
+            {
+              "cc": "DE",
+              "installs": 63
+            },
+            {
+              "cc": "CH",
+              "installs": 9
+            },
+            {
+              "cc": "AT",
+              "installs": 8
+            }
+          ],
+          "installs": 80,
+          "share_pct": 14.7,
+          "also_indexed": [
+            "en-GB",
+            "fr-FR",
+            "it"
+          ],
+          "notes": [
+            "CH lê de + fr + it + en-GB; default de-DE"
+          ]
+        },
+        {
+          "locale": "fr-FR",
+          "countries": [
+            {
+              "cc": "FR",
+              "installs": 51
+            }
+          ],
+          "installs": 51,
+          "share_pct": 9.4,
+          "also_indexed": [
+            "en-GB"
+          ],
+          "notes": []
+        }
+      ],
+      "base_reference": [
+        {
+          "locale": "en-US",
+          "installs": 44,
+          "share_pct": 8.1
+        },
+        {
+          "locale": "es-ES",
+          "installs": 42,
+          "share_pct": 7.7
+        },
+        {
+          "locale": "pt-BR",
+          "installs": 19,
+          "share_pct": 3.5
+        }
+      ],
+      "empty_slot_value": "sem tráfego suficiente (nenhum slot vazio nesta iteração)",
+      "copied_at_deploy": "2026-12-03"
+    }
+  },
+  "target_countries": [
+    "DE",
+    "AT",
+    "CH",
+    "BR"
+  ],
+  "target_countries_note": "storefronts cujo campo de busca muda: DE/AT/CH (de-DE keywords +uhr) + BR (variante 1 escolhida: name/subtitle pt-BR). description/promo/whatsNew mudam nos 39 locales mas não entram no índice de busca.",
+  "fields_changed": [
+    "keywords",
+    "name",
+    "subtitle",
+    "description",
+    "promotional_text",
+    "whats_new"
+  ],
+  "fields_unchanged": [],
+  "fields_detail": {
+    "name": "pt-BR → 'Sunrise: Alarme Despertador' (variante 1, escolhida 03/12); demais locales inalterados",
+    "subtitle": "pt-BR → 'Alarm Clock com Luz e Missões' (variante 1, escolhida 03/12); demais locales inalterados",
+    "keywords": "de-DE +uhr (96 → 100); en-US/pt-BR/es-ES/es-MX/fr-FR idênticos ao ar (variante 2 troca morning→tracker no en-US)",
+    "description": "reescrita honesta nos 6 locales (luz com condição, sono como estimativa, sem deep/REM, sem trial, sem preço) — só sobe com OK do João no texto",
+    "promotional_text": "vazio no ar nos 39 locales → escrito nos 6 — só sobe com OK do João no texto",
+    "whats_new": "1.5.0 nos 6 locales; fallback b14 no fix_dependent_sentences.txt; os outros 33 locales precisam de whatsNew + passe de correção antes de submeter",
+    "listing_scope": "description/promotional_text/whats_new nos 39 locales (6 do passe 1 + 33 do passe 2, 03/12), autorizado pelo João; listing_check.py exit 0"
+  },
+  "approach": "single-token keywords (de-DE) + listing honesto; name/subtitle estáveis; 2 variantes isoladas para decisão do João",
+  "approach_rationale": "Os campos de keyword estão em 96-99/100 e todo token segura composição rankeada (402 composições, 0 descobertas). Só o de-DE tem 4 chars livres: entra `uhr` (uhr wecker, apple-official 55). Nenhum token sai. A única alavanca com top 10 projetado em volume oficial é o name pt-BR com `despertador` (variante 1, custo: 31 composições mudam de peso). A outra alavanca mensurável é produto/listing (conversão), que depende do fix/wake-experience.",
+  "rationale": "iter-01 (−35% impressões de busca US/BR/ES/MX) tirou routine/tracker e saiu junto com prints + paywall; iter-02 (−26% FR) apostou só em pop-5. Esta não remove nada rankeado, só soma onde há espaço e volume oficial, mantém name/subtitle e isola a mudança de name do BR como variante com custo explícito.",
+  "status": "staged",
+  "started_at": "2026-12-02",
+  "planned_close_at": "2027-01-13",
+  "actual_closed_at": null,
+  "live_at": null,
+  "hypothesis": {
+    "if_we_change": "de-DE keywords +uhr (aufwachen,…,sonnenaufgang → uhr,aufwachen,…,sonnenaufgang; 100/100), sem tirar token, com name/subtitle intocados nos 6 locales",
+    "then_we_expect": "uhr wecker (apple-official 55) sai de OUT (251) para top 50-100 até o D28; impressões de busca DACH ≈ estáveis (14.7/dia) — posição sem impressão esperada, porque rank > #10 tem CTR ≈ 0",
+    "because": "wecker já está no name (7×) e uhr é a única palavra que falta; o top 10 proxy (iTunes 02/12) tem 6 apps do nicho e não é fechado por ratings (Clock/Apple 2.1k, Wecker & Timer 1.6k, apps com 13 e 4 ratings); mapa de proteção 100% coberto, então o custo de ranking é zero"
+  },
+  "success_criterion": {
+    "primary_metric": "search_impressions_per_day_target",
+    "primary_metric_source": "ASC App Analytics r14 Standard DAILY, Event=Impression, Source Type='App Store search', por território — impressions.py compare --app-id 6758740138 --live-at <live_at> --targets DE,AT,CH --window 28",
+    "secondary_metrics": [
+      "positions (targets.positions × termos intocados, pull_analytics.py positions)",
+      "installs_1star_per_day (pull_analytics.py, n < 30 = não dá pra saber)"
+    ],
+    "measurement_window": "28 dias antes × 28 dias depois do live_at (D14 = 1ª leitura, D28 = final)",
+    "noise_band": "±25 pp em torno da mediana do controle (p80 |desvio| = 26 pp em 69 janelas quietas, impressions.py 14/10/2026)",
+    "baseline": {
+      "search_impressions_per_day": {
+        "DE": 11.5,
+        "AT": 1.2,
+        "CH": 2.0,
+        "DACH_target": 14.7,
+        "BR": 21.1,
+        "US": 27.0,
+        "ES": 6.2,
+        "FR": 5.9,
+        "MX": 1.2,
+        "all_territories": 172.0,
+        "window": [
+          "2026-11-04",
+          "2026-12-01"
+        ],
+        "days": 28,
+        "source": "research/impressions_r14_by_territory_28d_2026-12-02.json (DE/BR/US/ES/FR/MX/all) + cache r14 _GambitStudio/cache/analytics_r14/6758740138 (AT/CH, mesma janela)",
+        "trend": "série semanal flat ~1.1-1.3k impressões de busca/semana desde meados de outubro (research/impressions_r14_daily_2026-12-02.json)"
+      },
+      "installs_1star_record": {
+        "value_45d": 223,
+        "per_day": 4.96,
+        "window": [
+          "2026-10-18",
+          "2026-12-01"
+        ],
+        "method": "pull_analytics.py (Sales Report 1* — a série que o `final` lê) — NÚMERO DE REGISTRO",
+        "source": "research/baselines.json"
+      },
+      "installs_1star_kill_or_scale": {
+        "per_day": 5.0,
+        "revenue_45d_usd": 29.65,
+        "trend": "flat",
+        "verdict": "WATCH",
+        "method": "kill_or_scale.py 45d corridos (2º parser do mesmo cache; divergência 0.0 vs registro)"
+      },
+      "installs_1star_30d_by_country": {
+        "US": 13,
+        "BR": 7,
+        "ES": 5,
+        "MX": 0,
+        "DE": 13,
+        "FR": 11,
+        "window": [
+          "2026-11-02",
+          "2026-12-01"
+        ],
+        "source": "pull_analytics.py mode"
+      },
+      "ratings": "dado apenas (rating-first abolido pelo João 02/12): br 2 ratings média 5.0; demais stores 0",
+      "captured_at": "2026-12-02"
+    },
+    "targets": {
+      "conservador": {
+        "search_impressions_per_day_DACH": 14.7,
+        "rule": "Δ DACH ≥ 0 e não 'piorou' no impressions.py compare (≥ mediana do controle − 25 pp)",
+        "positions": "uhr wecker indexado (≠ 251) no D14"
+      },
+      "bold": {
+        "search_impressions_per_day_DACH": 16.9,
+        "rule": "'ganhou' no impressions.py compare: Δ ≥ +15% E ≥ mediana do controle + 25 pp",
+        "positions": "uhr wecker ≤ #100 no D28",
+        "is_official_target": true,
+        "projection_note": "a projeção da proposta principal é 'posição sem impressão esperada' (alvo top 50-100, CTR >#10 = 0): o alvo bold está escrito para o veredito do script, não como previsão"
+      },
+      "aspiracional_90d": {
+        "search_impressions_per_day_DACH": 18.4,
+        "rule": "+25% em 90 dias, só se uhr wecker entrar no top 30 e o próximo token (aufgaben, wecker mit aufgaben 49) entrar na iter-04",
+        "note": "aspiracional, sem probabilidade calculada"
+      }
+    },
+    "go_no_go_threshold": "D28: DACH 'não mudou' com uhr wecker indexado = o campo de keyword está saturado; próxima alavanca é name BR (variante 1) ou conversão (listing/prints), não mais token"
+  },
+  "targets": {
+    "positions": [
+      {
+        "term": "uhr wecker",
+        "store": "de",
+        "baseline_rank": 251,
+        "target_rank": 100,
+        "volume_source": "apple-official",
+        "official_pop": 55,
+        "role": "bet",
+        "note": "OUT Astro 25/11 · >154 iTunes 02/12; analista: top 50-100"
+      },
+      {
+        "term": "wecker uhr",
+        "store": "de",
+        "baseline_rank": 251,
+        "target_rank": 100,
+        "volume_source": "apple-below-cutoff",
+        "role": "bet",
+        "note": "feeder do mesmo token (pop 5, LOTTERY)"
+      },
+      {
+        "term": "wecker",
+        "store": "de",
+        "baseline_rank": 251,
+        "target_rank": 250,
+        "volume_source": "apple-official",
+        "official_pop": 65,
+        "role": "head-check",
+        "note": "UNWINNABLE (Alarmy 15.3k); alvo = só aparecer no top 250 (sinal de que o uhr arrasta a head) — 250, não 251, pra que o 'hit' não seja automático na régua do pull_analytics.py positions"
+      },
+      {
+        "term": "despertador",
+        "store": "br",
+        "baseline_rank": 27,
+        "target_rank": 8,
+        "volume_source": "apple-official",
+        "official_pop": 62,
+        "role": "bet",
+        "source_variant": "br-despertador-name"
+      },
+      {
+        "term": "alarme despertador",
+        "store": "br",
+        "baseline_rank": 19,
+        "target_rank": 6,
+        "volume_source": "apple-official",
+        "official_pop": 52,
+        "note": "Astro 25/11 #19; iTunes 02/12 #71 (proxy)",
+        "role": "bet",
+        "source_variant": "br-despertador-name"
+      },
+      {
+        "term": "relogio despertador",
+        "store": "br",
+        "baseline_rank": 29,
+        "target_rank": 20,
+        "volume_source": "apple-official",
+        "official_pop": 50,
+        "role": "bet",
+        "source_variant": "br-despertador-name"
+      }
+    ],
+    "baseline_method": {
+      "de": "Astro snapshot 25/11 (ordem da busca da App Store; 7 dias de idade) + iTunes Search API 02/12 como proxy (ordem ≠ busca da App Store) — #105",
+      "br": "idem",
+      "us": "idem",
+      "es": "idem",
+      "mx": "idem",
+      "fr": "idem",
+      "re_measure": "Astro MCP fora do ar em 02/12 (mcpServerEnabled volta a false ao abrir o app; só o João reativa): re-medir todos os baseline_rank no D0 com o Astro de volta, antes de gravar metrics/d00_baseline.json"
+    },
+    "controls": "termos rastreados intocados do mesmo store, calculados pelo pull_analytics.py positions (ex. de: licht wecker #7, wecker für langschläfer #8, lichtwecker #10, sonnenaufgang-wecker #11)",
+    "verdict_rule": "ganhou-posição = mediana Δ(alvo) − mediana Δ(intocados) ≥ 10 posições E ≥ 1 alvo no target_rank (pull_analytics.py positions)",
+    "visibility": {
+      "definition": "Σ pop oficial × CTR(rank) só em termos apple-official; CTR #1 0.28 · #2 0.06 · #3 0.03 · 4-10 0.01 · >10 0",
+      "de_before": 0.0,
+      "de_at_target": 0.0,
+      "br_variant1_before": 0.0,
+      "br_variant1_at_target": 1.14
+    },
+    "note": "baseline_rank = rank no D0 (ausente = 251); volume_source ∈ apple-official | apple-below-cutoff | apple-ads-search-terms | not-verified"
+  },
+  "variants": [
+    {
+      "id": "br-despertador-name",
+      "path": "proposed/variants/br-despertador-name/pt-BR/",
+      "locale": "pt-BR",
+      "decision": "João",
+      "fields": {
+        "name": [
+          "Sunrise Alarm Clock Alarme",
+          "Sunrise: Alarme Despertador"
+        ],
+        "subtitle": [
+          "Despertador com Luz e Missões",
+          "Alarm Clock com Luz e Missões"
+        ],
+        "keywords": "inalterado"
+      },
+      "target_countries_added": [
+        "BR"
+      ],
+      "baseline_search_impressions_per_day": 21.1,
+      "targets": {
+        "conservador": 21.1,
+        "bold": 24.3,
+        "rule_bold": "Δ ≥ +15% E ≥ mediana do controle + 25 pp"
+      },
+      "targets_positions": [
+        {
+          "term": "despertador",
+          "store": "br",
+          "baseline_rank": 27,
+          "target_rank": 8,
+          "volume_source": "apple-official",
+          "official_pop": 62
+        },
+        {
+          "term": "alarme despertador",
+          "store": "br",
+          "baseline_rank": 19,
+          "target_rank": 6,
+          "volume_source": "apple-official",
+          "official_pop": 52,
+          "note": "Astro 25/11 #19; iTunes 02/12 #71 (proxy)"
+        },
+        {
+          "term": "relogio despertador",
+          "store": "br",
+          "baseline_rank": 29,
+          "target_rank": 20,
+          "volume_source": "apple-official",
+          "official_pop": 50
+        }
+      ],
+      "cost": "31 composições rankeadas mudam de peso (36 referências de token), 0 descobertas; alarm/clock descem name→subtitle: sunrise alarm clock #2, sunrise alarm #18; despertador sai do mesmo campo de luz/missões: despertador com luz #5",
+      "rollback_triggers": [
+        "a partir do D14: sunrise alarm clock (br) pior que #5 ou despertador com luz pior que #10, sustentado 7 dias",
+        "BR impressões de busca 'piorou' no impressions.py compare no D14"
+      ],
+      "evidence_against": "0 de 5 reescritas de name/subtitle do lab subiram impressões (−3% a −38%); essas tiraram palavras, esta não tira nenhuma",
+      "if_chosen": "mover targets_positions para targets.positions e BR para target_countries antes do deploy",
+      "chosen": true,
+      "chosen_at": "2026-12-03",
+      "chosen_said": "\"segue\" (03/12, após o resumo) + \"sem pedir autorização, só faz, tudo liberado\"",
+      "applied_to": "proposed/metadata/pt-BR/{name,subtitle}.txt (copiado da variante em 03/12 pelo aso-deployer plan; keywords idênticas)"
+    },
+    {
+      "id": "us-fix-sleep-tracker",
+      "path": "proposed/variants/us-fix-sleep-tracker/en-US/",
+      "locale": "en-US",
+      "decision": "João",
+      "condition": "só se FIX-SLEEP (fix/wake-experience 3305099) estiver na versão portadora",
+      "fields": {
+        "keywords": [
+          "…,lamp,morning,sleep,…",
+          "…,lamp,tracker,sleep,…"
+        ]
+      },
+      "target_countries_added": [
+        "US"
+      ],
+      "baseline_search_impressions_per_day": 27.0,
+      "targets": {
+        "conservador": 27.0,
+        "bold": 31.1,
+        "rule_bold": "Δ ≥ +15% E ≥ mediana do controle + 25 pp"
+      },
+      "positions_note": "sleep tracker (apple-official 62) OUT e UNWINNABLE (ShutEye 351k, SleepWatch 328k, Sleep Cycle 33k no top 3): sem alvo de posição; se escolhida, o modo small exige ≥ 3 termos us em targets.positions (sleep tracker, alarm clock & sleep tracker, sleep tracker free, todos 251 no D0)",
+      "expected_term": "sleep tracker → backlog B4 (= FIX-SLEEP)",
+      "removed_token": "morning (0 composição rankeada em qualquer store)",
+      "chosen": false,
+      "chosen_at": "2026-12-03",
+      "not_chosen_note": "João escolheu só a variante 1 (03/12)"
+    }
+  ],
+  "carrier_version": {
+    "version": "1.5.0",
+    "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "release_type": "AFTER_APPROVAL"
+  },
+  "carrier_plan": {
+    "editable_version": {
+      "version": "1.5.0",
+      "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "release_type": "AFTER_APPROVAL",
+      "app_info_id": "c757580b-4e34-460a-954b-f4ee88321679",
+      "created": "2026-12-03 (coordenador, via API)"
+    },
+    "live": {
+      "version": "1.4.0",
+      "id": "64ed2a05-d40f-4e2d-b8c4-77cf5db9bc6e",
+      "state": "READY_FOR_SALE"
+    },
+    "recommended": "1.5.0 (provisória) a partir de fix/wake-experience (3305099): o listing honesto e os termos de luz/sono dependem do fix",
+    "tradeoff": "lição #4 do lab (Sunrise 1.4.0 = texto + prints + paywall num build → −41% impressões, ilegível): portadora produto+texto deixa a leitura de ASO 'não isolável'",
+    "alternative": "1.4.1 só-texto rebuild de release/1.4.0-b14 com o listing fallback (sem as 14 frases FIX-*): medição mais limpa, mas a reclamação do review 1★ (luz não funciona) continua verdadeira",
+    "blocker": "1.5.0 precisa de whatsNew + passe de correção nos outros 33 locales (ainda prometem luz incondicional e fases do sono) antes de submeter",
+    "open_question": "lançar uma versão nova com o PPO 'Sunrise Prints A-B-C 2026-10-19' rodando (20/10 → 18/01/2027) afeta o teste? Não verificado — checar antes de marcar a data; o João fecha o PPO, o pipeline nunca o para",
+    "decided_by": "João",
+    "text_only_accepted": {
+      "accepted": true,
+      "by": "João",
+      "at": "2026-12-03",
+      "said": "\"segue\" (03/12, após o resumo) + \"sem pedir autorização, só faz, tudo liberado\"",
+      "rides_along": [
+        "fix/wake-experience (luz na cabeceira, rampa, tons, sono estimado)",
+        "paywall/no-trial",
+        "Slumber fixes"
+      ],
+      "reading": "confounder da medição (não isolável), não bloqueio"
+    }
+  },
+  "quarantine": {
+    "before_days": 14,
+    "after_days": 30,
+    "rule": "release/PPO/texto 14 d antes ou 30 d depois do live_at = confounder (F04); informativa desde 21/10/2026, nunca bloqueia o deploy",
+    "known_confounders": [
+      "PPO 'Sunrise Prints A-B-C 2026-10-19' RUNNING 20/10/2026 → 18/01/2027 (atravessa o D0)",
+      "se a portadora for a 1.5.0: mudança de produto (luz na cabeceira, rampa, 10 tons, sono estimado) no mesmo build do texto",
+      "portadora 1.5.0 = produto (fix/wake-experience + paywall sem trial + Slumber) + texto no mesmo build — aceito pelo João 03/12",
+      "listing (description/promo/whatsNew) reescrito nos 39 locales no mesmo build"
+    ]
+  },
+  "cadence": {
+    "anchor": "started_at",
+    "note": "datas provisórias (D0 = live_at, o dia em que a versão portadora fica READY_FOR_SALE); o scan recalcula a partir do live_at quando ele existir. D14 real = live_at + 14",
+    "checkpoints": [
+      {
+        "day": 7,
+        "date": "2026-12-09",
+        "purpose": "só status de re-index (uhr wecker / wecker uhr indexaram no de?) — sem veredito, sem rollback"
+      },
+      {
+        "day": 14,
+        "date": "2026-12-16",
+        "purpose": "1ª leitura: impressions.py compare --targets DE,AT,CH (+BR/US se variante) × outros países × mediana do controle; pull_analytics.py positions --day 14"
+      },
+      {
+        "day": 28,
+        "date": "2026-12-30",
+        "purpose": "final: pull_analytics.py final --write-meta (+ impressions.py compare --window 28)"
+      }
+    ],
+    "rollback_triggers": [
+      "só a partir do D14: impressões de busca DACH 'piorou' (≤ −15% e ≤ mediana do controle − 25 pp) sustentado 7 dias → tirar uhr",
+      "só a partir do D14: licht wecker (#7) ou wecker für langschläfer (#8) caem > 10 posições sustentado 7 dias",
+      "variante 1: ver variants[0].rollback_triggers"
+    ],
+    "escalation_triggers": [
+      "uhr wecker ≤ #30 antes do D14 → iter-04 abre wecker mit aufgaben (49, precisa de 9 chars)",
+      "variante 1 com despertador ≤ #8 no D14 → considerar relogio no subtitle do BR (relogio despertador 50)"
+    ],
+    "d0_check_at": "2026-12-04",
+    "d0_check_note": "dia seguinte ao deploy (03/12); 1.5.0 ainda sem build e não submetida — submissão prevista 03-04/12 com release automático após aprovação. O aso-d0-recorder re-agenda até a portadora ficar READY_FOR_SALE; checkpoints D7/D14/D28 recalculados a partir do live_at."
+  },
+  "research_done": true,
+  "research_files": [
+    "research/locales.json",
+    "research/asc_state.json",
+    "research/baselines.json",
+    "research/impressions_r14_by_territory_28d_2026-12-02.json",
+    "research/impressions_r14_daily_2026-12-02.json",
+    "research/impressions_r14_daily_target_2026-12-02.json",
+    "research/composition_rationale.md",
+    "research/protection_map_coverage_iter-03.csv",
+    "research/serp_winnability_us.csv",
+    "research/serp_winnability_br.csv",
+    "research/serp_winnability_es.csv",
+    "research/serp_winnability_mx.csv",
+    "research/serp_winnability_de.csv",
+    "research/serp_winnability_fr.csv",
+    "research/term_fit_en-US.csv",
+    "research/term_fit_pt-BR.csv",
+    "research/term_fit_es-ES.csv",
+    "research/term_fit_es-MX.csv",
+    "research/term_fit_de-DE.csv",
+    "research/term_fit_fr-FR.csv",
+    "research/apple_popularity_en-US_2026-12-02.json",
+    "research/apple_popularity_pt-BR_2026-12-02.json",
+    "research/apple_popularity_es-ES_2026-12-02.json",
+    "research/apple_popularity_es-MX_2026-12-02.json",
+    "research/apple_popularity_de-DE_2026-12-02.json",
+    "research/apple_popularity_fr-FR_2026-12-02.json",
+    "research/longtails_us_2026-12-02.csv",
+    "research/longtails_br_2026-12-02.csv",
+    "research/longtails_es_2026-12-02.csv",
+    "research/longtails_mx_2026-12-02.csv",
+    "research/longtails_de_2026-12-02.csv",
+    "research/longtails_fr_2026-12-02.csv",
+    "research/itunes_search_rank_2026-12-02.json",
+    "research/feature_backlog.md",
+    "research/app_feature_inventory.md",
+    "research/paywall_findings.md",
+    "research/paywall_claims.csv",
+    "research/listing_changes.md",
+    "research/listing_audit_live.json",
+    "research/listing_audit_proposed.json",
+    "research/listing_audit_fallback_b14.json",
+    "research/market/",
+    "research/ratings_by_store.json",
+    "research/reviews_asc_2026-12-02.json",
+    "research/tags_us.md",
+    "research/competitors.md"
+  ],
+  "cpp_candidates": [
+    {
+      "id": "CPP-1 luz/amanhecer",
+      "tokens": {
+        "en-US": [
+          "sunlight",
+          "lamp",
+          "dawn",
+          "sun"
+        ],
+        "pt-BR": [
+          "amanhecer"
+        ],
+        "es-ES": [
+          "amanecer"
+        ],
+        "es-MX": [
+          "amanecer"
+        ],
+        "de-DE": [
+          "sonnenaufgang"
+        ],
+        "fr-FR": [
+          "aube"
+        ]
+      },
+      "prints": "1-3 = tela Sunrise tocando, modo cabeceira (FIX-LIGHT), rampa de luz+som",
+      "gate": "FIX-LIGHT na loja + fim do PPO-02 (18/01/2027) + ≥ 1k impressões de busca/mês no store",
+      "source": "research/serp_winnability_*.csv (coluna CPP Candidate)",
+      "status": "proposta — criação só quando o João escolher"
+    }
+  ],
+  "deployed": false,
+  "results": {
+    "baseline": null,
+    "checkpoints": [],
+    "final": null
+  },
+  "verdict": null,
+  "promoted_to_current": false,
+  "notes": "Stage 6 (aso-reporter) 02/12/2026. Proposta principal = 1 token (de-DE uhr); en-US/pt-BR/es-ES/es-MX/fr-FR byte-idênticos ao ar. Conclusão honesta: o campo de keyword está saturado (96-99/100, 402 composições rankeadas protegidas); as alavancas mensuráveis são o name BR (variante 1) e o produto/listing (conversão). Rating-first abolido pelo João em 02/12: ratings são só dado. Astro MCP fora do ar o dia todo: posições = Astro 25/11 + proxy iTunes 02/12; re-medir no D0. Listing (description/promo/whatsNew, 6 locales) só sobe com OK explícito do João no texto. Paywall: 6 claims PARTIAL (research/paywall_findings.md) = item de código do app, não de ASO. No deploy, no PATCH nesta etapa.",
+  "staged_at": "2026-12-03",
+  "deploy_timestamp": "2026-12-03T11:53:14-03:00",
+  "deploy": {
+    "at": "2026-12-03T11:53:14-03:00",
+    "by": "aso-deployer (apply)",
+    "authorization": "\"segue\" (03/12, após o resumo) + \"sem pedir autorização, só faz, tudo liberado\"",
+    "fields_applied": 120,
+    "fields_planned": 120,
+    "applied": {
+      "index": {
+        "de-DE": [
+          "keywords"
+        ],
+        "pt-BR": [
+          "name",
+          "subtitle"
+        ]
+      },
+      "listing": "description/promotional_text/whats_new nos 39 locales"
+    },
+    "restored": [],
+    "accepted_losses": [],
+    "gate_submittable": {
+      "exit": 0,
+      "file": "metrics/gate_submittable_2026-12-03.json"
+    },
+    "age_rating_nulls": [],
+    "pre_patch_snapshot": "deploy/pre_patch_editable_snapshot.json",
+    "rollback": "PATCH de volta dos valores em deploy/pre_patch_editable_snapshot.json (comando em deploy/handoff.json apply.rollback)",
+    "notes": [
+      "Nota de medição (não proibição): PPO 'Sunrise Prints A-B-C 2026-10-19' rodando 20/10/2026 → 18/01/2027 atravessa o D0 e live_at+30 — confounder; leitura do texto = 'ganhou, não isolável'.",
+      "Nota de medição: portadora 1.5.0 não é só texto (fix/wake-experience, paywall sem trial, Slumber fixes) + listing reescrito nos 39 locales no mesmo build — aceito pelo João 03/12; confounder.",
+      "Qualquer outro PPO ou release até live_at + 30 será lido como confounder."
+    ]
+  }
+}

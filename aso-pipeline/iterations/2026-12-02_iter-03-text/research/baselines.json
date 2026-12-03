@@ -1,0 +1,20 @@
+{
+  "app_id": "6758740138",
+  "window": [
+    "2026-10-18",
+    "2026-12-01"
+  ],
+  "days": 45,
+  "installs_1star": 223,
+  "updates_7star": 6,
+  "method_of_record": "pull_analytics.py (Sales 1* — a série que o `final` lê)",
+  "compare": {
+    "state": "ok",
+    "record": 223,
+    "other": 223,
+    "divergence": 0.0,
+    "tolerance": 0.1,
+    "ok": true,
+    "other_method": "kill_or_scale.count_cached (2º parser, mesmo cache)"
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "total_installs": 545,
+  "top2": [
+    {
+      "locale": "de-DE",
+      "installs": 80,
+      "countries": [
+        {
+          "cc": "DE",
+          "installs": 63
+        },
+        {
+          "cc": "CH",
+          "installs": 9
+        },
+        {
+          "cc": "AT",
+          "installs": 8
+        }
+      ],
+      "also_indexed": [
+        "en-GB",
+        "fr-FR",
+        "it"
+      ],
+      "notes": [
+        "CH lê de + fr + it + en-GB; default de-DE"
+      ],
+      "share_pct": 14.7,
+      "excluded": false
+    },
+    {
+      "locale": "fr-FR",
+      "installs": 51,
+      "countries": [
+        {
+          "cc": "FR",
+          "installs": 51
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 9.4,
+      "excluded": false
+    }
+  ],
+  "ranking": [
+    {
+      "locale": "de-DE",
+      "installs": 80,
+      "countries": [
+        {
+          "cc": "DE",
+          "installs": 63
+        },
+        {
+          "cc": "CH",
+          "installs": 9
+        },
+        {
+          "cc": "AT",
+          "installs": 8
+        }
+      ],
+      "also_indexed": [
+        "en-GB",
+        "fr-FR",
+        "it"
+      ],
+      "notes": [
+        "CH lê de + fr + it + en-GB; default de-DE"
+      ],
+      "share_pct": 14.7,
+      "excluded": false
+    },
+    {
+      "locale": "fr-FR",
+      "installs": 51,
+      "countries": [
+        {
+          "cc": "FR",
+          "installs": 51
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 9.4,
+      "excluded": false
+    },
+    {
+      "locale": "en-US",
+      "installs": 44,
+      "countries": [
+        {
+          "cc": "US",
+          "installs": 44
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 8.1,
+      "excluded": true
+    },
+    {
+      "locale": "es-ES",
+      "installs": 42,
+      "countries": [
+        {
+          "cc": "ES",
+          "installs": 42
+        }
+      ],
+      "also_indexed": [
+        "ca",
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 7.7,
+      "excluded": true
+    },
+    {
+      "locale": "nl-NL",
+      "installs": 39,
+      "countries": [
+        {
+          "cc": "NL",
+          "installs": 26
+        },
+        {
+          "cc": "BE",
+          "installs": 13
+        }
+      ],
+      "also_indexed": [
+        "en-GB",
+        "fr-FR"
+      ],
+      "notes": [
+        "BE lê nl + fr + en-GB; default nl-NL"
+      ],
+      "share_pct": 7.2,
+      "excluded": false
+    },
+    {
+      "locale": "pl",
+      "installs": 33,
+      "countries": [
+        {
+          "cc": "PL",
+          "installs": 33
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 6.1,
+      "excluded": false
+    },
+    {
+      "locale": "en-GB",
+      "installs": 27,
+      "countries": [
+        {
+          "cc": "GB",
+          "installs": 15
+        },
+        {
+          "cc": "GE",
+          "installs": 3
+        },
+        {
+          "cc": "LV",
+          "installs": 2
+        },
+        {
+          "cc": "PK",
+          "installs": 2
+        },
+        {
+          "cc": "IE",
+          "installs": 1
+        },
+        {
+          "cc": "JM",
+          "installs": 1
+        },
+        {
+          "cc": "NP",
+          "installs": 1
+        },
+        {
+          "cc": "RS",
+          "installs": 1
+        },
+        {
+          "cc": "SG",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [
+        "en-AU",
+        "zh-Hans"
+      ],
+      "notes": [],
+      "share_pct": 5.0,
+      "excluded": false
+    },
+    {
+      "locale": "it",
+      "installs": 25,
+      "countries": [
+        {
+          "cc": "IT",
+          "installs": 25
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 4.6,
+      "excluded": false
+    },
+    {
+      "locale": "ar-SA",
+      "installs": 24,
+      "countries": [
+        {
+          "cc": "SA",
+          "installs": 10
+        },
+        {
+          "cc": "IQ",
+          "installs": 4
+        },
+        {
+          "cc": "DZ",
+          "installs": 3
+        },
+        {
+          "cc": "EG",
+          "installs": 3
+        },
+        {
+          "cc": "MA",
+          "installs": 3
+        },
+        {
+          "cc": "KW",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 4.4,
+      "excluded": false
+    },
+    {
+      "locale": "en-CA",
+      "installs": 19,
+      "countries": [
+        {
+          "cc": "CA",
+          "installs": 19
+        }
+      ],
+      "also_indexed": [
+        "fr-CA"
+      ],
+      "notes": [
+        "CA lê en-CA + fr-CA; o Sales Report não traz idioma — default en-CA"
+      ],
+      "share_pct": 3.5,
+      "excluded": false
+    },
+    {
+      "locale": "pt-BR",
+      "installs": 19,
+      "countries": [
+        {
+          "cc": "BR",
+          "installs": 19
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 3.5,
+      "excluded": true
+    },
+    {
+      "locale": "sv",
+      "installs": 19,
+      "countries": [
+        {
+          "cc": "SE",
+          "installs": 19
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 3.5,
+      "excluded": false
+    },
+    {
+      "locale": "en-AU",
+      "installs": 13,
+      "countries": [
+        {
+          "cc": "AU",
+          "installs": 13
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 2.4,
+      "excluded": false
+    },
+    {
+      "locale": "ja",
+      "installs": 12,
+      "countries": [
+        {
+          "cc": "JP",
+          "installs": 12
+        }
+      ],
+      "also_indexed": [
+        "en-US"
+      ],
+      "notes": [],
+      "share_pct": 2.2,
+      "excluded": false
+    },
+    {
+      "locale": "ko",
+      "installs": 11,
+      "countries": [
+        {
+          "cc": "KR",
+          "installs": 11
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 2.0,
+      "excluded": false
+    },
+    {
+      "locale": "ru",
+      "installs": 10,
+      "countries": [
+        {
+          "cc": "RU",
+          "installs": 8
+        },
+        {
+          "cc": "BY",
+          "installs": 1
+        },
+        {
+          "cc": "KG",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 1.8,
+      "excluded": false
+    },
+    {
+      "locale": "pt-PT",
+      "installs": 9,
+      "countries": [
+        {
+          "cc": "PT",
+          "installs": 9
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 1.7,
+      "excluded": false
+    },
+    {
+      "locale": "cs",
+      "installs": 8,
+      "countries": [
+        {
+          "cc": "CZ",
+          "installs": 8
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 1.5,
+      "excluded": false
+    },
+    {
+      "locale": "no",
+      "installs": 8,
+      "countries": [
+        {
+          "cc": "NO",
+          "installs": 8
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 1.5,
+      "excluded": false
+    },
+    {
+      "locale": "es-MX",
+      "installs": 7,
+      "countries": [
+        {
+          "cc": "CL",
+          "installs": 2
+        },
+        {
+          "cc": "CO",
+          "installs": 2
+        },
+        {
+          "cc": "BO",
+          "installs": 1
+        },
+        {
+          "cc": "EC",
+          "installs": 1
+        },
+        {
+          "cc": "MX",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 1.3,
+      "excluded": false
+    },
+    {
+      "locale": "zh-Hans",
+      "installs": 6,
+      "countries": [
+        {
+          "cc": "CN",
+          "installs": 6
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 1.1,
+      "excluded": false
+    },
+    {
+      "locale": "he",
+      "installs": 5,
+      "countries": [
+        {
+          "cc": "IL",
+          "installs": 5
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.9,
+      "excluded": false
+    },
+    {
+      "locale": "zh-Hant",
+      "installs": 5,
+      "countries": [
+        {
+          "cc": "TW",
+          "installs": 5
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.9,
+      "excluded": false
+    },
+    {
+      "locale": "fi",
+      "installs": 4,
+      "countries": [
+        {
+          "cc": "FI",
+          "installs": 4
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.7,
+      "excluded": false
+    },
+    {
+      "locale": "ro",
+      "installs": 3,
+      "countries": [
+        {
+          "cc": "RO",
+          "installs": 2
+        },
+        {
+          "cc": "MD",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.6,
+      "excluded": false
+    },
+    {
+      "locale": "sk",
+      "installs": 2,
+      "countries": [
+        {
+          "cc": "SK",
+          "installs": 2
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.4,
+      "excluded": false
+    },
+    {
+      "locale": "tr",
+      "installs": 2,
+      "countries": [
+        {
+          "cc": "TR",
+          "installs": 2
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.4,
+      "excluded": false
+    },
+    {
+      "locale": "uk",
+      "installs": 2,
+      "countries": [
+        {
+          "cc": "UA",
+          "installs": 2
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.4,
+      "excluded": false
+    },
+    {
+      "locale": "vi",
+      "installs": 2,
+      "countries": [
+        {
+          "cc": "VN",
+          "installs": 2
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.4,
+      "excluded": false
+    },
+    {
+      "locale": "da",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "DK",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "hi",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "IN",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [
+        "en-IN não é locale de storefront; a Índia indexa hi + en-GB"
+      ],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "hr",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "HR",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "hu",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "HU",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "id",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "ID",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "ms",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "MY",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    },
+    {
+      "locale": "th",
+      "installs": 1,
+      "countries": [
+        {
+          "cc": "TH",
+          "installs": 1
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 0.2,
+      "excluded": false
+    }
+  ],
+  "base": [
+    {
+      "locale": "en-US",
+      "installs": 44,
+      "countries": [
+        {
+          "cc": "US",
+          "installs": 44
+        }
+      ],
+      "also_indexed": [],
+      "notes": [],
+      "share_pct": 8.1,
+      "excluded": true
+    },
+    {
+      "locale": "es-ES",
+      "installs": 42,
+      "countries": [
+        {
+          "cc": "ES",
+          "installs": 42
+        }
+      ],
+      "also_indexed": [
+        "ca",
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 7.7,
+      "excluded": true
+    },
+    {
+      "locale": "pt-BR",
+      "installs": 19,
+      "countries": [
+        {
+          "cc": "BR",
+          "installs": 19
+        }
+      ],
+      "also_indexed": [
+        "en-GB"
+      ],
+      "notes": [],
+      "share_pct": 3.5,
+      "excluded": true
+    }
+  ],
+  "unmapped": {
+    "MR": 2,
+    "UG": 1,
+    "LY": 2,
+    "AL": 2
+  },
+  "floor": 30,
+  "generator": "top_locales.py",
+  "app_id": "6758740138",
+  "days": 90,
+  "window": {
+    "start": "2026-09-03",
+    "end": "2026-12-01",
+    "days_with_data": 90
+  },
+  "method": "Sales Report SALES/SUMMARY/DAILY, Product Type 1* only (LEARNINGS #53), por Country Code",
+  "exclude": [
+    "en-US",
+    "es-ES",
+    "pt-BR"
+  ],
+  "requests_made": 0,
+  "computed_at": "2026-12-02"
+}

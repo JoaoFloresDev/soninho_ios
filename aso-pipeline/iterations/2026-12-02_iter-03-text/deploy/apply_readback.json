@@ -1,0 +1,925 @@
+{
+ "at": "2026-12-03T11:51:40",
+ "version_id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
+ "app_info_id": "c757580b-4e34-460a-954b-f4ee88321679",
+ "results": {
+  "ar-SA": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ca": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "cs": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "da": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "de-DE": {
+   "keywords": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "el": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "en-AU": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "en-CA": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "en-GB": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "en-US": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "es-ES": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "es-MX": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "fi": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "fr-CA": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "fr-FR": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "he": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "hi": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "hr": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "hu": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "id": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "it": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ja": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ko": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ms": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "nl-NL": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "no": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "pl": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "pt-BR": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "name": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "subtitle": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "pt-PT": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ro": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "ru": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "sk": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "sv": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "th": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "tr": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "uk": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "vi": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "zh-Hans": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  },
+  "zh-Hant": {
+   "description": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "promotionalText": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   },
+   "whatsNew": {
+    "applied": true,
+    "readback_ok": true,
+    "created": false,
+    "restored": false,
+    "changed_vs_editable_before": true
+   }
+  }
+ }
+}

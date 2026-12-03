@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "status": "PASS",
+      "check": "listing.version",
+      "message": "IOS 1.5.0 (PREPARE_FOR_SUBMISSION)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.junk",
+      "message": "sem lixo em description/promo",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.free_claim",
+      "message": "nenhum 'grátis' absoluto sem qualificador",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.claim_no_api",
+      "message": "1 feature(s) prometida(s), todas com API no source",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.no_ads",
+      "message": "nenhum \"sem anúncios\" como benefício",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.description_empty",
+      "message": "description presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.whatsnew_empty",
+      "message": "whatsNew presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.promo_regressed",
+      "message": "nenhum promo perdido entre as versões",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.age_social",
+      "message": "pergunta de social media respondida (socialMedia = False)",
+      "learning": "",
+      "fix": ""
+    }
+  ]
+}

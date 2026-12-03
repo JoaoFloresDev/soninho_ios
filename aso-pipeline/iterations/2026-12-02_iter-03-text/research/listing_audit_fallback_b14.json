@@ -1,0 +1,124 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "status": "PASS",
+      "check": "listing.junk",
+      "message": "sem lixo em description/promo",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.language",
+      "message": "descriptions no idioma do locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.first_sentence",
+      "message": "1ª frase dentro da régua",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.free_claim",
+      "message": "nenhum 'grátis' absoluto sem qualificador",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.claim_no_api",
+      "message": "1 feature(s) prometida(s), todas com API no source",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.key_feature_coverage",
+      "message": "features-chave em 100% dos locales",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.claim_parity",
+      "message": "locales com ≥ 70% das promessas do en-US",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.other_store",
+      "message": "sem outra loja nem preço em name/subtitle",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.no_ads",
+      "message": "nenhum \"sem anúncios\" como benefício",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.promo_missing",
+      "message": "promo preenchido em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.promo_length",
+      "message": "promo ≤ 170",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.kw_dup",
+      "message": "keywords sem token repetido",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.description_empty",
+      "message": "description presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.whatsnew_empty",
+      "message": "whatsNew presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.promo_regressed",
+      "message": "nenhum promo perdido entre as versões",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "SKIP",
+      "check": "listing.age_social",
+      "message": "offline (só com --app-id)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "SKIP",
+      "check": "listing.reply_rate",
+      "message": "offline (só com --app-id)",
+      "learning": "",
+      "fix": ""
+    }
+  ]
+}

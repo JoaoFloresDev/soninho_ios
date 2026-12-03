@@ -1,0 +1,816 @@
+{
+  "generator": "market_intel.py",
+  "country": "de",
+  "genre": "6013",
+  "feed": "topfreeapplications",
+  "requested_limit": 200,
+  "feed_updated": "2026-12-02T14:46:10-07:00",
+  "pulled_at": "2026-12-02T22:46:11+00:00",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "rank": 1,
+      "id": "1406830270",
+      "bundle": "de.aok-bv.amg",
+      "name": "Meine AOK",
+      "developer": "AOK Mein Leben GbR",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 2,
+      "id": "583446403",
+      "bundle": "com.garmin.connect.mobile",
+      "name": "Garmin Connect™",
+      "developer": "Garmin",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 3,
+      "id": "1421025002",
+      "bundle": "com.qualitrain.fitness",
+      "name": "EGYM Wellpass",
+      "developer": "EGYM Wellpass GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 4,
+      "id": "1163694230",
+      "bundle": "de.tk.tk-app",
+      "name": "TK-App",
+      "developer": "Techniker Krankenkasse (TK)",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 5,
+      "id": "946099227",
+      "bundle": "com.yazio.ios.YAZIO",
+      "name": "Yazio: Kalorien Zähler & Diät",
+      "developer": "YAZIO",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 6,
+      "id": "1092799236",
+      "bundle": "yuca.scanner",
+      "name": "Yuka - Produkt Scanner",
+      "developer": "Yuca",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 7,
+      "id": "1038369065",
+      "bundle": "org.iggymedia.periodtracker",
+      "name": "Flo Zyklus- & Periodenkalender",
+      "developer": "FLO HEALTH UK LIMITED",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 8,
+      "id": "6468877043",
+      "bundle": "de.tk.ident",
+      "name": "TK-Ident",
+      "developer": "Techniker Krankenkasse (TK)",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 9,
+      "id": "6800712796",
+      "bundle": "com.epassi.app",
+      "name": "Epassi",
+      "developer": "ePassi Payments Oy",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 10,
+      "id": "1206433997",
+      "bundle": "de.mysports.noexcuse.ios",
+      "name": "MySports",
+      "developer": "MySports GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 11,
+      "id": "1508277025",
+      "bundle": "de.aok.gesundheitsnetzwerk",
+      "name": "AOK Mein Leben",
+      "developer": "AOK Mein Leben GbR",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 12,
+      "id": "698092608",
+      "bundle": "com.pg.oralb.1314.im.0046",
+      "name": "Oral-B",
+      "developer": "P&G Health Care",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 13,
+      "id": "6776641745",
+      "bundle": "com.doktorabc.reorder",
+      "name": "DoktorABC: Rezept & Apotheke",
+      "developer": "Sky Marketing Ltd.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 14,
+      "id": "956752981",
+      "bundle": "de.barmergek.serviceapp",
+      "name": "Meine BARMER",
+      "developer": "BARMER",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 15,
+      "id": "426826309",
+      "bundle": "com.strava.stravaride",
+      "name": "Strava: Laufen & Radfahren",
+      "developer": "Strava, Inc.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 16,
+      "id": "1669689172",
+      "bundle": "de.axa.noa",
+      "name": "My AXA Mobile",
+      "developer": "AXA",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 17,
+      "id": "1043837948",
+      "bundle": "com.ouraring.oura",
+      "name": "Oura",
+      "developer": "Oura Health Oy",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 18,
+      "id": "6748354574",
+      "bundle": "com.sportable.sportable-white-label-app.allinclusive",
+      "name": "Ai-Fitness",
+      "developer": "A.I. Fitness Holding GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 19,
+      "id": "1458862350",
+      "bundle": "com.hevyapp.hevy",
+      "name": "Hevy - Gym & Trainingstagebuch",
+      "developer": "Hevy Studios S.L.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 20,
+      "id": "6444621085",
+      "bundle": "de.fitx.mobile",
+      "name": "FitX App",
+      "developer": "FitX Verwaltung GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 21,
+      "id": "6738774428",
+      "bundle": "eu.benmo.app",
+      "name": "move2pay",
+      "developer": "SVAX GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 22,
+      "id": "998362348",
+      "bundle": "com.urbansportclub.UrbanSportsClub",
+      "name": "Urban Sports Club",
+      "developer": "Urban Sports GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 23,
+      "id": "1588263601",
+      "bundle": "com.basicfit.bfa",
+      "name": "Basic-Fit",
+      "developer": "Basic-Fit",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 24,
+      "id": "6479526965",
+      "bundle": "com.heroworkout.mamba.mcfit",
+      "name": "McFIT App",
+      "developer": "RSG Group GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 25,
+      "id": "1037595083",
+      "bundle": "com.gunthermarktl.stepapp",
+      "name": "StepsApp Schrittzähler",
+      "developer": "StepsApp GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 26,
+      "id": "1454213029",
+      "bundle": "com.weward",
+      "name": "WeWard - die Walking-App",
+      "developer": "WEWARD",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 27,
+      "id": "1671999759",
+      "bundle": "de.achtsamkeitsakademie.pbaa-mobile-app",
+      "name": "Achtsamkeitsakademie",
+      "developer": "Achtsamkeitsakademie GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 28,
+      "id": "6797734161",
+      "bundle": "de.gymmittim.trainingstracker",
+      "name": "fin fitnesstracker",
+      "developer": "Tim Bodon",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 29,
+      "id": "6739035702",
+      "bundle": "de.dkv.epa",
+      "name": "Meine DKV (ePA)",
+      "developer": "DKV Deutsche Krankenversicherung AG",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 30,
+      "id": "1499842546",
+      "bundle": "com.netpulse.fitnessfirst",
+      "name": "Fitness First Germany",
+      "developer": "LifeFit Group Services GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 31,
+      "id": "1633296501",
+      "bundle": "com.macadam.app",
+      "name": "Macadam: Schrittzähler, Geld",
+      "developer": "MACADAM TECHNOLOGIES, S.L.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 32,
+      "id": "6752649300",
+      "bundle": "com.braun.quititapp",
+      "name": "Quitli - Frei von P*rnos",
+      "developer": "Jaron Marec Braun",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 33,
+      "id": "6802251768",
+      "bundle": "com.tantez.piatto",
+      "name": "Piatto: Essensplaner & Rezepte",
+      "developer": "Joao Pedro Ferreira Terrantez",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 34,
+      "id": "1333473784",
+      "bundle": "de.dak.dak-app",
+      "name": "DAK App",
+      "developer": "DAK",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 35,
+      "id": "447374873",
+      "bundle": "de.komoot.berlinbikeapp",
+      "name": "komoot - Wandern und Radfahren",
+      "developer": "komoot GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 36,
+      "id": "1543340610",
+      "bundle": "com.renpho.health",
+      "name": "RENPHO Health",
+      "developer": "Joicom corporation",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 37,
+      "id": "6474852610",
+      "bundle": "com.aspiegel.health",
+      "name": "HUAWEI Health: Europa",
+      "developer": "Aspiegel SE",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 38,
+      "id": "657189652",
+      "bundle": "com.helloclue.clue",
+      "name": "Clue Perioden Kalender",
+      "developer": "BioWink GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 39,
+      "id": "1316004998",
+      "bundle": "com.handa.dafit",
+      "name": "Da Fit",
+      "developer": "MO YOUNG LIMITED",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 40,
+      "id": "6832362811",
+      "bundle": "de.myneo.member",
+      "name": "MYNEOpur Fitness",
+      "developer": "MYNEOpur Franchise GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 41,
+      "id": "1552869334",
+      "bundle": "com.beurer.connect.HealthManagerPro",
+      "name": "beurer HealthManager Pro",
+      "developer": "Beurer GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 42,
+      "id": "976506047",
+      "bundle": "com.technogym.tgapp",
+      "name": "Technogym - gym & fitness app",
+      "developer": "Technogym",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 43,
+      "id": "1322364290",
+      "bundle": "com.netpulse.netpulsefitness",
+      "name": "EGYM Fitness",
+      "developer": "EGYM INC",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 44,
+      "id": "1509460198",
+      "bundle": "de.barmer.ecare",
+      "name": "BARMER eCare",
+      "developer": "BARMER",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 45,
+      "id": "1501827013",
+      "bundle": "com.hansefit.app",
+      "name": "Hansefit",
+      "developer": "Hansefit GmbH & Co. KG",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 46,
+      "id": "6756443165",
+      "bundle": "com.sleeparise.app",
+      "name": "Soft Pre-Alarm",
+      "developer": "ERIK LEGIN",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 47,
+      "id": "391599899",
+      "bundle": "com.WahooFitness.FisicaFitness",
+      "name": "Wahoo",
+      "developer": "Wahoo Fitness",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 48,
+      "id": "946460861",
+      "bundle": "at.eversport",
+      "name": "EVERSPORTS Buche & Finde Sport",
+      "developer": "Eversport GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 49,
+      "id": "896501514",
+      "bundle": "com.abishkking.periodcalendar",
+      "name": "Perioden Kalender - Zyklus App",
+      "developer": "ABISHKKING LIMITED.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 50,
+      "id": "703761434",
+      "bundle": "com.gympass.gympass",
+      "name": "Wellhub (Gympass)",
+      "developer": "GymPass",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 51,
+      "id": "1105332761",
+      "bundle": "fddb.mobile.ios",
+      "name": "Fddb: KI Kalorienzähler & Diät",
+      "developer": "Food Database GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 52,
+      "id": "1490244152",
+      "bundle": "com.satisfyer.connect",
+      "name": "Satisfyer Connect",
+      "developer": "Satisfyer GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 53,
+      "id": "933944389",
+      "bundle": "com.whoop.iphone",
+      "name": "WHOOP",
+      "developer": "WHOOP",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 54,
+      "id": "934083691",
+      "bundle": "com.zwift.Zwift",
+      "name": "Zwift Companion",
+      "developer": "Zwift, Inc",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 55,
+      "id": "462638897",
+      "bundle": "com.fitbit.FitbitMobile",
+      "name": "Google Health (Fitbit)",
+      "developer": "Google",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 56,
+      "id": "1465237675",
+      "bundle": "com.116117.app",
+      "name": "116117.app",
+      "developer": "kv.digital GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 57,
+      "id": "474762013",
+      "bundle": "se.virtualtrainer.VT-Kettlebell-EN",
+      "name": "Stark Kettlebell",
+      "developer": "Postra AB",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 58,
+      "id": "1047099766",
+      "bundle": "com.philips.ph.hw.ohc.sonicare",
+      "name": "Philips Sonicare",
+      "developer": "Philips",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 59,
+      "id": "6759199356",
+      "bundle": "com.happyhug.app",
+      "name": "happyhug: Beikost & Rezepte",
+      "developer": "metacells GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 60,
+      "id": "6443740936",
+      "bundle": "com.lyftaios",
+      "name": "Lyfta: Gym & Trainingstagebuch",
+      "developer": "Lindberg Development AS",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 61,
+      "id": "1559900907",
+      "bundle": "com.bosch.ebike.flow",
+      "name": "eBike Flow",
+      "developer": "Robert Bosch GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 62,
+      "id": "1064020872",
+      "bundle": "com.foodvisor.Foodvisor",
+      "name": "Foodvisor : KI Kalorien Zähler",
+      "developer": "Foodvisor",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 63,
+      "id": "1493500777",
+      "bundle": "com.xiaomi.miwatch.pro",
+      "name": "Mi Fitness (Xiaomi Wear Lite)",
+      "developer": "Beijing Xiaomi Co., Ltd",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 64,
+      "id": "912947244",
+      "bundle": "com.classpass.classpass",
+      "name": "ClassPass: Fitness, Spa, Salon",
+      "developer": "ClassPass, LLC",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 65,
+      "id": "1134655040",
+      "bundle": "com.zwift.ZwiftGame",
+      "name": "Zwift: Indoor-Cycling zu Hause",
+      "developer": "Zwift, Inc",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 66,
+      "id": "1491340863",
+      "bundle": "com.napper",
+      "name": "Napper: Schlafplan & Geräusche",
+      "developer": "Napper AB",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 67,
+      "id": "1536948498",
+      "bundle": "com.mysports.branded.cleverfit",
+      "name": "cf",
+      "developer": "clever fit GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 68,
+      "id": "336599882",
+      "bundle": "at.runtastic.gpssportapp",
+      "name": "adidas Running: GPS Tracker",
+      "developer": "adidas",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 69,
+      "id": "6742009670",
+      "bundle": "com.mysports.branded.fitomat",
+      "name": "FITOMAT",
+      "developer": "fitbox GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 70,
+      "id": "6444470583",
+      "bundle": "com.gdjztech.ringconn",
+      "name": "RingConn",
+      "developer": "Onovo Technology (Hong Kong) Limited",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 71,
+      "id": "1114387800",
+      "bundle": "com.aiti.FitnessOnline",
+      "name": "Fitness App—Gym Workout, Sport",
+      "developer": "FITNESS ONLINE MChJ",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 72,
+      "id": "6447674634",
+      "bundle": "lively.cycle.syncing.period.tracker",
+      "name": "Lively-Perioden,Zyklus Tracker",
+      "developer": "Lively Cycle, LLC",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 73,
+      "id": "286906691",
+      "bundle": "com.sillens.iShape",
+      "name": "Lifesum: Kalorienzähler AI",
+      "developer": "Lifesum AB",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 74,
+      "id": "6737333371",
+      "bundle": "de.kkh.meinekkh",
+      "name": "Meine KKH",
+      "developer": "KKH Kaufmännische Krankenkasse",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 75,
+      "id": "1520156483",
+      "bundle": "de.ikkclassic.one",
+      "name": "IKK classic",
+      "developer": "IKK classic",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 76,
+      "id": "1288097297",
+      "bundle": "com.bkkfirmus.bkkfirmus",
+      "name": "BKK firmus",
+      "developer": "BKK firmus",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 77,
+      "id": "320606217",
+      "bundle": "com.lexwarelabs.goodmorning",
+      "name": "Sleep Cycle - Schlaftracker",
+      "developer": "Sleep Cycle AB",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 78,
+      "id": "1645679272",
+      "bundle": "com.mci.mciApp",
+      "name": "MCI - Personal Training AI",
+      "developer": "MCI Solutions GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 79,
+      "id": "6818187290",
+      "bundle": "app.nodsleep.ios",
+      "name": "Nod: Geräusche zum Einschlafen",
+      "developer": "Glory Mae Dagapioso",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 80,
+      "id": "6799765298",
+      "bundle": "app.lola.manifestation",
+      "name": "Lola Manifestation",
+      "developer": "Sophie Lole Schafer",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 81,
+      "id": "6444313653",
+      "bundle": "de.tk.tkcoach",
+      "name": "TK-Coach",
+      "developer": "Techniker Krankenkasse (TK)",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 82,
+      "id": "1672582912",
+      "bundle": "de.debeka.gesundheit",
+      "name": "Debeka Gesundheit",
+      "developer": "Debeka Krankenversicherungsverein auf Gegenseitigkeit Sitz Koblenz am Rhein",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 83,
+      "id": "341232718",
+      "bundle": "com.myfitnesspal.mfp",
+      "name": "MyFitnessPal: Kalorien Tracker",
+      "developer": "MyFitnessPal, Inc.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 84,
+      "id": "6753213531",
+      "bundle": "com.aumio.ally",
+      "name": "Ally: Dein Coach & Tagebuch",
+      "developer": "Aumio GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 85,
+      "id": "712286167",
+      "bundle": "com.crossforward.pedometer",
+      "name": "Schrittzähler++",
+      "developer": "Cross Forward Consulting, LLC",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 86,
+      "id": "1452851243",
+      "bundle": "com.topstep.fitcloudpro",
+      "name": "FitCloudPro",
+      "developer": "欣 黄",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 87,
+      "id": "1532201938",
+      "bundle": "de.generali.health.app.prod",
+      "name": "Generali GesundheitsApp",
+      "developer": "Generali Versicherung AG",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 88,
+      "id": "6809832168",
+      "bundle": "app.logr",
+      "name": "Logr: Trainingstagebuch Gym",
+      "developer": "Lurnex, Inc.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 89,
+      "id": "529815782",
+      "bundle": "com.domustechnica.tww",
+      "name": "Oje, ich wachse! Baby Sprünge",
+      "developer": "Domus Technica",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 90,
+      "id": "1528595748",
+      "bundle": "com.finch.finch",
+      "name": "Finch: Self-Care Pet",
+      "developer": "Finch Care Public Benefit Corporation",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 91,
+      "id": "1264546236",
+      "bundle": "gen.tech.BetterMe",
+      "name": "BetterMe Well-Being Coach",
+      "developer": "BetterMe Limited",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 92,
+      "id": "1313192037",
+      "bundle": "com.abishkking.maleworkout",
+      "name": "Workouts Zuhause - Fitness App",
+      "developer": "Leap Health",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 93,
+      "id": "1166317885",
+      "bundle": "com.omronhealthcare.omronconnect",
+      "name": "OMRON connect",
+      "developer": "Omron Healthcare, Inc.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 94,
+      "id": "542701020",
+      "bundle": "com.withings.wiScaleNG",
+      "name": "Withings",
+      "developer": "Withings",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 95,
+      "id": "1127269366",
+      "bundle": "com.huami.watch",
+      "name": "Zepp",
+      "developer": "Zepp Inc.",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 96,
+      "id": "347184248",
+      "bundle": "com.fatsecret.caloriecounter",
+      "name": "Kalorienzähler von fatsecret",
+      "developer": "fatsecret",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 97,
+      "id": "6768772221",
+      "bundle": "com.adermio.app",
+      "name": "Adermio: Skincare Routine",
+      "developer": "Antoine Munch",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 98,
+      "id": "6749763831",
+      "bundle": "com.heroworkout.mamba.johnreed",
+      "name": "JOHN REED App",
+      "developer": "RSG Group GmbH",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 99,
+      "id": "1032267351",
+      "bundle": "com.lbrc.PeriodCalendar",
+      "name": "Mein Periodenkalender - Zyklus",
+      "developer": "SimpleInnovation LLC",
+      "genre_id": "6013"
+    },
+    {
+      "rank": 100,
+      "id": "1267289367",
+      "bundle": "de.hkk.hkkApp",
+      "name": "hkk Service-App",
+      "developer": "hkk Krankenkasse",
+      "genre_id": "6013"
+    }
+  ],
+  "cap_note": "o feed legado devolve no máximo 100 entradas mesmo com limit=200 (medido em 01/10/2026); ausente = fora do top 100",
+  "app_id": "6758740138",
+  "our_rank": null,
+  "our_rank_note": "fora do top 100"
+}

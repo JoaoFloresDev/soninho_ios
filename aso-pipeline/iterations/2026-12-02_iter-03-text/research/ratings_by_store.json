@@ -1,0 +1,50 @@
+{
+  "us": {
+    "state": "ok",
+    "count": 0,
+    "avg": null,
+    "gate": "rating_first",
+    "reason": "0 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:39Z"
+  },
+  "br": {
+    "state": "ok",
+    "count": 2,
+    "avg": 5.0,
+    "gate": "rating_first",
+    "reason": "2 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:39Z"
+  },
+  "es": {
+    "state": "ok",
+    "count": 0,
+    "avg": null,
+    "gate": "rating_first",
+    "reason": "0 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:40Z"
+  },
+  "mx": {
+    "state": "ok",
+    "count": 0,
+    "avg": null,
+    "gate": "rating_first",
+    "reason": "0 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:40Z"
+  },
+  "de": {
+    "state": "ok",
+    "count": 0,
+    "avg": null,
+    "gate": "rating_first",
+    "reason": "0 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:40Z"
+  },
+  "fr": {
+    "state": "ok",
+    "count": 0,
+    "avg": null,
+    "gate": "rating_first",
+    "reason": "0 ratings < 25",
+    "pulled_at": "2026-12-02T22:34:40Z"
+  }
+}

@@ -1,0 +1,38 @@
+# Sunrise Alarm Clock (6758740138) · fr-FR · sentences that are true only WITH fix/wake-experience (3305099)
+# Planned carrier: 1.5.0 built from fix/wake-experience. Tags: FIX-LIGHT = bedside sunrise light (app open on
+# the nightstand, charging) · FIX-RAMP = WakeRampPlayer soft start ending at alarm time · FIX-TONES = 10 bundled,
+# loudness-matched tones, gentlest first · FIX-SLEEP = still/restless/awake estimate, no deep/REM.
+# If the carrier is a text-only rebuild of release/1.4.0-b14 (427cf30):
+#   1. description.txt: delete every line under [description] (exact whole-line match, tag column excluded),
+#      then collapse the blank lines left behind to a single empty line.
+#   2. promotional_text.txt / whats_new.txt: replace with the [fallback ...] blocks (whole field).
+#   That fallback text passed listing_check.py against the release/1.4.0-b14 source (exit 0).
+# Count: 14 fix-dependent sentences = description 10 (the 10 lines below; 1 of them is a section header and counts 0) + promotional_text 1 + whats_new 3.
+
+[description]
+FIX-LIGHT,FIX-RAMP	Envie d'un matin sans sursaut ? Laissez Sunrise ouvert sur la table de chevet, iPhone en charge : l'écran reste presque noir toute la nuit puis, pendant les 10, 20 ou 30 dernières minutes, passe du rouge profond au blanc chaud ; dans les toutes dernières minutes, votre sonnerie monte en douceur jusqu'au volume maximal, pile à l'heure de l'alarme.
+FIX-LIGHT	LA LUMIÈRE DE L'AUBE SUR VOTRE TABLE DE CHEVET
+FIX-LIGHT	- L'écran de l'iPhone devient une lumière d'aube, du rouge profond au blanc chaud, de plus en plus vive à l'approche de l'alarme
+FIX-LIGHT	- Laissez Sunrise ouvert, écran tourné vers vous et iPhone branché, pour que l'écran reste allumé toute la nuit
+FIX-LIGHT	- Si vous fermez l'app ou verrouillez l'iPhone, l'alarme sonne quand même à l'heure, juste sans la lumière
+FIX-RAMP	- Votre sonnerie démarre en douceur avant l'alarme et atteint le volume maximal à l'heure prévue, quand Sunrise est ouvert ou en arrière-plan
+FIX-TONES	- 10 sonneries maison, la plus douce en premier : lever de soleil, oiseaux, vagues, piano, pluie, marimba et plus encore
+FIX-SLEEP	- Voyez combien de temps vous êtes resté immobile, agité ou éveillé, estimé à partir de vos mouvements et des sons de la chambre
+FIX-SLEEP	- Pas de phases de sommeil profond ni paradoxal : Sunrise s'en tient à ce qu'un téléphone peut percevoir
+FIX-SLEEP,FIX-LIGHT	- Les nuits avec l'iPhone sur la table de chevet sont marquées comme limitées et exclues de vos moyennes
+
+[promotional_text] whole field · FIX-LIGHT,FIX-RAMP
+Réveillez-vous avec la lumière, pas en sursaut : laissez Sunrise ouvert sur la table de chevet, en charge, l'écran passe du rouge au blanc chaud, puis le son monte.
+
+[whats_new] whole field · FIX-LIGHT,FIX-RAMP,FIX-TONES,FIX-SLEEP
+Réveil en lumière — laissez Sunrise ouvert sur la table de chevet, en charge, et l'écran passe du rouge au blanc chaud.
+Votre sonnerie démarre en douceur et culmine pile à l'heure, avec 10 nouvelles sonneries plus douces.
+Le rapport de sommeil montre désormais le temps immobile, agité et éveillé — estimé d'après vos mouvements et les sons.
+
+[fallback promotional_text] use if the fix does not ship
+Gros dormeur ? Relevez un petit défi de calcul avant d'éteindre ou de reporter l'alarme : vous êtes réveillé avant de pouvoir vous rendormir.
+
+[fallback whats_new] use if the fix does not ship (text-only rebuild; no feature claimed)
+Vos alarmes, défis et historique de sommeil restent exactement comme vous les avez laissés.
+Le défi de calcul reste gratuit — secouer, taper et mémoire sont inclus dans Sunrise Premium.
+Merci pour chaque avis — chacun façonne la prochaine mise à jour.

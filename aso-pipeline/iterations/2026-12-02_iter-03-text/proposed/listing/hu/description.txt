@@ -1,0 +1,47 @@
+Kelj ki az ágyból elsőre, még ha átalszod is az ébresztőket, és gépiesen nyomod a szundi gombot.
+
+A Sunrise ébresztőóra mélyen alvóknak és megrögzött szundizóknak, akiknek olyan reggel kell, ami tényleg beindul. Adj egy gyors küldetést az ébresztőhöz: meg kell oldanod, mielőtt leállítod, vagy akár csak szundira teszed, így a fejed felébred, mielőtt az ujjad megtalálja a gombot.
+
+Nyugodtabb ébredést szeretnél riadalom helyett? Hagyd nyitva a Sunrise-t az éjjeliszekrényen, töltőn lévő iPhone-nal: a képernyő egész éjjel szinte fekete, az utolsó 10, 20 vagy 30 percben pedig mélyvörösből meleg fehérbe vált. Az utolsó percekben a hangod lágyan teljes hangerőre erősödik, pont az ébresztés idejére.
+
+KÜLDETÉSEK, AMELYEK VÉGET VETNEK A SZUNDINAK
+- A számolós küldetés ingyenes; a rázás, a gépelés és a memória a Sunrise Premium része
+- Könnyű, közepes vagy nehéz, aszerint, hogy mennyire nehéz felébreszteni
+- Állítsd be a szundi hosszát és számát, vagy kapcsold ki teljesen
+- Választható ébrenléti ellenőrzés: a kikapcsolás után 2 percen belül tegyél meg 15 lépést, különben újra szól az ébresztő
+
+NAPFELKELTE-FÉNY AZ ÉJJELISZEKRÉNYEN
+- Az iPhone képernyője hajnali fénnyé válik, mélyvörösből meleg fehérbe, és egyre világosabb, ahogy közeleg az ébresztés
+- Tartsd nyitva a Sunrise-t, a képernyővel feléd és az iPhone-t töltőre dugva, hogy a kijelző egész éjjel bekapcsolva maradhasson
+- Ha bezárod az appot vagy lezárod az iPhone-t, az ébresztő akkor is időben megszólal, csak fény nélkül
+
+HANGOK MÉLYEN ALVÓKNAK
+- A hangod halkan indul az ébresztés előtt, és az ébresztés idejére éri el a teljes hangerőt, ha a Sunrise nyitva van vagy a háttérben fut
+- 10 beépített hang, a leglágyabbal kezdve: meleg napfelkelte, madarak, óceán, zongora, eső, marimba és mások
+- Ha az ébresztő az appból szól, a Sunrise maximumra állítja a hangerőt, és néma módban is hangosan szól
+- iOS 26 alatt az ébresztő az iPhone rendszerébresztőjeként is megszólal, a rendszer ébresztőhangjával, néma mód és Fókusz mellett is, akár bezárt appal is
+
+OKOS ÉBRESZTŐ
+- Válassz 15–60 perces ablakot, és az okos ébresztő kicsit korábban is megszólalhat, amikor mocorogsz, de soha nem a beállított idő után
+- Mozgást és hangot érzékel, ezért hagyd a Sunrise-t futni éjszakára, az iPhone-t pedig tedd a matracra, a párnád közelébe
+
+AZ ALVÁSOD BECSLÉSEKBEN
+- Kövesd az éjszakát, és nézd meg a becsült alváspontszámot, hogy mennyit aludtál, mikor feküdtél le és keltél fel, valamint az alvási előzményeidet hetekre, hónapokra és évekre bontva
+- Nézd meg, mennyi ideig feküdtél nyugodtan, nyugtalanul vagy ébren, a mozgásod és a szoba hangjai alapján becsülve
+- Iránytű a jobb szokásokhoz, nem orvosi mérés
+- Nincsenek mélyalvási vagy REM-fázisok: a Sunrise csak azt mutatja, amit egy telefon érzékelni tud
+- Az éjjeliszekrényen fekvő iPhone-nal mért éjszakák korlátozottként jelennek meg, és kimaradnak az átlagaidból
+
+EZ IS BENNE VAN
+- Ébresztők a hét bármely napjára vagy csak egyszer, mindegyik saját névvel, hangerővel és rezgéssel
+- Lefekvési emlékeztető, amellyel egy koppintással indíthatod az éjszakát
+- Alvási tippek egy kiegyensúlyozottabb rutinhoz
+- Nyugodt, sötét dizájn, a hálószobához tervezve
+- Offline is működik, fiók nélkül
+
+Ingyenesen letölthető, és benne vannak az ébresztők, a számolós küldetés, az okos ébresztő és az alváselemzés. A Sunrise Premium, egy választható előfizetés, a rázós, a gépelős és a memória küldetést oldja fel.
+
+Elég a szundizásból. Kelj fel igazán.
+
+Adatvédelmi irányelvek: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing
+Felhasználási feltételek: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

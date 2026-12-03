@@ -1,0 +1,38 @@
+# Sunrise Alarm Clock (6758740138) · en-US · sentences that are true only WITH fix/wake-experience (3305099)
+# Planned carrier: 1.5.0 built from fix/wake-experience. Tags: FIX-LIGHT = bedside sunrise light (app open on
+# the nightstand, charging) · FIX-RAMP = WakeRampPlayer soft start ending at alarm time · FIX-TONES = 10 bundled,
+# loudness-matched tones, gentlest first · FIX-SLEEP = still/restless/awake estimate, no deep/REM.
+# If the carrier is a text-only rebuild of release/1.4.0-b14 (427cf30):
+#   1. description.txt: delete every line under [description] (exact whole-line match, tag column excluded),
+#      then collapse the blank lines left behind to a single empty line.
+#   2. promotional_text.txt / whats_new.txt: replace with the [fallback ...] blocks (whole field).
+#   That fallback text passed listing_check.py against the release/1.4.0-b14 source (exit 0).
+# Count: 14 fix-dependent sentences = description 10 (the 10 lines below; 1 of them is a section header and counts 0) + promotional_text 1 + whats_new 3.
+
+[description]
+FIX-LIGHT,FIX-RAMP	Want a calmer start than a jolt? Leave Sunrise open on your nightstand with your iPhone charging: the screen stays almost black all night, then glows from deep red to warm white over the last 10, 20 or 30 minutes, and in the final minutes your sound rises gently to full volume, right at alarm time.
+FIX-LIGHT	SUNRISE LIGHT ON YOUR NIGHTSTAND
+FIX-LIGHT	- Your iPhone screen becomes a dawn light, from deep red to warm white, brighter as your alarm gets closer
+FIX-LIGHT	- Keep Sunrise open, screen facing you and iPhone plugged in, so the screen can stay on all night
+FIX-LIGHT	- Close the app or lock the iPhone and the alarm still rings on time, just without the light
+FIX-RAMP	- Your tone starts softly before the alarm and reaches full volume at alarm time, while Sunrise is open or running in the background
+FIX-TONES	- 10 built-in tones, gentlest first: a warm sunrise pad, birds, ocean, piano, rain, marimba and more
+FIX-SLEEP	- See how long you lay still, restless or awake, estimated from your movement and the sounds in your room
+FIX-SLEEP	- No deep or REM stages: Sunrise only shows what a phone can sense
+FIX-SLEEP,FIX-LIGHT	- Nights with the iPhone on the nightstand are marked as limited and kept out of your averages
+
+[promotional_text] whole field · FIX-LIGHT,FIX-RAMP
+Wake to light, not a jolt: leave Sunrise open on your nightstand, plugged in, and the screen glows red to warm white, then your sound softly rises.
+
+[whats_new] whole field · FIX-LIGHT,FIX-RAMP,FIX-TONES,FIX-SLEEP
+Wake to light — leave Sunrise open on your nightstand, charging, and the screen glows red to warm white.
+Your tone now starts soft and peaks at alarm time, with 10 new, gentler tones.
+Sleep insights now show still, restless and awake time — estimated from movement and sound.
+
+[fallback promotional_text] use if the fix does not ship
+Heavy sleeper? Solve a quick math mission before the alarm stops or snoozes, so you're awake before you can drift back to sleep.
+
+[fallback whats_new] use if the fix does not ship (text-only rebuild; no feature claimed)
+Your alarms, missions and sleep history carry over exactly as you left them.
+Math stays free — shake, typing and memory missions come with Sunrise Premium.
+Thanks for every review — each one shapes the next update.

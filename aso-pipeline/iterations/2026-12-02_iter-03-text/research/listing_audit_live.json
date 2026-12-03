@@ -1,0 +1,131 @@
+{
+  "ok": false,
+  "results": [
+    {
+      "status": "PASS",
+      "check": "listing.version",
+      "message": "IOS 1.4.0 (READY_FOR_SALE)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.junk",
+      "message": "sem lixo em description/promo",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "FAIL",
+      "check": "listing.language",
+      "message": "parágrafos fora do idioma: cs (4/5)",
+      "learning": "C2 — líderes 6/6 no idioma da store; ~92% dos top apps localizam",
+      "fix": "traduzir a description pro idioma do locale"
+    },
+    {
+      "status": "PASS",
+      "check": "listing.first_sentence",
+      "message": "1ª frase dentro da régua",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.free_claim",
+      "message": "nenhum 'grátis' absoluto sem qualificador",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "FAIL",
+      "check": "listing.claim_no_api",
+      "message": "feature prometida sem API: cloud_sync em zh-Hant (sem API no source)",
+      "learning": "C5 · 2.3.1 — notificação prometida em 5 locales sem a API no app (iter-04)",
+      "fix": "tirar a promessa da description/promo ou implementar a feature"
+    },
+    {
+      "status": "SKIP",
+      "check": "listing.key_feature_coverage",
+      "message": "sem --features (key_features.json)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "SKIP",
+      "check": "listing.claim_parity",
+      "message": "en-US sem claims de feature pra comparar",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.other_store",
+      "message": "sem outra loja nem preço em name/subtitle",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.no_ads",
+      "message": "nenhum \"sem anúncios\" como benefício",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "FAIL",
+      "check": "listing.promo_missing",
+      "message": "promotional text vazio em 39 locale(s): ar-SA, ca, cs, da, de-DE, el, en-AU, en-CA, en-GB, en-US, es-ES, es-MX, fi, fr-CA, fr-FR, he (+23)",
+      "learning": "C9 — campo grátis, sem review (store-page-playbook §5)",
+      "fix": "escrever o promo (≤ 170 chars) em cada locale com listing própria"
+    },
+    {
+      "status": "PASS",
+      "check": "listing.promo_length",
+      "message": "promo ≤ 170",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.kw_dup",
+      "message": "keywords sem token repetido",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.description_empty",
+      "message": "description presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.whatsnew_empty",
+      "message": "whatsNew presente em todo locale",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "SKIP",
+      "check": "listing.promo_regressed",
+      "message": "sem --prev (versão anterior)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.age_social",
+      "message": "pergunta de social media respondida (socialMedia = False)",
+      "learning": "",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "check": "listing.reply_rate",
+      "message": "1/1 respondidas em 90 d (100%; piso 24%)",
+      "learning": "",
+      "fix": ""
+    }
+  ]
+}

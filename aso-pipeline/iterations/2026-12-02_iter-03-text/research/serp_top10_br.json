@@ -1,0 +1,2512 @@
+{
+  "acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:07:33+00:00",
+    "store": "br",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "acordar bem": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:08:48+00:00",
+    "store": "br",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "acordar cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:10:03+00:00",
+    "store": "br",
+    "state": "error:unreachable",
+    "attempts": 1
+  },
+  "acordar com luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "acordar de manha": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "acordar disposto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "acordar no horario": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "acordar sem soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "acorde cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock & sleep tracker": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock for heavy sleepers": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock music free": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock offline": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm clock with missions": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme amanhecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme anti soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme barulhento": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme ciclo do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com conta": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com desafio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com desafios": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com matematica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com missao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com missao para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com missoes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com musica gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com sons": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme com tarefas": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme da manhã": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme de luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme desafio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador & relógio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador com luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador com musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador gratuito": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme despertador iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme dificil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme do iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme gradual": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme gratuito": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme inteligente": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme iphone gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme manhã": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme matematica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme matematico": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme missao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme muito alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme muito forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme nascer do sol": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme para acordar cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme para acordar com luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme para dorminhoco": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme para sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme personalizado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme relogio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme relogio musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme sacudir celular": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme sem soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarme suave": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alarmes altos": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "alto com missoes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "amanhecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "analise do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "anti": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "anti soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "app alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "app de despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "app despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "app para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "app para acordar cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "chega de soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ciclo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ciclo do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "ciencia do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "clock alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "com": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "dawn alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador alarme inteligente": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador alto gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador amanecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador amanhecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador barulhento": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador chacoalhar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador ciclo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador ciclo do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador ciencia": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador ciência do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com conta": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com desafio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com desafio gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com desafios": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com jogo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com matematica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com matemática": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com missao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com missao diaria": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com missao para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com missoes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com missões": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com musica gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador com tarefas": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador de luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador de manha": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador desafio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador dificil": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador do iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador dorminhoco": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador e alarme bem alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador gratuito": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador inteligente": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador inteligente sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador iphone gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador luz do sol": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador matematica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador matematico": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador missao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador missoes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador muito alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador muito forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador nascer do sol": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador natural": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador original": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para acordar cedo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para dorminhoco": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para quem tem sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador para sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador pássaro cantor": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador personalizado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador potente": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador preguiçoso": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador progressivo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador puzzle": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador que nao desliga": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador que sempre toca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador rotina": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador sem soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador semanal por dia": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador solar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador suave": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador sunrise": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertador vibracao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertar gradual": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "despertar suave": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "diario do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "digital com soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "dorminhoco": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "dormir melhor": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "e": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "fase do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "forte com missoes": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "forte para sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "gentle wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "levantar da cama": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "light alarm wake": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "loud alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "luz": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "luz despertar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "luz do amanhecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "manha": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "matematica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "math alarm clock heavy sleeper": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "mathe alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "missao": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "missao para acordar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "missões": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "monitor de sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "monitor de sono e alarme suave": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "monitoramento do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "motion alarm clock despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "nascer do sol": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "pare de adiar": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "pare de adiar o despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "qualidade do sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "rastreador de sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relógio alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio despertador alto": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio despertador forte": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio despertador gratis": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio despertador iphone": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio musica": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "relogio musica dormir": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "reveil anti": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "rotina matinal": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "simulador de amanhecer": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "smart alarm clock control": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "som de alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "som de despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "soneca": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sono": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sono leve": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sono pesado": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sono profundo": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sono rem": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sons de alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock & sounds": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock -": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise alarm clock alarme": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sleep": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "sunrise sunset alarm clock": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "toque de despertador": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  },
+  "wake up alarm": {
+    "measured": false,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [],
+    "pulled_at": "2026-12-03T01:11:18+00:00",
+    "store": "br",
+    "state": "skipped-astro-down",
+    "attempts": 0
+  }
+}

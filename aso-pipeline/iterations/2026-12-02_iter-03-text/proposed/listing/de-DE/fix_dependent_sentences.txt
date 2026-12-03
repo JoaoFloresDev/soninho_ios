@@ -1,0 +1,38 @@
+# Sunrise Alarm Clock (6758740138) · de-DE · sentences that are true only WITH fix/wake-experience (3305099)
+# Planned carrier: 1.5.0 built from fix/wake-experience. Tags: FIX-LIGHT = bedside sunrise light (app open on
+# the nightstand, charging) · FIX-RAMP = WakeRampPlayer soft start ending at alarm time · FIX-TONES = 10 bundled,
+# loudness-matched tones, gentlest first · FIX-SLEEP = still/restless/awake estimate, no deep/REM.
+# If the carrier is a text-only rebuild of release/1.4.0-b14 (427cf30):
+#   1. description.txt: delete every line under [description] (exact whole-line match, tag column excluded),
+#      then collapse the blank lines left behind to a single empty line.
+#   2. promotional_text.txt / whats_new.txt: replace with the [fallback ...] blocks (whole field).
+#   That fallback text passed listing_check.py against the release/1.4.0-b14 source (exit 0).
+# Count: 14 fix-dependent sentences = description 10 (the 10 lines below; 1 of them is a section header and counts 0) + promotional_text 1 + whats_new 3.
+
+[description]
+FIX-LIGHT,FIX-RAMP	Lieber sanft aufwachen statt mit einem Schreck? Lass Sunrise auf dem Nachttisch geöffnet, während das iPhone lädt: Der Bildschirm bleibt die Nacht über fast schwarz mit einer gedimmten Uhr und leuchtet in den letzten 10, 20 oder 30 Minuten von Tiefrot bis Warmweiß; kurz vor dem Wecker steigt dein Ton leise an und erreicht genau zur Weckzeit die volle Lautstärke.
+FIX-LIGHT	SONNENAUFGANGSLICHT AUF DEM NACHTTISCH
+FIX-LIGHT	- Der Bildschirm deines iPhones wird zum Morgenlicht, von Tiefrot bis Warmweiß, und wird heller, je näher die Weckzeit rückt
+FIX-LIGHT	- Lass Sunrise geöffnet, den Bildschirm zu dir gedreht und das iPhone am Ladekabel, damit der Bildschirm die ganze Nacht anbleibt
+FIX-LIGHT	- Schließt du die App oder sperrst das iPhone, klingelt der Wecker trotzdem pünktlich, nur ohne Licht
+FIX-RAMP	- Dein Ton beginnt vor dem Wecker leise und erreicht zur Weckzeit die volle Lautstärke, solange Sunrise geöffnet ist oder im Hintergrund läuft
+FIX-TONES	- 10 eigene Töne, der sanfteste zuerst: Sonnenaufgang, Vögel, Meer, Klavier, Regen, Marimba und mehr
+FIX-SLEEP	- Sieh, wie lange du ruhig, unruhig oder wach warst, geschätzt aus deinen Bewegungen und den Geräuschen im Zimmer
+FIX-SLEEP	- Keine Tief- oder REM-Schlafphasen: Sunrise zeigt nur, was ein Handy wahrnehmen kann
+FIX-SLEEP,FIX-LIGHT	- Nächte mit dem iPhone auf dem Nachttisch werden als eingeschränkt markiert und zählen nicht in deine Durchschnittswerte
+
+[promotional_text] whole field · FIX-LIGHT,FIX-RAMP
+Mit Licht statt Schreck aufwachen: Lass Sunrise auf dem Nachttisch offen, iPhone am Ladekabel – der Bildschirm glüht von Rot bis Warmweiß, dann steigt dein Ton sanft an.
+
+[whats_new] whole field · FIX-LIGHT,FIX-RAMP,FIX-TONES,FIX-SLEEP
+Mit Licht aufwachen — lass Sunrise auf dem Nachttisch geöffnet und am Ladekabel, der Bildschirm glüht von Rot bis Warmweiß.
+Dein Ton beginnt jetzt leise und erreicht genau zur Weckzeit die volle Lautstärke, mit 10 neuen, sanfteren Tönen.
+Der Schlafbericht zeigt jetzt ruhige, unruhige und wache Zeit — geschätzt aus Bewegung und Geräuschen.
+
+[fallback promotional_text] use if the fix does not ship
+Tiefschläfer? Löse eine kurze Matheaufgabe, bevor du den Wecker ausschaltest oder schlummerst – so bist du wach, bevor du wieder einschläfst.
+
+[fallback whats_new] use if the fix does not ship (text-only rebuild; no feature claimed)
+Deine Wecker, Missionen und dein Schlafverlauf bleiben genau so, wie du sie eingestellt hast.
+Die Matheaufgabe bleibt kostenlos — Schütteln, Tippen und Gedächtnis gibt es mit Sunrise Premium.
+Danke für jede Bewertung — jede einzelne prägt das nächste Update.

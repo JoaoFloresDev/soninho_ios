@@ -1,0 +1,3121 @@
+{
+ "method": "iTunes Search API (itunes.apple.com/search, entity=software, limit=200) — result ORDER of the public API, not the App Store app's search ranking and not Astro",
+ "app_id": "6758740138",
+ "pulled_at": "2026-12-02T22:43:35Z",
+ "stores": {
+  "us": {
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 155,
+    "our_rank": 43,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 76,
+      "avg": 3.59211,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6740041253,
+      "name": "Glow Alarm - Wake Up Light",
+      "seller": "Lewis Moss",
+      "ratings": 43,
+      "avg": 4.16279,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 3,
+      "id": 6761783177,
+      "name": "Sunrise Alarm: Wake With Sun",
+      "seller": "TAYGUN FIRAT YOLACAN",
+      "ratings": 2,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 6779686985,
+      "name": "Suners: Sunrise Alarm App",
+      "seller": "minseo jin",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Productivity"
+     },
+     {
+      "pos": 5,
+      "id": 6812821231,
+      "name": "Sunrise Alarm: Wake-Up Light",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 1,
+      "avg": 1,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 6,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarm & Tracker",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 6779,
+      "avg": 4.66263,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 2,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock  -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 40,
+      "avg": 3.925,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 1467538196,
+      "name": "Wake Up Light – Sunrise Alarm",
+      "seller": "Andreas Ganske",
+      "ratings": 96,
+      "avg": 3.625,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 320606217,
+      "name": "Sleep Cycle - Tracker & Sounds",
+      "seller": "Sleep Cycle AB",
+      "ratings": 32950,
+      "avg": 4.68282,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 170,
+    "our_rank": ">170 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 891154864,
+      "name": "Sunrise Sunset Times",
+      "seller": "Fascinating Projects Pty Ltd",
+      "ratings": 19894,
+      "avg": 4.78139,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 2,
+      "id": 1449441001,
+      "name": "Sunrise Stores",
+      "seller": "Sunrise Convenience Stores, Inc.",
+      "ratings": 6,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Business"
+     },
+     {
+      "pos": 3,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 220,
+      "avg": 4.41364,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 978589174,
+      "name": "Sunset Predictions: Alpenglow",
+      "seller": "Andrew Yates",
+      "ratings": 2163,
+      "avg": 4.50624,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 5,
+      "id": 1324943279,
+      "name": "Sunrise Sunset Times & Widget",
+      "seller": "Bjorn Jenssen",
+      "ratings": 1638,
+      "avg": 4.77411,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 6,
+      "id": 463577395,
+      "name": "The Sun - Rise and Fall",
+      "seller": "Team Lundsgard AB",
+      "ratings": 1511,
+      "avg": 4.7002,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 7,
+      "id": 1125534902,
+      "name": "Sunrise Mobile",
+      "seller": "Altera Digital Health Inc.",
+      "ratings": 6,
+      "avg": 2,
+      "price": 0.0,
+      "genre": "Medical"
+     },
+     {
+      "pos": 8,
+      "id": 1191365122,
+      "name": "Sunrise Sunset Time SolarWatch",
+      "seller": "Fifteen Jugglers Software UG",
+      "ratings": 6093,
+      "avg": 4.69752,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 9,
+      "id": 1620510695,
+      "name": "Sun Position Sunrise & Sunset",
+      "seller": "Stonekick Limited",
+      "ratings": 401,
+      "avg": 4.73815,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 10,
+      "id": 6760177381,
+      "name": "Sun Path Sunrise Sunset",
+      "seller": "Angelika Dietrich-Winkler",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Weather"
+     }
+    ]
+   },
+   "sunrise alarm clock": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 157,
+    "our_rank": 31,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6740041253,
+      "name": "Glow Alarm - Wake Up Light",
+      "seller": "Lewis Moss",
+      "ratings": 43,
+      "avg": 4.16279,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 2,
+      "id": 6822654125,
+      "name": "Sunrise: Gentle Wake Alarm",
+      "seller": "Michael Sheehy",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 76,
+      "avg": 3.59211,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 6809384601,
+      "name": "Solwake: Sunrise Alarm Clock",
+      "seller": "Ozgur Gurcan",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock  -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 40,
+      "avg": 3.925,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarm & Tracker",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 6779,
+      "avg": 4.66263,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 2,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 6762594476,
+      "name": "Dawn Alarm Clock & Sleep Timer",
+      "seller": "Le Duc Hung",
+      "ratings": 16,
+      "avg": 4.875,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6812821231,
+      "name": "Sunrise Alarm: Wake-Up Light",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 1,
+      "avg": 1,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 6820216689,
+      "name": "Sunwake: Sunrise Alarm Clock",
+      "seller": "Lennox Kornmann",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   },
+   "alarm clock": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 176,
+    "our_rank": ">176 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy - Loud alarm clock",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 253317,
+      "avg": 4.76062,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 476555713,
+      "name": "Alarm Clock HD",
+      "seller": "Impala Studios B.V.",
+      "ratings": 104637,
+      "avg": 4.52822,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 20468,
+      "avg": 2.49569,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 749124884,
+      "name": "Alarm Clock for Me - Wake Up!",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 123659,
+      "avg": 4.58664,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 406141511,
+      "name": "Alarm Clock: Music & Math",
+      "seller": "Impala Studios B.V.",
+      "ratings": 35902,
+      "avg": 4.55743,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 762027586,
+      "name": "One Touch Alarm Clock",
+      "seller": "HANBUNCO, INC.",
+      "ratings": 11244,
+      "avg": 4.5185,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 6758021281,
+      "name": "Wayk: Alarm Clock to Wake Up",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 21821,
+      "avg": 4.71899,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 450993079,
+      "name": "Alarm Clock ◎",
+      "seller": "RV AppStudios LLC",
+      "ratings": 3516,
+      "avg": 4.51051,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6636471837,
+      "name": "Clock - Wake Up Gently",
+      "seller": "Neon Apps",
+      "ratings": 525,
+      "avg": 4.45714,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 1350722971,
+      "name": "Alarm Clock App: myAlarm Clock",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 15050,
+      "avg": 4.59535,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "alarme despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 192,
+    "our_rank": 131,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1605131517,
+      "name": "Smart Alarm Clock - Waking Up",
+      "seller": "Appenvision Ltd",
+      "ratings": 8967,
+      "avg": 4.02074,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 450993079,
+      "name": "Alarm Clock ◎",
+      "seller": "RV AppStudios LLC",
+      "ratings": 3516,
+      "avg": 4.51051,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 1163786766,
+      "name": "Alarmy - Loud alarm clock",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 253317,
+      "avg": 4.76062,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 6760958938,
+      "name": "Alarm Clock ۬",
+      "seller": "Draunt LLC",
+      "ratings": 126,
+      "avg": 4.52381,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 1350722971,
+      "name": "Alarm Clock App: myAlarm Clock",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 15050,
+      "avg": 4.59535,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 749124884,
+      "name": "Alarm Clock for Me - Wake Up!",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 123659,
+      "avg": 4.58664,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 1287009111,
+      "name": "Digital Clock - Bedside Alarm",
+      "seller": "俊杰 阮",
+      "ratings": 69315,
+      "avg": 4.5999,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 8,
+      "id": 1067755201,
+      "name": "Alarm & Timer",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 2262,
+      "avg": 4.3068,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 9,
+      "id": 951876055,
+      "name": "Kiwake: smart alarm clock",
+      "seller": "Kiwake inc",
+      "ratings": 1013,
+      "avg": 3.94274,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 20468,
+      "avg": 2.49569,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "despertador amanecer": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 75,
+    "our_rank": 8,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6740041253,
+      "name": "Glow Alarm - Wake Up Light",
+      "seller": "Lewis Moss",
+      "ratings": 43,
+      "avg": 4.16279,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 2,
+      "id": 6812821231,
+      "name": "Sunrise Alarm: Wake-Up Light",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 1,
+      "avg": 1,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1467538196,
+      "name": "Wake Up Light – Sunrise Alarm",
+      "seller": "Andreas Ganske",
+      "ratings": 96,
+      "avg": 3.625,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 6760570399,
+      "name": "WakeUp Sun -Despertador solar",
+      "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 2,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 6820216689,
+      "name": "Sunwake: Sunrise Alarm Clock",
+      "seller": "Lennox Kornmann",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 7,
+      "id": 966980286,
+      "name": "Sleep Science Alarm Clock",
+      "seller": "Phase4 Mobile, Inc.",
+      "ratings": 478,
+      "avg": 4.42049,
+      "price": 0.0,
+      "genre": "Medical"
+     },
+     {
+      "pos": 8,
+      "id": 6758740138,
+      "name": "Sunrise Alarm Clock: Wake Up",
+      "seller": "Joao Victor Flores da Costa LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 6770122101,
+      "name": "Alarm Clock to Wake Up: Tock",
+      "seller": "Toss it Online",
+      "ratings": 2,
+      "avg": 4.5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 6775059385,
+      "name": "Wakeify: Music Alarm Clock",
+      "seller": "Yuval Fatal",
+      "ratings": 200,
+      "avg": 4.525,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   }
+  },
+  "br": {
+   "alarme despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 186,
+    "our_rank": 71,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 1654,
+      "avg": 2.56651,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 1163786766,
+      "name": "Alarmy: Alarme Forte e Relogio",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 21218,
+      "avg": 4.8422,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 6760958938,
+      "name": "Despertador ۬",
+      "seller": "Draunt LLC",
+      "ratings": 288,
+      "avg": 4.43056,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 749124884,
+      "name": "Despertador para mim.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 29319,
+      "avg": 4.66052,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 1605131517,
+      "name": "Despertador: Acorde com Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 955,
+      "avg": 4.49214,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1067755201,
+      "name": "Alarme & Temporizador",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 840,
+      "avg": 4.61548,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 7,
+      "id": 450993079,
+      "name": "Despertador: Alarmes Altos ◎",
+      "seller": "RV AppStudios LLC",
+      "ratings": 68,
+      "avg": 4.51471,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 1350722971,
+      "name": "Despertador com música e radio",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 3817,
+      "avg": 4.65785,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6802657759,
+      "name": "KUKO: Despertador sem Soneca",
+      "seller": "Gustavo Vendramin Borges",
+      "ratings": 4,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 1460664069,
+      "name": "Alarmify™ Alarme e Despertador",
+      "seller": "Make It Count LTD",
+      "ratings": 471,
+      "avg": 4.67516,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 172,
+    "our_rank": ">172 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 65,
+      "avg": 4.63077,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 6474884002,
+      "name": "Sunrise Esportes de Areia",
+      "seller": "Pedro Carvalho",
+      "ratings": 2,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Sports"
+     },
+     {
+      "pos": 3,
+      "id": 6769171148,
+      "name": "Sunrise Workout",
+      "seller": "ALISSON FRANK",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 1605833771,
+      "name": "Sunrise School",
+      "seller": "Mongaba Solucoes de Tecnologia Ltda. - ME",
+      "ratings": 56,
+      "avg": 4.64286,
+      "price": 0.0,
+      "genre": "Education"
+     },
+     {
+      "pos": 5,
+      "id": 1620510695,
+      "name": "Sun Position Nascer do Sol",
+      "seller": "Stonekick Limited",
+      "ratings": 249,
+      "avg": 4.83936,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 6,
+      "id": 6822654125,
+      "name": "Sunrise: Gentle Wake Alarm",
+      "seller": "Michael Sheehy",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 7,
+      "id": 552754407,
+      "name": "Sun Surveyor Lite",
+      "seller": "Adam Ratana",
+      "ratings": 26,
+      "avg": 4.65385,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 8,
+      "id": 6812821231,
+      "name": "Despertador Luz: Amanhecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 9,
+      "id": 463577395,
+      "name": "The Sun - Rise and Fall",
+      "seller": "Team Lundsgard AB",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 10,
+      "id": 978589174,
+      "name": "Sunset Predictions: Alpenglow",
+      "seller": "Andrew Yates",
+      "ratings": 9,
+      "avg": 4.88889,
+      "price": 0.0,
+      "genre": "Weather"
+     }
+    ]
+   },
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 164,
+    "our_rank": 16,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1360309647,
+      "name": "Sunrise Alarm - Surprise Clock",
+      "seller": "Joey Tawadrous",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Productivity"
+     },
+     {
+      "pos": 2,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 2,
+      "avg": 4.5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1565509007,
+      "name": "Sleepwave: Despertador e Sono",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 1190,
+      "avg": 4.81344,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 1665297599,
+      "name": "The Sunrise Alarm",
+      "seller": "David Balcher",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 320606217,
+      "name": "Sleep Cycle - Ciclo do sono",
+      "seller": "Sleep Cycle AB",
+      "ratings": 6781,
+      "avg": 4.84781,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 2,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 1536097037,
+      "name": "Breaking Dawn Alarm",
+      "seller": "satoshi kuwahara",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 1552029686,
+      "name": "DawnLight - Sunrise Alarm",
+      "seller": "Martin Vaclavik",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Productivity"
+     }
+    ]
+   },
+   "despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 183,
+    "our_rank": 90,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 1654,
+      "avg": 2.56651,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 1163786766,
+      "name": "Alarmy: Alarme Forte e Relogio",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 21218,
+      "avg": 4.8422,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 6760958938,
+      "name": "Despertador ۬",
+      "seller": "Draunt LLC",
+      "ratings": 288,
+      "avg": 4.43056,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 749124884,
+      "name": "Despertador para mim.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 29319,
+      "avg": 4.66052,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 1350722971,
+      "name": "Despertador com música e radio",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 3817,
+      "avg": 4.65785,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 6758021281,
+      "name": "Wayk: Despertador com Missão",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 735,
+      "avg": 4.74966,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 450993079,
+      "name": "Despertador: Alarmes Altos ◎",
+      "seller": "RV AppStudios LLC",
+      "ratings": 68,
+      "avg": 4.51471,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 1605131517,
+      "name": "Despertador: Acorde com Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 955,
+      "avg": 4.49214,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6636471837,
+      "name": "Clock - Wake Up Gently",
+      "seller": "Neon Apps",
+      "ratings": 62,
+      "avg": 4.54839,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 1067755201,
+      "name": "Alarme & Temporizador",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 840,
+      "avg": 4.61548,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   },
+   "despertador amanecer": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 7,
+    "our_rank": ">7 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6760570399,
+      "name": "WakeUp Sun -Despertador solar",
+      "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 2,
+      "id": 6812821231,
+      "name": "Despertador Luz: Amanhecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 2,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 966980286,
+      "name": "Despertador Ciência do Sono",
+      "seller": "Phase4 Mobile, Inc.",
+      "ratings": 194,
+      "avg": 4.59794,
+      "price": 0.0,
+      "genre": "Medical"
+     },
+     {
+      "pos": 7,
+      "id": 6807459642,
+      "name": "Sweet Alarm",
+      "seller": "Luis Manuel Marti Jimenez",
+      "ratings": 0,
+      "avg": 0,
+      "price": 6.9,
+      "genre": "Lifestyle"
+     }
+    ]
+   }
+  },
+  "mx": {
+   "despertador amanecer": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 60,
+    "our_rank": 21,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6812821231,
+      "name": "Despertador Solar: Amanecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 1,
+      "avg": 1,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 3,
+      "id": 6760570399,
+      "name": "WakeUp Sun -Despertador solar",
+      "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 966980286,
+      "name": "Despertador Ciencia del Sueño",
+      "seller": "Phase4 Mobile, Inc.",
+      "ratings": 60,
+      "avg": 4.53333,
+      "price": 0.0,
+      "genre": "Medical"
+     },
+     {
+      "pos": 7,
+      "id": 6775059385,
+      "name": "Wakeify: Despertador Musical",
+      "seller": "Yuval Fatal",
+      "ratings": 18,
+      "avg": 4.77778,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 6826578356,
+      "name": "Sol: Despertador con amanecer",
+      "seller": "Emilia Elgfors",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 9,
+      "id": 6761338747,
+      "name": "ZenWake Alarma Inteligente Zen",
+      "seller": "ZAINAB KICHOU AMANAD",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 10,
+      "id": 6748564313,
+      "name": "Alarmax: Despertador suave",
+      "seller": "Turki Abdullah",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 177,
+    "our_rank": ">177 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 22,
+      "avg": 4.77273,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 6791983652,
+      "name": "Sunrise Sunset Notification",
+      "seller": "Ming Liu",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 1620510695,
+      "name": "Posición del sol y luna",
+      "seller": "Stonekick Limited",
+      "ratings": 76,
+      "avg": 4.86842,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 4,
+      "id": 1324943279,
+      "name": "Sunrise Sunset Times & Widget",
+      "seller": "Bjorn Jenssen",
+      "ratings": 6,
+      "avg": 4.33333,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 5,
+      "id": 891154864,
+      "name": "Amanecer Puesta del sol Hora",
+      "seller": "Fascinating Projects Pty Ltd",
+      "ratings": 81,
+      "avg": 4.74074,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 6,
+      "id": 978589174,
+      "name": "Sunset Predictions: Alpenglow",
+      "seller": "Andrew Yates",
+      "ratings": 224,
+      "avg": 4.83929,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 7,
+      "id": 1579340136,
+      "name": "Sunrise Festival BE",
+      "seller": "Creco",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 8,
+      "id": 463577395,
+      "name": "The Sun - Rise and Fall",
+      "seller": "Team Lundsgard AB",
+      "ratings": 6,
+      "avg": 4.33333,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 9,
+      "id": 1458131665,
+      "name": "Sunrise Village",
+      "seller": "InnoGames GmbH",
+      "ratings": 188,
+      "avg": 4.88298,
+      "price": 0.0,
+      "genre": "Games"
+     },
+     {
+      "pos": 10,
+      "id": 1481346299,
+      "name": "Sunrise.sleep",
+      "seller": "Sunrise SA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 151,
+    "our_rank": 55,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1665297599,
+      "name": "The Sunrise Alarm",
+      "seller": "David Balcher",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 2,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1360309647,
+      "name": "Sunrise Alarm - Surprise Clock",
+      "seller": "Joey Tawadrous",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Productivity"
+     },
+     {
+      "pos": 4,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarma Inteligente",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 58,
+      "avg": 4.87931,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 1,
+      "avg": 1,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 6812821231,
+      "name": "Despertador Solar: Amanecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 9,
+      "id": 1191365122,
+      "name": "Sunrise Alarm Clock SolarWatch",
+      "seller": "Fifteen Jugglers Software UG",
+      "ratings": 125,
+      "avg": 4.752,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 10,
+      "id": 6446035608,
+      "name": "Amanecer Atardecer: Hora",
+      "seller": "Daniel McAleese",
+      "ratings": 4,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Weather"
+     }
+    ]
+   },
+   "despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 173,
+    "our_rank": ">173 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy - Alarma Fuerte y Reloj",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 16182,
+      "avg": 4.82623,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 985,
+      "avg": 2.75939,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 6758021281,
+      "name": "Wayk: Despertador con Misión",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 2220,
+      "avg": 4.72523,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 749124884,
+      "name": "Reloj despertador para mí.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 12075,
+      "avg": 4.63884,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 476555713,
+      "name": "Alarma HD - Reloj despertador",
+      "seller": "Impala Studios B.V.",
+      "ratings": 3140,
+      "avg": 4.6105,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1605131517,
+      "name": "Despertador: Alarma con Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 701,
+      "avg": 4.26675,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 823532916,
+      "name": "Mathe Alarm Clock -Despertador",
+      "seller": "Jarig Duval",
+      "ratings": 556,
+      "avg": 4.70144,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 6785498619,
+      "name": "Piplu: Reloj Despertador",
+      "seller": "Advia d.o.o.",
+      "ratings": 7,
+      "avg": 4.28571,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 6760958938,
+      "name": "Reloj Despertador",
+      "seller": "Draunt LLC",
+      "ratings": 39,
+      "avg": 4.64103,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 1350722971,
+      "name": "Alarma Radio Reloj Alarm Clock",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 1020,
+      "avg": 4.54706,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "alarme despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 187,
+    "our_rank": ">187 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy - Alarma Fuerte y Reloj",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 16189,
+      "avg": 4.82592,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6760958938,
+      "name": "Reloj Despertador",
+      "seller": "Draunt LLC",
+      "ratings": 40,
+      "avg": 4.625,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 749124884,
+      "name": "Reloj despertador para mí.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 12076,
+      "avg": 4.63854,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 1350722971,
+      "name": "Alarma Radio Reloj Alarm Clock",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 1020,
+      "avg": 4.54706,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 1605131517,
+      "name": "Despertador: Alarma con Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 702,
+      "avg": 4.26211,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 406141511,
+      "name": "Reloj Alarma con Música",
+      "seller": "Impala Studios B.V.",
+      "ratings": 1775,
+      "avg": 4.62141,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 476555713,
+      "name": "Alarma HD - Reloj despertador",
+      "seller": "Impala Studios B.V.",
+      "ratings": 3140,
+      "avg": 4.6105,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Inc.",
+      "ratings": 985,
+      "avg": 2.75939,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 1287009111,
+      "name": "Reloj digital -Despertador LED",
+      "seller": "俊杰 阮",
+      "ratings": 1678,
+      "avg": 4.66507,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 1067755201,
+      "name": "Alarma & Temporizador",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 195,
+      "avg": 4.4359,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   }
+  },
+  "es": {
+   "despertador amanecer": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 168,
+    "our_rank": 13,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6812821231,
+      "name": "Despertador Solar: Amanecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 2,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 4,
+      "id": 6760570399,
+      "name": "WakeUp Sun -Despertador solar",
+      "seller": "NAVALHA BRASIL SERVICOS DE TECNOLOGIA LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarma Inteligente",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 145,
+      "avg": 4.5931,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 6761338747,
+      "name": "ZenWake Alarma Inteligente Zen",
+      "seller": "ZAINAB KICHOU AMANAD",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 9,
+      "avg": 3.66667,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 749124884,
+      "name": "Reloj despertador para mí.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 6323,
+      "avg": 4.37277,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 320606217,
+      "name": "Sleep Cycle: Monitor del Sueño",
+      "seller": "Sleep Cycle AB",
+      "ratings": 2179,
+      "avg": 4.68931,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 10,
+      "id": 6758007213,
+      "name": "CIRCA: Despertador Circadiano",
+      "seller": "JULIEN DLUBALA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 157,
+    "our_rank": 45,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 170,
+      "avg": 4.58235,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 978589174,
+      "name": "Alpenglow: Sunset Prediction",
+      "seller": "Andrew Yates",
+      "ratings": 3626,
+      "avg": 4.42278,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 3,
+      "id": 1620510695,
+      "name": "Posición del sol y luna",
+      "seller": "Stonekick Limited",
+      "ratings": 120,
+      "avg": 4.625,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 4,
+      "id": 1292688012,
+      "name": "Sunrise TV",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 18,
+      "avg": 4.5,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 5,
+      "id": 1191365122,
+      "name": "Amanecer Atardecer SolarWatch",
+      "seller": "Fifteen Jugglers Software UG",
+      "ratings": 363,
+      "avg": 4.57576,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 6,
+      "id": 1231971182,
+      "name": "Sunrise Connect",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 6,
+      "avg": 4.83333,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 891154864,
+      "name": "Amanecer Puesta del sol Hora",
+      "seller": "Fascinating Projects Pty Ltd",
+      "ratings": 114,
+      "avg": 4.59649,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 8,
+      "id": 1324943279,
+      "name": "Sunrise Sunset Times & Widget",
+      "seller": "Bjorn Jenssen",
+      "ratings": 57,
+      "avg": 4.66667,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 9,
+      "id": 6677034840,
+      "name": "Sunrise Resorts And Cruises",
+      "seller": "SUNRISE FOR HOTELS MANAGEMENT",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 10,
+      "id": 1512790275,
+      "name": "Helio: Sunset Forecast",
+      "seller": "John Eletto",
+      "ratings": 18,
+      "avg": 3.88889,
+      "price": 0.0,
+      "genre": "Weather"
+     }
+    ]
+   },
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 143,
+    "our_rank": 32,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 6812821231,
+      "name": "Despertador Solar: Amanecer",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 2,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 5,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 6740041253,
+      "name": "Glow Alarm - Luz despertar",
+      "seller": "Lewis Moss",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 1467538196,
+      "name": "Wake Up Light: Despertador Luz",
+      "seller": "Andreas Ganske",
+      "ratings": 9,
+      "avg": 3.66667,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1665297599,
+      "name": "The Sunrise Alarm",
+      "seller": "David Balcher",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarma Inteligente",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 145,
+      "avg": 4.5931,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 6748964906,
+      "name": "Alarma de Amanecer Natural",
+      "seller": "Mykyta Skrypchenko",
+      "ratings": 3,
+      "avg": 2.33333,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 10,
+      "id": 6822654125,
+      "name": "Sunrise: Gentle Wake Alarm",
+      "seller": "Michael Sheehy",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   },
+   "despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 180,
+    "our_rank": ">180 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy - Alarma Fuerte y Reloj",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 6915,
+      "avg": 4.67187,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Distribution International",
+      "ratings": 578,
+      "avg": 2.58478,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 749124884,
+      "name": "Reloj despertador para mí.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 6323,
+      "avg": 4.37277,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 6758021281,
+      "name": "Wayk: Despertador con Misión",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 283,
+      "avg": 4.62191,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 6760958938,
+      "name": "Despertador ۬",
+      "seller": "Draunt LLC",
+      "ratings": 5,
+      "avg": 4.8,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1350722971,
+      "name": "Alarma Radio Reloj Despertador",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 1297,
+      "avg": 4.38011,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 1565509007,
+      "name": "Sleepwave: Alarma Inteligente",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 144,
+      "avg": 4.59028,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 1605131517,
+      "name": "Despertador: Alarma con Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 405,
+      "avg": 3.97531,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 823532916,
+      "name": "Mathe Alarm Clock -Despertador",
+      "seller": "Jarig Duval",
+      "ratings": 316,
+      "avg": 4.48733,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 1067755201,
+      "name": "Alarma & Temporizador",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 198,
+      "avg": 4.33333,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   },
+   "alarme despertador": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 180,
+    "our_rank": 67,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy - Alarma Fuerte y Reloj",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 6915,
+      "avg": 4.67187,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 749124884,
+      "name": "Reloj despertador para mí.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 6323,
+      "avg": 4.37277,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 6760958938,
+      "name": "Despertador ۬",
+      "seller": "Draunt LLC",
+      "ratings": 5,
+      "avg": 4.8,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 1350722971,
+      "name": "Alarma Radio Reloj Despertador",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 1297,
+      "avg": 4.38011,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 450993079,
+      "name": "Despertador: Alarmas Fuertes ◎",
+      "seller": "RV AppStudios LLC",
+      "ratings": 21,
+      "avg": 4.42856,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1605131517,
+      "name": "Despertador: Alarma con Música",
+      "seller": "Appenvision Ltd",
+      "ratings": 406,
+      "avg": 3.96798,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 1067755201,
+      "name": "Alarma & Temporizador",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 198,
+      "avg": 4.33333,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 8,
+      "id": 1287009111,
+      "name": "Reloj digital -Despertador LED",
+      "seller": "俊杰 阮",
+      "ratings": 1070,
+      "avg": 4.46354,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 9,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Distribution International",
+      "ratings": 578,
+      "avg": 2.58478,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 10,
+      "id": 476555713,
+      "name": "Alarma HD",
+      "seller": "Impala Studios B.V.",
+      "ratings": 1352,
+      "avg": 4.38462,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   }
+  },
+  "de": {
+   "wecker": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 185,
+    "our_rank": ">185 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy – Wecker und Schlaf",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 15338,
+      "avg": 4.6223,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Distribution International",
+      "ratings": 2053,
+      "avg": 2.54359,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 918121337,
+      "name": "Bewegungs Wecker",
+      "seller": "Jarig Duval",
+      "ratings": 299,
+      "avg": 4.34114,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 1067755201,
+      "name": "Wecker & Timer",
+      "seller": "KAZUTERU YOKOI",
+      "ratings": 1576,
+      "avg": 4.15482,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 5,
+      "id": 823532916,
+      "name": "Mathe Wecker",
+      "seller": "Jarig Duval",
+      "ratings": 955,
+      "avg": 4.35393,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 749124884,
+      "name": "Wecker für mich.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 11636,
+      "avg": 4.35493,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 6758021281,
+      "name": "Wayk: Wecker mit Mission",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 1601,
+      "avg": 4.5203,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 1460664069,
+      "name": "Alarmify™ Wecker für Spotify",
+      "seller": "Make It Count LTD",
+      "ratings": 761,
+      "avg": 4.08147,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 320606217,
+      "name": "Sleep Cycle - Schlaftracker",
+      "seller": "Sleep Cycle AB",
+      "ratings": 6146,
+      "avg": 4.5545,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 10,
+      "id": 476555713,
+      "name": "Wecker HD - Alarm Clock",
+      "seller": "Impala Studios B.V.",
+      "ratings": 3762,
+      "avg": 4.39421,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "lichtwecker": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 172,
+    "our_rank": 6,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6740041253,
+      "name": "Glow Alarm - Aufwachlicht",
+      "seller": "Lewis Moss",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 2,
+      "id": 6812821231,
+      "name": "Lichtwecker: Sonnenaufgang",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 4,
+      "avg": 4,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 1467538196,
+      "name": "Wake Up Light – Lichtwecker",
+      "seller": "Andreas Ganske",
+      "ratings": 109,
+      "avg": 3.79817,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 6832929167,
+      "name": "Daylight Alarm",
+      "seller": "Niklas Groffner",
+      "ratings": 2,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 5,
+      "id": 1565509007,
+      "name": "Sleepwave: Wecker & Schlaf App",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 1295,
+      "avg": 4.49343,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 6758740138,
+      "name": "Sunrise Alarm Clock: Wecker",
+      "seller": "Joao Victor Flores da Costa LTDA",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6475820849,
+      "name": "Sanfter Wecker – Wonderwake",
+      "seller": "Nikita Kazantsev",
+      "ratings": 149,
+      "avg": 4.65772,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 476555713,
+      "name": "Wecker HD - Alarm Clock",
+      "seller": "Impala Studios B.V.",
+      "ratings": 3762,
+      "avg": 4.39421,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 1163786766,
+      "name": "Alarmy – Wecker und Schlaf",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 15338,
+      "avg": 4.6223,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 10,
+      "id": 6760366215,
+      "name": "Laute Wecker: RISER",
+      "seller": "Charlie Courtenay",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   },
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 158,
+    "our_rank": 27,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6812821231,
+      "name": "Lichtwecker: Sonnenaufgang",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 4,
+      "avg": 4,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6740041253,
+      "name": "Glow Alarm - Aufwachlicht",
+      "seller": "Lewis Moss",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 3,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 11,
+      "avg": 3.09091,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 6822654125,
+      "name": "Sunrise: Gentle Wake Alarm",
+      "seller": "Michael Sheehy",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 5,
+      "id": 1467538196,
+      "name": "Wake Up Light – Lichtwecker",
+      "seller": "Andreas Ganske",
+      "ratings": 109,
+      "avg": 3.79817,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1565509007,
+      "name": "Sleepwave: Wecker & Schlaf App",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 1295,
+      "avg": 4.49343,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock  -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 1,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 9,
+      "id": 1552029686,
+      "name": "DawnLight - Sunrise Alarm",
+      "seller": "Martin Vaclavik",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Productivity"
+     },
+     {
+      "pos": 10,
+      "id": 6475820849,
+      "name": "Sanfter Wecker – Wonderwake",
+      "seller": "Nikita Kazantsev",
+      "ratings": 149,
+      "avg": 4.65772,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 165,
+    "our_rank": 33,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 802,
+      "avg": 4.29551,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 1292688012,
+      "name": "Sunrise TV",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 261,
+      "avg": 4.37165,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 3,
+      "id": 1631012229,
+      "name": "Sunrise Resorts & Cruises",
+      "seller": "UPSELL SINGLE MEMBER P.C.",
+      "ratings": 1,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Travel"
+     },
+     {
+      "pos": 4,
+      "id": 1480520941,
+      "name": "Sunrise.app",
+      "seller": "Coown Technologies GmbH",
+      "ratings": 97,
+      "avg": 3.31959,
+      "price": 0.0,
+      "genre": "Finance"
+     },
+     {
+      "pos": 5,
+      "id": 6677034840,
+      "name": "Sunrise Resorts And Cruises",
+      "seller": "SUNRISE FOR HOTELS MANAGEMENT",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 6,
+      "id": 1231971182,
+      "name": "Sunrise Connect",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 23,
+      "avg": 3.82609,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 7,
+      "id": 1191365122,
+      "name": "Sonnenverlauf SolarWatch",
+      "seller": "Fifteen Jugglers Software UG",
+      "ratings": 2083,
+      "avg": 4.54009,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 8,
+      "id": 1324943279,
+      "name": "Sunrise Sunset Times & Widget",
+      "seller": "Bjorn Jenssen",
+      "ratings": 123,
+      "avg": 4.74796,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 9,
+      "id": 891154864,
+      "name": "Sonnenaufgang, Sonnenuntergang",
+      "seller": "Fascinating Projects Pty Ltd",
+      "ratings": 53,
+      "avg": 4.77358,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 10,
+      "id": 978589174,
+      "name": "Alpenglow: Sunset Prediction",
+      "seller": "Andrew Yates",
+      "ratings": 78,
+      "avg": 4.4359,
+      "price": 0.0,
+      "genre": "Weather"
+     }
+    ]
+   }
+  },
+  "fr": {
+   "réveil": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 184,
+    "our_rank": ">184 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 1163786766,
+      "name": "Alarmy – Réveil et sommeil",
+      "seller": "Delight Room Co., Ltd.",
+      "ratings": 8743,
+      "avg": 4.68695,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 1584215688,
+      "name": "Clock",
+      "seller": "Apple Distribution International",
+      "ratings": 1230,
+      "avg": 2.91463,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 749124884,
+      "name": "Réveil pour moi.",
+      "seller": "Mosaic S.r.l.",
+      "ratings": 18380,
+      "avg": 4.37078,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 6758021281,
+      "name": "Wayk: Réveil avec Mission",
+      "seller": "Dialed Labs Inc.",
+      "ratings": 296,
+      "avg": 4.51689,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 1350722971,
+      "name": "Réveil Intelligent: Mon Alarme",
+      "seller": "APPMIND - SOFTWARE TECHNOLOGIES LDA",
+      "ratings": 4602,
+      "avg": 4.39027,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 1460664069,
+      "name": "Alarmify™ Réveil pour Spotify",
+      "seller": "Make It Count LTD",
+      "ratings": 759,
+      "avg": 4.12779,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 6760958938,
+      "name": "Réveil ۬",
+      "seller": "Draunt LLC",
+      "ratings": 44,
+      "avg": 4.45455,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 8,
+      "id": 1605131517,
+      "name": "Réveil Intelligent du Matin",
+      "seller": "Appenvision Ltd",
+      "ratings": 643,
+      "avg": 4.22551,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6760258259,
+      "name": "BedOut Now - Réveil & Missions",
+      "seller": "Simon GUILLAUME--ROQUIGNY",
+      "ratings": 960,
+      "avg": 4.49063,
+      "price": 0.0,
+      "genre": "Productivity"
+     },
+     {
+      "pos": 10,
+      "id": 320606217,
+      "name": "Sleep Cycle - Suivi de Sommeil",
+      "seller": "Sleep Cycle AB",
+      "ratings": 6779,
+      "avg": 4.66558,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "réveil lumineux": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 15,
+    "our_rank": ">15 (absent)",
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6812821231,
+      "name": "Simulateur d’aube : Réveil",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 9,
+      "avg": 4.44444,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6820216689,
+      "name": "Sunwake: Réveil Lumière",
+      "seller": "Lennox Kornmann",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 3,
+      "id": 398188215,
+      "name": "Rect Clock",
+      "seller": "y-design",
+      "ratings": 39,
+      "avg": 3.74359,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 4,
+      "id": 1053241118,
+      "name": "bedr radio réveil",
+      "seller": "Chung Truong",
+      "ratings": 214,
+      "avg": 3.67757,
+      "price": 0.0,
+      "genre": "Music"
+     },
+     {
+      "pos": 5,
+      "id": 6832104837,
+      "name": "Stirwise: Réveil lumineux",
+      "seller": "Cihat Salik",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 6,
+      "id": 6819765874,
+      "name": "Squishies : réveil mignon",
+      "seller": "the playbook (Apps)",
+      "ratings": 10,
+      "avg": 5,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 7,
+      "id": 6821711354,
+      "name": "Feu Dodo : réveil lumineux",
+      "seller": "FRANCISCO JAVIER LINDE BLAZQUEZ",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 6813894926,
+      "name": "DawnDuo – Réveil lumineux",
+      "seller": "Julian Zefferer",
+      "ratings": 0,
+      "avg": 0,
+      "price": 4.99,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 1128501763,
+      "name": "bedr Pro radio réveil",
+      "seller": "Chung Truong",
+      "ratings": 3,
+      "avg": 3,
+      "price": 1.99,
+      "genre": "Music"
+     },
+     {
+      "pos": 10,
+      "id": 6774352108,
+      "name": "Suivi de Sommeil - Sleep Cycle",
+      "seller": "LUMINITY LTD",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     }
+    ]
+   },
+   "sunrise alarm": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 157,
+    "our_rank": 18,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 6812821231,
+      "name": "Simulateur d’aube : Réveil",
+      "seller": "Miguel Lopez Soriano",
+      "ratings": 9,
+      "avg": 4.44444,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 2,
+      "id": 6753186201,
+      "name": "Dawn - Sunrise Alarm Lite",
+      "seller": "Benjamin Perschon",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 1551202072,
+      "name": "Light Alarm — Wake-Up Light",
+      "seller": "Pavel Alekseev",
+      "ratings": 13,
+      "avg": 3.38462,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     },
+     {
+      "pos": 4,
+      "id": 6740041253,
+      "name": "Glow Alarm - Réveil lumière",
+      "seller": "Lewis Moss",
+      "ratings": 4,
+      "avg": 4.75,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 5,
+      "id": 6499276780,
+      "name": "Sunrise Alarm Clock  -",
+      "seller": "Nathaniel Tedesco",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 1565509007,
+      "name": "Sleepwave : Réveil en douceur",
+      "seller": "Reviva Softworks Ltd",
+      "ratings": 361,
+      "avg": 4.4626,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 7,
+      "id": 1665297599,
+      "name": "The Sunrise Alarm",
+      "seller": "David Balcher",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 8,
+      "id": 1467538196,
+      "name": "Wake Up Light - Réveil léger",
+      "seller": "Andreas Ganske",
+      "ratings": 11,
+      "avg": 2.45454,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 9,
+      "id": 6778954370,
+      "name": "Sunrise Alarm: Wake & Sleep",
+      "seller": "Baptiste LAZ",
+      "ratings": 1,
+      "avg": 5,
+      "price": 1.99,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 10,
+      "id": 6822654125,
+      "name": "Sunrise: Gentle Wake Alarm",
+      "seller": "Michael Sheehy",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Lifestyle"
+     }
+    ]
+   },
+   "sunrise": {
+    "state": "ok",
+    "http": 200,
+    "result_count": 163,
+    "our_rank": 36,
+    "top10": [
+     {
+      "pos": 1,
+      "id": 466738063,
+      "name": "My Sunrise",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 612,
+      "avg": 4.52614,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 2,
+      "id": 1231971182,
+      "name": "Sunrise Connect",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 7,
+      "avg": 4.28571,
+      "price": 0.0,
+      "genre": "Utilities"
+     },
+     {
+      "pos": 3,
+      "id": 1292688012,
+      "name": "Sunrise TV",
+      "seller": "Liberty Global Technology Services B.V.",
+      "ratings": 151,
+      "avg": 4.35099,
+      "price": 0.0,
+      "genre": "Entertainment"
+     },
+     {
+      "pos": 4,
+      "id": 1631012229,
+      "name": "Sunrise Resorts & Cruises",
+      "seller": "UPSELL SINGLE MEMBER P.C.",
+      "ratings": 0,
+      "avg": 0,
+      "price": 0.0,
+      "genre": "Travel"
+     },
+     {
+      "pos": 5,
+      "id": 1481346299,
+      "name": "Sunrise.sleep",
+      "seller": "Sunrise SA",
+      "ratings": 9,
+      "avg": 4.55556,
+      "price": 0.0,
+      "genre": "Health & Fitness"
+     },
+     {
+      "pos": 6,
+      "id": 1620510695,
+      "name": "La position du soleil et lune",
+      "seller": "Stonekick Limited",
+      "ratings": 143,
+      "avg": 4.61538,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 7,
+      "id": 1191365122,
+      "name": "SolarWatch Lever Coucher",
+      "seller": "Fifteen Jugglers Software UG",
+      "ratings": 549,
+      "avg": 4.57559,
+      "price": 0.0,
+      "genre": "Photo & Video"
+     },
+     {
+      "pos": 8,
+      "id": 978589174,
+      "name": "Sunset Predictions: Alpenglow",
+      "seller": "Andrew Yates",
+      "ratings": 55,
+      "avg": 4.50908,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 9,
+      "id": 463577395,
+      "name": "The Sun - Rise and Fall",
+      "seller": "Team Lundsgard AB",
+      "ratings": 255,
+      "avg": 4.48235,
+      "price": 0.0,
+      "genre": "Weather"
+     },
+     {
+      "pos": 10,
+      "id": 1001112739,
+      "name": "Sunrise Network",
+      "seller": "Sunrise UPC GmbH",
+      "ratings": 8,
+      "avg": 3,
+      "price": 0.0,
+      "genre": "Utilities"
+     }
+    ]
+   }
+  }
+ }
+}
