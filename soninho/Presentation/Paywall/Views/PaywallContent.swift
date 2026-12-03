@@ -2,11 +2,10 @@
 //  PaywallContent.swift
 //  soninho
 //
-//  Benefit rows and trial length of the Sunrise Premium paywall.
+//  Benefit rows of the Sunrise Premium paywall.
 //
 
 import SwiftUI
-import StoreKit
 
 // MARK: - Paywall Content
 enum PaywallContent {
@@ -18,41 +17,20 @@ enum PaywallContent {
     }
 
     // MARK: - Computed Properties
-    /// Outcome first, three rows, one line about the wake-up challenges.
+    /// Only what Sunrise Premium really unlocks: the shake, typing and memory
+    /// missions (`WakeMission.isPremium`). Sleep insights and the smart wake window
+    /// are free for everyone, so they are not sold here.
     static var benefits: [Benefit] {
         [
-            Benefit(id: "challenges",
-                    title: boldName(String(localized: "paywall.benefit.challenges")),
-                    detail: String(localized: "paywall.benefit.challenges.detail")),
-            Benefit(id: "sleep",
-                    title: boldName(String(localized: "paywall.benefit.sleep.estimate")),
-                    detail: String(localized: "paywall.benefit.sleep.estimate.detail")),
-            Benefit(id: "smart",
-                    title: boldName(String(localized: "paywall.benefit.smart.window")),
-                    detail: String(localized: "paywall.benefit.smart.window.detail"))
+            Benefit(id: "shake",
+                    title: WakeMission.shake.displayName,
+                    detail: String(localized: "wake_shake_subtitle")),
+            Benefit(id: "typing",
+                    title: WakeMission.typing.displayName,
+                    detail: String(localized: "wake_typing_title")),
+            Benefit(id: "memory",
+                    title: WakeMission.memory.displayName,
+                    detail: String(localized: "paywall.benefit.memory.detail"))
         ]
-    }
-
-    // MARK: - Private Methods
-    /// The benefit name is the **bold** span every locale already has in its
-    /// one-line sentence; the detail line has its own key.
-    private static func boldName(_ raw: String) -> String {
-        let parts = raw.components(separatedBy: "**")
-        return parts.count >= 3 ? parts[1].trimmingCharacters(in: .whitespaces) : raw
-    }
-
-    // MARK: - Trial
-    /// Free-trial length in days, or nil when the product has no free trial.
-    static func trialDays(of product: Product) -> Int? {
-        guard let offer = product.subscription?.introductoryOffer,
-              offer.paymentMode == .freeTrial else { return nil }
-        let value = offer.period.value
-        switch offer.period.unit {
-        case .day: return value
-        case .week: return value * 7
-        case .month: return value * 30
-        case .year: return value * 365
-        @unknown default: return nil
-        }
     }
 }

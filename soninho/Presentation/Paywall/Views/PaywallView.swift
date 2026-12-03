@@ -70,23 +70,21 @@ struct PaywallView: View {
 
     private var title: String {
         if isCelebrating { return String(localized: "paywall.welcome.title") }
-        return mode == .owned ? String(localized: "paywall.owned.title") : String(localized: "paywall.headline")
+        return mode == .owned ? String(localized: "paywall.owned.title") : String(localized: "paywall.title")
     }
 
     private var subtitle: String? {
         if isCelebrating { return String(localized: "paywall.welcome.subtitle") }
-        return mode == .owned ? String(localized: "paywall.owned.subtitle") : nil
+        return mode == .owned ? String(localized: "paywall.owned.subtitle.challenges") : nil
     }
 
     private var selectedProduct: Product? {
         selectedPlan == .yearly ? store.yearlyProduct : store.weeklyProduct
     }
 
+    /// No free trial on any plan (removed in ASC 02/12/2026), so the CTA never promises one.
     private var ctaTitle: String {
-        guard let product = selectedProduct, PaywallContent.trialDays(of: product) != nil else {
-            return String(localized: "paywall.continue")
-        }
-        return String(localized: "paywall.startTrial")
+        String(localized: "paywall.continue")
     }
 
     // MARK: - View Body
@@ -283,7 +281,6 @@ struct PaywallView: View {
 
     private func planCard(plan: Plan, title: String, product: Product, period: String) -> some View {
         let isSelected = selectedPlan == plan
-        let trial = PaywallContent.trialDays(of: product)
         return Button {
             HapticManager.selection()
             selectedPlan = plan
@@ -300,22 +297,10 @@ struct PaywallView: View {
                     }
                 }
 
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(title)
-                        .font(AppFonts.title3(18, weight: .bold))
-                        .foregroundStyle(.white)
-                        .fixedSize(horizontal: false, vertical: true)
-
-                    // Only the plan that really has a free trial gets a badge.
-                    if let trial {
-                        Text(String(localized: "paywall.badge.trial \(trial)"))
-                            .font(.system(size: 11, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
-                            .padding(.horizontal, 8)
-                            .padding(.vertical, 3)
-                            .background(Capsule().fill(Self.badgeColor))
-                    }
-                }
+                Text(title)
+                    .font(AppFonts.title3(18, weight: .bold))
+                    .foregroundStyle(.white)
+                    .fixedSize(horizontal: false, vertical: true)
 
                 Spacer(minLength: 8)
 
