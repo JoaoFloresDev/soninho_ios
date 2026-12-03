@@ -1552,7 +1552,55 @@
   "screenshots_ppo": "não tocados (nenhuma chamada a appScreenshotSets / appStoreVersionExperiments)",
   "next": "deploy-verifier (spawnado pelo coordenador)"
  },
- "verify": {},
+ "verify": {
+  "verdict": "ok",
+  "at": "2026-12-03T11:55:30-03:00",
+  "agent": "deploy-verifier",
+  "method": "GET-only public API (ASC_WEB_FALLBACK=0, web_fallback=False), filter[platform]=IOS; no PATCH needed",
+  "deploy": "ASO texto iter-03 — Sunrise Alarm Clock IOS 1.5.0 (PREPARE_FOR_SUBMISSION), live 1.4.0 (READY_FOR_SALE)",
+  "applied": {
+   "locales_ok": "39/39",
+   "fields": [
+    "de-DE keywords",
+    "pt-BR name",
+    "pt-BR subtitle",
+    "description x39",
+    "promotionalText x39",
+    "whatsNew x39"
+   ],
+   "proposed_diff": "proposed/listing 117/117 + proposed/metadata 18/18 iguais ao editable (6 locales: de-DE kw nova; pt-BR name/sub da variante; demais name/sub/kw = ar)"
+  },
+  "untouched_checks": {
+   "appInfoLocalizations live==editable": "39/39 locales; name/subtitle (38, pt-BR isento), privacyPolicyUrl/privacyChoicesUrl/privacyPolicyText (39) — 0 diferenças",
+   "appStoreVersionLocalizations live==editable": "keywords 38/38 (de-DE isento), marketingUrl 39/39, supportUrl 39/39 — 0 diferenças",
+   "checks_total": "444/444"
+  },
+  "diverged_fixed": [],
+  "regressed_untouched": {},
+  "version_diff": {
+   "exit": 0,
+   "prev": "IOS 1.4.0 (READY_FOR_SALE)",
+   "next": "IOS 1.5.0 (PREPARE_FOR_SUBMISSION)",
+   "touched": "name,subtitle,keywords,description,promotionalText,whatsNew",
+   "regressions": {},
+   "missing_locales": [],
+   "untouched_changed": {},
+   "whats_new_empty": [],
+   "changed": {
+    "description": "39/39",
+    "keywords": "1/39 (de-DE)"
+   },
+   "runs": "2 (auto live/editable + IDs explícitos), ambos exit 0"
+  },
+  "still_broken": [],
+  "submission_blockers": [],
+  "screenshot_counts": "n/a (fora do escopo: sem screenshots, sem PPO)",
+  "not_verified": [],
+  "notes": [
+   "promotionalText estava vazio no 1.4.0 nos 39 — no 1.5.0 está preenchido nos 39 (proposed), então não aparece em 'changed' do version_diff",
+   "build ainda não anexado ao 1.5.0 (apply.carrier.build_attached null) — não é campo de texto, fica para a submissão"
+  ]
+ },
  "cpp": {},
  "d0": {},
  "coherence": {}
