@@ -251,6 +251,12 @@ struct AlarmRingingView: View {
     }
 
     private func startSunrise() {
+        // The bedside light already brought the screen to full sunrise —
+        // starting the ringing scene from black would undo it.
+        if BedsideSunriseViewModel.shared.hasReachedFullLight {
+            sunriseProgress = 1
+            return
+        }
         guard let alarm, alarm.gradualWakeEnabled else {
             sunriseProgress = 0
             return

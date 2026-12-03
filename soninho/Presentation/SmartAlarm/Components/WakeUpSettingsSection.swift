@@ -3,7 +3,8 @@
 //  soninho
 //
 //  Edit-sheet controls for the Pacote Despertar: dismiss mission + difficulty,
-//  gradual wake duration, and the anti-relapse confirmation toggle.
+//  gradual wake duration, the sunrise light before the alarm, and the
+//  anti-relapse confirmation toggle.
 //
 
 import SwiftUI
@@ -17,6 +18,7 @@ struct WakeUpSettingsSection: View {
     @Binding var gradualWake: Bool
     @Binding var gradualDuration: Int
     @Binding var antiRelapse: Bool
+    @Binding var sunriseLightMinutes: Int
 
     // MARK: - Dependencies
     @ObservedObject private var store = StoreKitManager.shared
@@ -27,6 +29,8 @@ struct WakeUpSettingsSection: View {
 
     // MARK: - Constants
     private let durations = [1, 2, 3, 5]
+    /// 0 = light off.
+    private let lightOptions = [0] + SunriseLightCurve.durationOptions
 
     // MARK: - View Body
     var body: some View {
@@ -37,6 +41,7 @@ struct WakeUpSettingsSection: View {
 
             missionCard
             gradualCard
+            sunriseLightCard
             antiRelapseCard
         }
         .fullScreenCover(isPresented: $showPaywall, onDismiss: applyPendingMission) {
@@ -108,10 +113,11 @@ struct WakeUpSettingsSection: View {
     private var gradualCard: some View {
         VStack(alignment: .leading, spacing: 14) {
             Toggle(isOn: $gradualWake) {
-                sectionLabel(icon: "sunrise.fill", title: String(localized: "wake_gradual_label"),
-                             subtitle: String(localized: "wake_gradual_description"))
+                sectionLabel(icon: "speaker.wave.2.fill", title: String(localized: "wake_gradual_label"),
+                             subtitle: String(localized: "wake_gradual_description_ramp"))
             }
             .tint(AppColors.accent)
+            .accessibilityIdentifier("alarm.gradual")
 
             if gradualWake {
                 Picker("", selection: $gradualDuration) {
@@ -120,10 +126,48 @@ struct WakeUpSettingsSection: View {
                     }
                 }
                 .pickerStyle(.segmented)
+
+                Text(String(localized: "wake_gradual_hint"))
+                    .font(AppFonts.caption())
+                    .foregroundStyle(AppColors.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
         .padding()
         .glassSurface()
+    }
+
+    // MARK: - Sunrise Light Card
+    /// The light only exists while the bedside screen is open, so the card
+    /// says so right where the alarm is armed.
+    private var sunriseLightCard: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            sectionLabel(icon: "sunrise.fill", title: String(localized: "sunrise_light_title"),
+                         subtitle: String(localized: "sunrise_light_edit_description"))
+
+            Picker(String(localized: "sunrise_light_title"), selection: $sunriseLightMinutes) {
+                ForEach(lightOptions, id: \.self) { minutes in
+                    Text(minutes == 0
+                         ? String(localized: "sunrise_light_off")
+                         : String(localized: "wake_gradual_minutes \(minutes)"))
+                        .tag(minutes)
+                }
+            }
+            .pickerStyle(.segmented)
+            .accessibilityIdentifier("alarm.sunriseLight.duration")
+
+            if sunriseLightMinutes > 0 {
+                Text(String(localized: "sunrise_light_edit_hint"))
+                    .font(AppFonts.caption())
+                    .foregroundStyle(AppColors.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding()
+        .glassSurface()
+        .onChange(of: sunriseLightMinutes) { _, minutes in
+            Analytics.featureUsed(minutes > 0 ? "sunrise_light_on" : "sunrise_light_off", source: "alarm_edit")
+        }
     }
 
     // MARK: - Anti-Relapse Card

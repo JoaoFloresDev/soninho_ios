@@ -35,17 +35,19 @@ final class SleepSoundMonitor: NSObject {
             "speech", "male_speech", "female_speech", "child_speech",
             "conversation", "person_walking", "door", "door_slam",
         ]
-        /// Loudness floor (0-1) below which no classification runs. 0.30 is
-        /// about −42 dB — a quiet bedroom's floor sits below it, so silence
-        /// actually skips inference (0.08 was −55 dB, quieter than any room).
-        static let analysisGate: Double = 0.30
+        // Which buffers get classified: SleepSoundGate (follows the room's
+        // floor; the old fixed −42 dBFS gate silenced nearly all real snoring).
     }
 
     // MARK: - Properties
     /// Live loudness 0 (silence) to 1, -60 dB mapped to 0.
     private(set) var soundLevel: Double = 0
     /// Whether the engine is actually running — the keep-alive health signal.
-    private(set) var isRunning = false
+    /// Read from the engine itself: a phone call or another app taking the
+    /// microphone stops it without telling us, and a stale flag kept the
+    /// watchdog from ever restarting it (keep-alive lost for the night).
+    var isRunning: Bool { engineStarted && audioEngine.isRunning }
+    private var engineStarted = false
     /// Called on the main queue whenever the level changes meaningfully.
     var onLevel: ((Double) -> Void)?
 
@@ -57,6 +59,8 @@ final class SleepSoundMonitor: NSObject {
     private var sleepSoundSeconds: Double = 0
     private var disturbanceSeconds: Double = 0
     private let accumulatorLock = NSLock()
+    /// Mutated only on the audio tap's thread.
+    private var gate = SleepSoundGate()
 
     // MARK: - Public Methods
 
@@ -99,13 +103,8 @@ final class SleepSoundMonitor: NSObject {
     }
 
     func stop() {
-        guard isRunning else { return }
-        audioEngine.inputNode.removeTap(onBus: 0)
-        audioEngine.stop()
-        analyzer?.completeAnalysis()
-        analyzer = nil
-        isRunning = false
-        soundLevel = 0
+        guard engineStarted else { return }
+        tearDown()
     }
 
     /// Drains the minute's accumulated classifications.
@@ -126,6 +125,9 @@ final class SleepSoundMonitor: NSObject {
 
     private func startEngine() {
         guard !isRunning else { return }
+        // Stopped behind our back (interruption): unwind the old tap first —
+        // a second tap on the same bus is a crash.
+        if engineStarted { tearDown() }
 
         do {
             let session = AVAudioSession.sharedInstance()
@@ -140,6 +142,7 @@ final class SleepSoundMonitor: NSObject {
             let format = input.outputFormat(forBus: 0)
             guard format.sampleRate > 0, format.channelCount > 0 else { return }
 
+            gate = SleepSoundGate()
             let streamAnalyzer = SNAudioStreamAnalyzer(format: format)
             let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
             request.windowDuration = CMTimeMakeWithSeconds(
@@ -159,37 +162,45 @@ final class SleepSoundMonitor: NSObject {
 
             audioEngine.prepare()
             try audioEngine.start()
-            isRunning = true
+            engineStarted = true
         } catch {
             // A half-started engine must be fully unwound: the watchdog
             // retries once a minute, and installing a second tap on the same
             // bus is a crash.
-            audioEngine.inputNode.removeTap(onBus: 0)
-            analyzer?.completeAnalysis()
-            analyzer = nil
-            isRunning = false
+            engineStarted = true
+            tearDown()
         }
     }
 
+    private func tearDown() {
+        audioEngine.inputNode.removeTap(onBus: 0)
+        audioEngine.stop()
+        analyzer?.completeAnalysis()
+        analyzer = nil
+        engineStarted = false
+        soundLevel = 0
+    }
+
     private func process(buffer: AVAudioPCMBuffer, at when: AVAudioTime) {
-        let level = Self.level(of: buffer)
+        let decibels = Self.decibels(of: buffer)
+        let level = max(0, (decibels + 60) / 60)
 
         DispatchQueue.main.async { [weak self] in
             self?.soundLevel = level
             self?.onLevel?(level)
         }
 
-        // Silence needs no classifier — the gate saves the battery for the
-        // hours nothing is happening.
-        guard level >= Tuning.analysisGate, let analyzer else { return }
+        // The room's steady hum needs no classifier — the gate saves the
+        // battery for the hours nothing is happening.
+        guard gate.shouldAnalyze(decibels: decibels), let analyzer else { return }
         analysisQueue.async {
             analyzer.analyze(buffer, atAudioFramePosition: when.sampleTime)
         }
     }
 
-    /// RMS loudness mapped like the old metering: -60 dB → 0, 0 dB → 1.
-    private static func level(of buffer: AVAudioPCMBuffer) -> Double {
-        guard let data = buffer.floatChannelData?[0], buffer.frameLength > 0 else { return 0 }
+    /// RMS loudness of a buffer in dBFS (the UI level maps -60 dB → 0, 0 dB → 1).
+    private static func decibels(of buffer: AVAudioPCMBuffer) -> Double {
+        guard let data = buffer.floatChannelData?[0], buffer.frameLength > 0 else { return -120 }
         let frames = Int(buffer.frameLength)
         var sum: Float = 0
         for index in 0..<frames {
@@ -197,8 +208,7 @@ final class SleepSoundMonitor: NSObject {
             sum += sample * sample
         }
         let rms = (sum / Float(frames)).squareRoot()
-        let decibels = 20 * log10(max(Double(rms), 1e-6))
-        return max(0, (decibels + 60) / 60)
+        return SleepSoundGate.decibels(rms: Double(rms))
     }
 }
 

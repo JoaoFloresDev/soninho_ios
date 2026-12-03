@@ -28,6 +28,12 @@ final class SmartAlarmViewModel: ObservableObject {
     /// Heartbeat for the "next alarm in…" countdown — ticks every 30s so the
     /// text keeps up with the clock.
     @Published private(set) var clock = Date()
+    /// Whether the alarm can be silenced (permissions / iOS version) — shown
+    /// on the Alarms tab so it never fails quietly.
+    @Published private(set) var reliability: AlarmReliability = .systemAlarm
+    /// Set right after saving an alarm with the sunrise light on, to walk the
+    /// user through leaving Sunrise open on the nightstand tonight.
+    @Published var bedsideSetupPlan: BedsideSunrisePlan?
 
     // MARK: - Private Properties
     private var clockTimer: Timer?
@@ -36,7 +42,7 @@ final class SmartAlarmViewModel: ObservableObject {
     @Published var editingTime = Date()
     @Published var editingIsSmartAlarm = true
     @Published var editingSmartWindow = 30
-    @Published var editingSound: AlarmSound = .sunrise
+    @Published var editingSound: AlarmSound = .gentlest
     @Published var editingRepeatDays: Set<Weekday> = []
     @Published var editingLabel = ""
     @Published var editingVolume = 1.0
@@ -50,6 +56,7 @@ final class SmartAlarmViewModel: ObservableObject {
     @Published var editingGradualWake = true
     @Published var editingGradualDuration = 2
     @Published var editingAntiRelapse = false
+    @Published var editingSunriseLightMinutes = SunriseLightCurve.defaultDurationMinutes
 
     // MARK: - Computed Properties
     /// The enabled alarm that fires next — skipping an occurrence the smart
@@ -177,6 +184,7 @@ final class SmartAlarmViewModel: ObservableObject {
             gradualWakeEnabled: alarm.gradualWakeEnabled,
             gradualWakeDuration: alarm.gradualWakeDuration,
             antiRelapseEnabled: alarm.antiRelapseEnabled,
+            sunriseLightMinutes: alarm.sunriseLightMinutes,
             snoozeDuration: alarm.snoozeDuration,
             snoozeLimit: alarm.snoozeLimit
         )
@@ -213,6 +221,7 @@ final class SmartAlarmViewModel: ObservableObject {
         editingGradualWake = alarm.gradualWakeEnabled
         editingGradualDuration = alarm.gradualWakeDuration
         editingAntiRelapse = alarm.antiRelapseEnabled
+        editingSunriseLightMinutes = alarm.sunriseLightMinutes
         isEditing = true
     }
 
@@ -221,7 +230,7 @@ final class SmartAlarmViewModel: ObservableObject {
         editingTime = storageService.defaultWakeTime
         editingIsSmartAlarm = true
         editingSmartWindow = 30
-        editingSound = .sunrise
+        editingSound = .gentlest
         // Default new alarms to ring every day (user can deselect days).
         editingRepeatDays = Set(Weekday.allCases)
         editingLabel = ""
@@ -236,6 +245,7 @@ final class SmartAlarmViewModel: ObservableObject {
         editingGradualWake = true
         editingGradualDuration = 2
         editingAntiRelapse = false
+        editingSunriseLightMinutes = SunriseLightCurve.defaultDurationMinutes
         showingAddSheet = true
     }
 
@@ -257,6 +267,7 @@ final class SmartAlarmViewModel: ObservableObject {
             gradualWakeEnabled: editingGradualWake,
             gradualWakeDuration: editingGradualDuration,
             antiRelapseEnabled: editingAntiRelapse,
+            sunriseLightMinutes: editingSunriseLightMinutes,
             snoozeDuration: editingSnoozeDuration,
             snoozeLimit: editingSnoozeLimit
         )
@@ -285,9 +296,44 @@ final class SmartAlarmViewModel: ObservableObject {
             Analytics.coreAction("alarm_armed")
         }
         updateNextAlarmDate()
+        await refreshReliability()
 
         isEditing = false
         showingAddSheet = false
+
+        // Light on and the alarm is tonight: show the nightstand step once the
+        // editor has gone (the Alarms tab presents it).
+        if alarm.isEnabled, alarm.isSunriseLightEnabled, !BedsideSunriseViewModel.shared.isActive,
+           let plan = BedsideSunrisePlan.next(from: [alarm]) {
+            try? await Task.sleep(nanoseconds: 450_000_000)
+            bedsideSetupPlan = plan
+            Analytics.screen("bedside_setup")
+        }
+    }
+
+    /// The gradual sound minutes of the alarm behind a plan (nil = off).
+    func soundRampMinutes(for plan: BedsideSunrisePlan) -> Int? {
+        alarms.first { $0.id == plan.alarmId }
+            .flatMap { WakeRampCurve.duration(for: $0) }
+            .map { Int($0 / 60) }
+    }
+
+    /// Re-reads the permissions behind the reliability notice.
+    func refreshReliability() async {
+        await notificationService.checkAuthorizationStatus()
+        reliability = AlarmReliability.evaluate(
+            alarmKit: SystemAlarmScheduler.alarmKitState,
+            notificationsAuthorized: notificationService.isAuthorized
+        )
+        #if DEBUG
+        // QA screenshots of each notice: -QAReliability keepInBackground
+        switch UserDefaults.standard.string(forKey: "QAReliability") {
+        case "keepInBackground": reliability = .keepInBackground
+        case "alarmKitDenied": reliability = .alarmKitDenied
+        case "notificationsOff": reliability = .notificationsOff
+        default: break
+        }
+        #endif
     }
 
     func cancelEditing() {
@@ -343,7 +389,7 @@ final class SmartAlarmViewModel: ObservableObject {
             isEnabled: false,
             isSmartAlarm: true,
             smartAlarmWindow: 30,
-            sound: .sunrise,
+            sound: .gentlest,
             repeatDays: Set(Weekday.allCases),
             label: String(localized: "alarm_default_label")
         )

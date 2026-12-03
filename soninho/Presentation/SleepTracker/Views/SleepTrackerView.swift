@@ -49,7 +49,11 @@ struct SleepTrackerView: View {
                 }
                 Button(String(localized: "tracker_cancel"), role: .cancel) {}
             } message: {
-                Text(String(localized: "tracker_stop_message"))
+                // Under the recorder's minimum the night is discarded — saying
+                // "will be saved and analyzed" there was a promise not kept.
+                Text(viewModel.elapsedTime < SleepNightRecorder.minimumDuration
+                     ? String(localized: "tracker_stop_too_short")
+                     : String(localized: "tracker_stop_message"))
             }
             .confirmationDialog(
                 String(localized: "tracker_cancel_title"),
@@ -191,7 +195,7 @@ struct SleepTrackerView: View {
                         number: 2,
                         icon: "waveform.path.ecg",
                         title: String(localized: "tracker_step2_title"),
-                        description: String(localized: "tracker_step2_desc"),
+                        description: String(localized: "tracker_step2_desc_estimate"),
                         color: AppColors.deepSleep
                     )
 
@@ -207,24 +211,26 @@ struct SleepTrackerView: View {
         }
     }
 
-    // MARK: - Sleep Cycle Info Card
+    // MARK: - What It Measures Card
+    /// Says what the phone can and cannot measure, instead of promising
+    /// deep / REM cycles it has no way to see.
     private var sleepCycleInfoCard: some View {
         VStack(alignment: .leading, spacing: 16) {
             HStack(spacing: 12) {
-                Image(systemName: "brain.head.profile")
+                Image(systemName: "waveform.path")
                     .font(.system(size: 20))
-                    .foregroundStyle(AppColors.remSleep)
+                    .foregroundStyle(AppColors.deepSleep)
                     .frame(width: 40, height: 40)
-                    .background(AppColors.remSleep.opacity(0.15))
+                    .background(AppColors.deepSleep.opacity(0.15))
                     .clipShape(RoundedRectangle(cornerRadius: 10))
 
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(String(localized: "tracker_cycles_title"))
+                    Text(String(localized: "tracker_measures_title"))
                         .font(AppFonts.subheadline())
                         .fontWeight(.semibold)
                         .foregroundStyle(AppColors.textPrimary)
 
-                    Text(String(localized: "tracker_cycles_desc"))
+                    Text(String(localized: "tracker_measures_desc"))
                         .font(AppFonts.caption())
                         .foregroundStyle(AppColors.textSecondary)
                 }
@@ -233,9 +239,9 @@ struct SleepTrackerView: View {
             // Phase pills
             GlassContainer(spacing: 8) {
                 HStack(spacing: 8) {
-                    PhasePill(phase: .light)
-                    PhasePill(phase: .deep)
-                    PhasePill(phase: .rem)
+                    ForEach(SleepBand.allCases) { band in
+                        BandPill(band: band)
+                    }
                 }
             }
         }
@@ -396,15 +402,15 @@ struct SleepTrackerView: View {
         HStack(spacing: 8) {
             if viewModel.isCalibrated {
                 Circle()
-                    .fill(viewModel.currentPhase.color)
+                    .fill(viewModel.currentPhase.band.color)
                     .frame(width: 8, height: 8)
 
-                Image(systemName: viewModel.currentPhase.icon)
-                    .foregroundStyle(viewModel.currentPhase.color)
+                Image(systemName: viewModel.currentPhase.band.icon)
+                    .foregroundStyle(viewModel.currentPhase.band.color)
 
-                Text(viewModel.currentPhase.localizedName)
+                Text(viewModel.currentPhase.band.localizedName)
                     .font(AppFonts.subheadline())
-                    .foregroundStyle(viewModel.currentPhase.color)
+                    .foregroundStyle(viewModel.currentPhase.band.color)
             } else {
                 Image(systemName: "waveform.path.ecg")
                     .foregroundStyle(AppColors.textSecondary)
@@ -442,7 +448,7 @@ struct SleepTrackerView: View {
                     .fontWeight(.semibold)
                     .foregroundStyle(AppColors.textSecondary)
 
-                Text(String(localized: "tracker_tip_message"))
+                Text(String(localized: "tracker_tip_message_mattress"))
                     .font(AppFonts.caption2())
                     .foregroundStyle(AppColors.textTertiary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -552,65 +558,5 @@ struct SleepTrackerView: View {
         } else {
             return AppColors.error
         }
-    }
-}
-
-// MARK: - Step Card
-private struct StepCard: View {
-    let number: Int
-    let icon: String
-    let title: String
-    let description: String
-    let color: Color
-
-    var body: some View {
-        HStack(spacing: 14) {
-            // Number badge
-            ZStack {
-                Circle()
-                    .fill(color.opacity(0.15))
-                    .frame(width: 40, height: 40)
-
-                Image(systemName: icon)
-                    .font(.system(size: 18))
-                    .foregroundStyle(color)
-            }
-
-            VStack(alignment: .leading, spacing: 3) {
-                Text(title)
-                    .font(AppFonts.subheadline())
-                    .fontWeight(.semibold)
-                    .foregroundStyle(AppColors.textPrimary)
-
-                Text(description)
-                    .font(AppFonts.caption())
-                    .foregroundStyle(AppColors.textSecondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-
-            Spacer(minLength: 0)
-        }
-        .padding(14)
-        .glassSurface(cornerRadius: 14)
-    }
-}
-
-// MARK: - Phase Pill
-private struct PhasePill: View {
-    let phase: SleepPhase
-
-    var body: some View {
-        HStack(spacing: 6) {
-            Circle()
-                .fill(phase.color)
-                .frame(width: 8, height: 8)
-
-            Text(phase.localizedName)
-                .font(AppFonts.caption2())
-                .foregroundStyle(AppColors.textSecondary)
-        }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 6)
-        .glassCapsule(tint: phase.color.opacity(0.22))
     }
 }

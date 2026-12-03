@@ -9,17 +9,22 @@ import Foundation
 import SwiftUI
 
 // MARK: - Alarm Sound
+/// Wake tones, gentlest first (the picker lists them in this order). The
+/// audio is bundled and synthesized from code: tools/tone-synth.
 enum AlarmSound: String, Codable, CaseIterable, Identifiable {
-    case sunrise = "sunrise"
+    case sunrise = "sunrise"   // warm pad + soft bells — the default
     case birds = "birds"
     case ocean = "ocean"
-    case gentle = "gentle"
     case piano = "piano"
-    case forest = "forest"
     case chimes = "chimes"
     case harp = "harp"
+    case gentle = "gentle"     // music box
     case rain = "rain"
+    case forest = "forest"
     case marimba = "marimba"
+
+    /// The softest tone, used for new alarms.
+    static let gentlest: AlarmSound = .sunrise
 
     var id: String { rawValue }
 
@@ -47,7 +52,7 @@ enum AlarmSound: String, Codable, CaseIterable, Identifiable {
         case .sunrise: return "sunrise.fill"
         case .birds: return "bird.fill"
         case .ocean: return "water.waves"
-        case .gentle: return "waveform"
+        case .gentle: return "sparkles"
         case .piano: return "pianokeys"
         case .forest: return "leaf.fill"
         case .chimes: return "wind.snow"
@@ -82,6 +87,12 @@ struct AlarmModel: Codable, Identifiable {
     var gradualWakeDuration: Int
     /// After dismissing, require movement to confirm the user actually got up.
     var antiRelapseEnabled: Bool
+    /// Minutes of on-screen sunrise light before the alarm (0 = off). Only
+    /// shown while the bedside light screen is open — iOS does not let an app
+    /// light the screen from the background.
+    var sunriseLightMinutes: Int
+
+    var isSunriseLightEnabled: Bool { sunriseLightMinutes > 0 }
 
     // MARK: - Snooze
     /// Minutes a snooze postpones the alarm.
@@ -118,8 +129,12 @@ struct AlarmModel: Codable, Identifiable {
     }
 
     var nextAlarmDate: Date? {
+        nextAlarmDate(after: Date())
+    }
+
+    /// Next occurrence strictly after `now` (injectable for tests).
+    func nextAlarmDate(after now: Date) -> Date? {
         let calendar = Calendar.current
-        let now = Date()
 
         if repeatDays.isEmpty {
             // One-time alarm: the next occurrence of this hour:minute from now
@@ -160,7 +175,7 @@ struct AlarmModel: Codable, Identifiable {
         isEnabled: Bool = true,
         isSmartAlarm: Bool = true,
         smartAlarmWindow: Int = 30,
-        sound: AlarmSound = .sunrise,
+        sound: AlarmSound = .gentlest,
         volume: Double = 1.0,
         vibrationEnabled: Bool = true,
         repeatDays: Set<Weekday> = [],
@@ -170,6 +185,7 @@ struct AlarmModel: Codable, Identifiable {
         gradualWakeEnabled: Bool = true,
         gradualWakeDuration: Int = 2,
         antiRelapseEnabled: Bool = false,
+        sunriseLightMinutes: Int = SunriseLightCurve.defaultDurationMinutes,
         snoozeDuration: Int = 9,
         snoozeLimit: Int = AlarmModel.unlimitedSnoozes
     ) {
@@ -188,6 +204,7 @@ struct AlarmModel: Codable, Identifiable {
         self.gradualWakeEnabled = gradualWakeEnabled
         self.gradualWakeDuration = gradualWakeDuration
         self.antiRelapseEnabled = antiRelapseEnabled
+        self.sunriseLightMinutes = sunriseLightMinutes
         self.snoozeDuration = snoozeDuration
         self.snoozeLimit = snoozeLimit
     }
@@ -197,6 +214,7 @@ struct AlarmModel: Codable, Identifiable {
         case id, time, isEnabled, isSmartAlarm, smartAlarmWindow, sound, volume
         case vibrationEnabled, repeatDays, label
         case mission, missionDifficulty, gradualWakeEnabled, gradualWakeDuration, antiRelapseEnabled
+        case sunriseLightMinutes
         case snoozeDuration, snoozeLimit
     }
 
@@ -218,6 +236,8 @@ struct AlarmModel: Codable, Identifiable {
         gradualWakeEnabled = try c.decodeIfPresent(Bool.self, forKey: .gradualWakeEnabled) ?? true
         gradualWakeDuration = try c.decodeIfPresent(Int.self, forKey: .gradualWakeDuration) ?? 2
         antiRelapseEnabled = try c.decodeIfPresent(Bool.self, forKey: .antiRelapseEnabled) ?? false
+        sunriseLightMinutes = try c.decodeIfPresent(Int.self, forKey: .sunriseLightMinutes)
+            ?? SunriseLightCurve.defaultDurationMinutes
         snoozeDuration = try c.decodeIfPresent(Int.self, forKey: .snoozeDuration) ?? 9
         snoozeLimit = try c.decodeIfPresent(Int.self, forKey: .snoozeLimit) ?? AlarmModel.unlimitedSnoozes
     }

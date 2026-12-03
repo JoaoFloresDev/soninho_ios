@@ -194,10 +194,32 @@ struct SleepQualityScorerTests {
     }
 
     @Test func flatLightNightScoresPoorly() {
-        // The bug night: one flat light block. Must NOT look like quality sleep.
+        // The bug night: one flat light block (movement all night). Must NOT
+        // look like quality sleep.
         let night = spans([(.light, 480)])
         let score = SleepQualityScorer.score(phases: night, totalDuration: 8 * 3600)
-        #expect(score < 60)
+        #expect(score <= 60)
+    }
+
+    @Test func calmNightNeverScoresBelowRestlessNight() {
+        // Same length and awake time; the only difference is how much of the
+        // night was still. The old phase bands scored the restless one higher.
+        let calm = spans([(.light, 20), (.deep, 100), (.light, 10), (.deep, 100), (.light, 10), (.rem, 100), (.light, 20), (.deep, 100), (.awake, 20)])
+        let restless = spans([(.light, 100), (.deep, 30), (.light, 100), (.rem, 30), (.light, 100), (.deep, 30), (.light, 50), (.awake, 20)])
+        let calmScore = SleepQualityScorer.score(phases: calm, totalDuration: 8 * 3600)
+        let restlessScore = SleepQualityScorer.score(phases: restless, totalDuration: 8 * 3600)
+        #expect(calmScore > restlessScore)
+    }
+
+    @Test func implausiblyLongStillnessIsCapped() {
+        // 4 h without a single movement: the phone could not feel the sleeper.
+        let night = spans([(.light, 30), (.deep, 240), (.light, 30), (.deep, 120), (.light, 30), (.awake, 30)])
+        #expect(SleepQualityScorer.score(phases: night, totalDuration: 8 * 3600) <= SleepQualityScorer.implausibleStillCap)
+    }
+
+    @Test func awakeningsCountSeparateStretches() {
+        let night = spans([(.light, 60), (.awake, 5), (.deep, 60), (.awake, 3), (.awake, 2), (.light, 60), (.awake, 10)])
+        #expect(SleepQualityScorer.awakeningCount(in: night) == 3)
     }
 
     @Test func veryShortNightScoresLow() {

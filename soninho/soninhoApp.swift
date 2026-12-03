@@ -14,6 +14,7 @@ struct SoninhoApp: App {
     // MARK: - Properties
     @StateObject private var storageService = StorageService.shared
     @StateObject private var notificationService = NotificationService.shared
+    @StateObject private var bedsideLight = BedsideSunriseViewModel.shared
     @State private var isOnboardingComplete: Bool
     @Environment(\.scenePhase) private var scenePhase
 
@@ -30,11 +31,10 @@ struct SoninhoApp: App {
         _isOnboardingComplete = State(initialValue: skipOnboarding)
         configureAppearance()
         configureNotifications()
-        // Generating the 10 alarm WAVs takes seconds on first launch — off the
-        // main thread, or the launch screen hangs. Alarms fire much later, so
-        // the files are ready long before any notification needs them.
-        Task.detached(priority: .userInitiated) {
-            AlarmSoundGenerator.generateAlarmSoundsIfNeeded()
+        // Tones ship in the bundle now; drop the WAVs the old on-device
+        // generator wrote (off the main thread, it touches the disk).
+        Task.detached(priority: .utility) {
+            AlarmTones.removeLegacyFilesIfNeeded()
         }
         // Prepare audio session early so background audio works immediately
         BackgroundAlarmPlayer.shared.prepare()
@@ -66,6 +66,14 @@ struct SoninhoApp: App {
                 // OnboardingView's stages, never a cross-fade.
                 .animation(.easeInOut(duration: 0.35), value: isOnboardingComplete)
 
+                // Bedside sunrise light — under the alarm overlay, so the
+                // ringing screen always lands on top of it.
+                if bedsideLight.isActive {
+                    BedsideSunriseView()
+                        .transition(.opacity)
+                        .zIndex(50)
+                }
+
                 // Full-screen alarm overlay
                 if notificationService.isAlarmRinging {
                     AlarmRingingView()
@@ -75,6 +83,7 @@ struct SoninhoApp: App {
                 }
             }
             .animation(.spring(response: 0.4), value: notificationService.isAlarmRinging)
+            .animation(.easeInOut(duration: 0.6), value: bedsideLight.isActive)
             .preferredColorScheme(.dark)
             .onChange(of: isOnboardingComplete) { _, newValue in
                 storageService.hasCompletedOnboarding = newValue

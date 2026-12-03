@@ -158,9 +158,10 @@ final class BackgroundAlarmPlayer: ObservableObject {
         // volume, so this is what makes it as loud as the native alarm.
         SystemVolume.setMax()
 
-        // Stop silent audio first
+        // Stop silent audio and any pre-alarm ramp first — this player takes over.
         silentPlayer?.stop()
         silentPlayer = nil
+        WakeRampPlayer.shared.stop()
 
         // Reconfigure for loud playback (not mixing)
         do {
@@ -171,7 +172,7 @@ final class BackgroundAlarmPlayer: ObservableObject {
 
         // Play the selected alarm sound
         let alarmSound = AlarmSound(rawValue: soundName) ?? .sunrise
-        if let alarmURL = AlarmSoundGenerator.alarmSoundURL(for: alarmSound) {
+        if let alarmURL = AlarmTones.url(for: alarmSound) {
             do {
                 alarmPlayer = try AVAudioPlayer(contentsOf: alarmURL)
                 alarmPlayer?.numberOfLoops = -1
@@ -180,7 +181,7 @@ final class BackgroundAlarmPlayer: ObservableObject {
                 // alarm), same floor as the in-app player.
                 let targetVolume = max(0.3, volume)
                 if gradualSeconds > 0 {
-                    alarmPlayer?.volume = max(0.2, targetVolume * 0.45)
+                    alarmPlayer?.volume = targetVolume * 0.08
                     alarmPlayer?.play()
                     alarmPlayer?.setVolume(targetVolume, fadeDuration: gradualSeconds)
                 } else {
@@ -344,6 +345,17 @@ final class BackgroundAlarmPlayer: ObservableObject {
         let now = Date()
         let calendar = Calendar.current
 
+        // The gentle start: the tone rises from almost silent to the alarm's
+        // volume over the last minutes before an occurrence. The alarm itself
+        // still rings below (or through AlarmKit) at the set time.
+        if alarmPlayer == nil {
+            for alarm in alarms where alarm.isEnabled {
+                if let next = AlarmOccurrenceLedger.scheduledDate(for: alarm)?.date {
+                    WakeRampPlayer.shared.startIfDue(alarm, alarmDate: next, now: now, source: "background")
+                }
+            }
+        }
+
         for alarm in alarms where alarm.isEnabled {
             // Fire off the MOST RECENT occurrence of the alarm's hour:minute, not
             // `nextAlarmDate` (which always points to the FUTURE — today before the
@@ -407,7 +419,11 @@ final class BackgroundAlarmPlayer: ObservableObject {
     }
 
     private func fireAlarm(_ alarm: AlarmModel) {
-        let gradualSeconds: TimeInterval = alarm.gradualWakeEnabled ? TimeInterval(alarm.gradualWakeDuration * 60) : 0
+        // Already ramped up before the alarm time → ring at full volume now.
+        let ramped = WakeRampPlayer.shared.didRampRecently(alarmId: alarm.id.uuidString)
+        let gradualSeconds: TimeInterval = alarm.gradualWakeEnabled && !ramped
+            ? TimeInterval(alarm.gradualWakeDuration * 60)
+            : 0
         triggerAlarm(soundName: alarm.sound.rawValue, volume: Float(alarm.volume), vibrationEnabled: alarm.vibrationEnabled, gradualSeconds: gradualSeconds)
 
         // The app is alive and ringing via audio — drop the fallback burst so we

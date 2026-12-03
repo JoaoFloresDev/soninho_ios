@@ -48,6 +48,7 @@ enum SleepNightRecorder {
         // duration honestly, with no fabricated flat-light phases.
         let observed = monitor.observedMinutes
         let phases = observed > 0 ? monitor.getRecordedPhases() : []
+        let movementEvents = observed > 0 ? monitor.movementEventCount : 0
         let qualityScore = SleepQualityScorer.score(phases: phases, totalDuration: duration)
 
         monitor.stopMonitoring()
@@ -56,7 +57,8 @@ enum SleepNightRecorder {
             startTime: startTime,
             endTime: endTime,
             phases: phases,
-            qualityScore: qualityScore
+            qualityScore: qualityScore,
+            movementEvents: movementEvents
         )
 
         var records = StorageService.shared.loadCachedSleepRecords()
@@ -69,7 +71,7 @@ enum SleepNightRecorder {
         // measured. An unmeasured night (no phases) or a poor one is no moment
         // to ask in. The service waits for the alarm screen and the greeting to
         // leave before asking.
-        if !phases.isEmpty, record.quality != .poor {
+        if record.reliability.isReliable, record.quality != .poor {
             ReviewService.shared.recordPositiveEvent(trigger: .nightTracked)
         }
 

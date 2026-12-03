@@ -69,19 +69,17 @@ final class StatisticsViewModel: ObservableObject {
         return wakeTime.timeString
     }
 
-    var averageDeepSleep: String {
+    /// Average still sleep (what the engine calls deep + REM — both only
+    /// mean "no movement").
+    var averageStillSleep: String {
         guard let stats = statistics else { return "--" }
-        return stats.averageDeepSleep.hoursMinutesString
+        return stats.averageStillSleep.hoursMinutesString
     }
 
-    var averageLightSleep: String {
+    /// Average restless sleep (the engine's "light": asleep but moving).
+    var averageRestlessSleep: String {
         guard let stats = statistics else { return "--" }
         return stats.averageLightSleep.hoursMinutesString
-    }
-
-    var averageRemSleep: String {
-        guard let stats = statistics else { return "--" }
-        return stats.averageRemSleep.hoursMinutesString
     }
 
     var averageAwake: String {
@@ -95,7 +93,19 @@ final class StatisticsViewModel: ObservableObject {
         statistics?.sleepTrend
     }
 
+    /// Nights in the period left out of the averages (limited data).
+    var excludedCount: Int {
+        statistics?.excludedCount ?? 0
+    }
+
+    /// Whether any night in the period has enough data to average.
+    var hasReliableNights: Bool {
+        !(statistics?.reliableRecords.isEmpty ?? true)
+    }
+
     var consistencyScore: Int {
+        // Bed times are real even when the sensor was not; naps are not nights.
+        let records = self.records.filter { $0.totalDuration >= SleepRecord.ReliabilityThreshold.minimumDuration }
         guard records.count >= 3 else { return 0 }
 
         // Calculate based on variance in bedtime — handle overnight times
@@ -128,11 +138,11 @@ final class StatisticsViewModel: ObservableObject {
 
     var daysMetGoal: Int {
         let goalSeconds = sleepGoalHours * 3600
-        return records.filter { $0.totalDuration >= goalSeconds }.count
+        return (statistics?.reliableRecords ?? []).filter { $0.totalDuration >= goalSeconds }.count
     }
 
     var totalDaysTracked: Int {
-        records.count
+        statistics?.reliableRecords.count ?? 0
     }
 
     // MARK: - Private Properties

@@ -25,11 +25,11 @@ enum PaywallContent {
                     title: boldName(String(localized: "paywall.benefit.challenges")),
                     detail: String(localized: "paywall.benefit.challenges.detail")),
             Benefit(id: "sleep",
-                    title: boldName(String(localized: "paywall.benefit.sleep")),
-                    detail: String(localized: "paywall.benefit.sleep.detail")),
+                    title: boldName(String(localized: "paywall.benefit.sleep.estimate")),
+                    detail: String(localized: "paywall.benefit.sleep.estimate.detail")),
             Benefit(id: "smart",
-                    title: boldName(String(localized: "paywall.benefit.smart")),
-                    detail: String(localized: "paywall.benefit.smart.detail"))
+                    title: boldName(String(localized: "paywall.benefit.smart.window")),
+                    detail: String(localized: "paywall.benefit.smart.window.detail"))
         ]
     }
 

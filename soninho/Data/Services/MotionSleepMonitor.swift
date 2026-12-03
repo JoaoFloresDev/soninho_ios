@@ -98,6 +98,9 @@ final class MotionSleepMonitor: ObservableObject {
     /// Minutes with real data this session — zero means the night was never
     /// actually observed and no report should be fabricated from it.
     var observedMinutes: Int { engine?.observedMinutes ?? 0 }
+    /// Movement events tonight — saved on the record so the statistics can
+    /// tell a phone on the mattress from one on the nightstand.
+    var movementEventCount: Int { engine?.eventCount ?? 0 }
     /// Movement events seen this session.
     var eventCount: Int { engine?.eventCount ?? 0 }
 

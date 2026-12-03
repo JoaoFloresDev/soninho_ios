@@ -14,6 +14,7 @@ struct SmartAlarmView: View {
     @StateObject private var viewModel = SmartAlarmViewModel()
     @ObservedObject private var store = StoreKitManager.shared
     @State private var showPremium = false
+    @Environment(\.scenePhase) private var scenePhase
 
     // MARK: - View Body
     var body: some View {
@@ -25,8 +26,18 @@ struct SmartAlarmView: View {
                     VStack(spacing: 24) {
                         header
 
+                        // Can the alarm be silenced? Said here, never silently.
+                        if viewModel.hasEnabledAlarm {
+                            AlarmReliabilityBanner(reliability: viewModel.reliability)
+                        }
+
                         // Next Alarm Card
                         nextAlarmCard
+
+                        // Bedside sunrise light for tonight's alarm
+                        SunriseLightCard(alarms: viewModel.alarms) {
+                            _ = BedsideSunriseViewModel.shared.start(source: "alarm_tab")
+                        }
 
                         // Alarms List
                         alarmsSection
@@ -38,6 +49,20 @@ struct SmartAlarmView: View {
                 .softScrollEdge()
             }
             .onAppear { Analytics.screen("alarm") }
+            .task { await viewModel.refreshReliability() }
+            .onChange(of: scenePhase) { _, phase in
+                // Back from Settings: the notice follows what the user changed.
+                if phase == .active { Task { await viewModel.refreshReliability() } }
+            }
+            .sheet(item: $viewModel.bedsideSetupPlan) { plan in
+                BedsideSetupSheet(
+                    plan: plan,
+                    soundRampMinutes: viewModel.soundRampMinutes(for: plan),
+                    reliability: viewModel.reliability
+                ) {
+                    _ = BedsideSunriseViewModel.shared.start(source: "alarm_setup")
+                }
+            }
             // Own header instead of the system large title, whose inset sits too close to the edge.
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

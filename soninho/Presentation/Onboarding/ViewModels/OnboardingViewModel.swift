@@ -38,12 +38,12 @@ final class OnboardingViewModel: ObservableObject {
         OnboardingPage(
             heroImage: "onbHero2",
             title: "onboarding_title_1",
-            subtitle: "onboarding_subtitle_1"
+            subtitle: "onboarding_subtitle_1_window"
         ),
         OnboardingPage(
             heroImage: "onbHero3",
             title: "onboarding_title_2",
-            subtitle: "onboarding_subtitle_2"
+            subtitle: "onboarding_subtitle_2_estimate"
         )
     ]
 

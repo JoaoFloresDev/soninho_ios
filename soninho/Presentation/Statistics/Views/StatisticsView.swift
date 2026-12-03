@@ -34,6 +34,10 @@ struct StatisticsView: View {
                             trackerEmptyState
                         } else if viewModel.selectedPeriod == .history {
                             nightsHistory
+                            StatsDataNoteCard(excludedCount: viewModel.excludedCount)
+                        } else if !viewModel.hasReliableNights {
+                            StatsDataNoteCard(excludedCount: viewModel.excludedCount, showsNoReliableNights: true)
+                            scheduleSection
                         } else {
                             // Overview Card
                             overviewCard
@@ -49,6 +53,9 @@ struct StatisticsView: View {
 
                             // Sleep Schedule
                             scheduleSection
+
+                            // How the numbers are made, and what was left out
+                            StatsDataNoteCard(excludedCount: viewModel.excludedCount)
                         }
                     }
                     .padding(.horizontal, AppSpacing.screenHorizontal)
@@ -280,7 +287,11 @@ struct StatisticsView: View {
                     x: .value("Date", record.startTime, unit: .day),
                     y: .value("Hours", record.totalHours)
                 )
-                .foregroundStyle(record.quality.color.gradient)
+                .foregroundStyle(
+                    record.reliability.isReliable
+                        ? record.quality.color.gradient
+                        : AppColors.textTertiary.opacity(0.5).gradient
+                )
                 .cornerRadius(4)
             }
 
@@ -306,59 +317,43 @@ struct StatisticsView: View {
         }
     }
 
-    // MARK: - Phases Section
+    // MARK: - Bands Section
+    /// Still / restless / awake averages. The phone feels movement, not sleep
+    /// stages, so there are no deep or REM rows.
     private var phasesSection: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(String(localized: "stats_sleep_phases"))
-                .font(AppFonts.headline())
-                .foregroundStyle(AppColors.textPrimary)
+            HStack(spacing: AppSpacing.xs) {
+                Text(String(localized: "analysis_time_in_bands"))
+                    .font(AppFonts.headline())
+                    .foregroundStyle(AppColors.textPrimary)
+                EstimatedChip()
+            }
 
             VStack(spacing: 12) {
-                phaseRow(
-                    phase: .deep,
-                    duration: viewModel.averageDeepSleep,
-                    description: String(localized: "stats_deep_description")
-                )
-
-                phaseRow(
-                    phase: .light,
-                    duration: viewModel.averageLightSleep,
-                    description: String(localized: "stats_light_description")
-                )
-
-                phaseRow(
-                    phase: .rem,
-                    duration: viewModel.averageRemSleep,
-                    description: String(localized: "stats_rem_description")
-                )
-
-                // Awake used to be omitted, so the rows visibly failed to add
-                // up to the average duration shown above.
-                phaseRow(
-                    phase: .awake,
-                    duration: viewModel.averageAwake,
-                    description: String(localized: "stats_awake_description")
-                )
+                bandRow(.still, duration: viewModel.averageStillSleep)
+                bandRow(.restless, duration: viewModel.averageRestlessSleep)
+                // Awake keeps the rows adding up to the average duration above.
+                bandRow(.awake, duration: viewModel.averageAwake)
             }
             .cardStyle()
         }
     }
 
-    private func phaseRow(phase: SleepPhase, duration: String, description: String) -> some View {
+    private func bandRow(_ band: SleepBand, duration: String) -> some View {
         HStack(spacing: 12) {
-            Image(systemName: phase.icon)
+            Image(systemName: band.icon)
                 .font(.system(size: 20))
-                .foregroundStyle(phase.color)
+                .foregroundStyle(band.color)
                 .frame(width: 40, height: 40)
-                .background(phase.color.opacity(0.15))
+                .background(band.color.opacity(0.15))
                 .clipShape(RoundedRectangle(cornerRadius: 10))
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(phase.localizedName)
+                Text(band.localizedName)
                     .font(AppFonts.body())
                     .foregroundStyle(AppColors.textPrimary)
 
-                Text(description)
+                Text(band.localizedDescription)
                     .font(AppFonts.caption())
                     .foregroundStyle(AppColors.textSecondary)
             }
@@ -367,7 +362,7 @@ struct StatisticsView: View {
 
             Text(duration)
                 .font(AppFonts.headline())
-                .foregroundStyle(phase.color)
+                .foregroundStyle(band.color)
         }
     }
 
@@ -481,7 +476,11 @@ struct StatisticsView: View {
                     .font(AppFonts.body())
                     .foregroundStyle(AppColors.textPrimary)
 
-                SleepScoreBadge(score: record.qualityScore)
+                if record.reliability.isReliable {
+                    SleepScoreBadge(score: record.qualityScore)
+                } else {
+                    LimitedDataChip()
+                }
             }
 
             Image(systemName: "chevron.right")
@@ -490,61 +489,5 @@ struct StatisticsView: View {
         }
         .padding()
         .contentShape(Rectangle())
-    }
-}
-
-// MARK: - Sleep Detail View
-struct SleepDetailView: View {
-    // MARK: - Properties
-    let record: SleepRecord
-    @Environment(\.dismiss) private var dismiss
-    @State private var showingDeleteConfirmation = false
-
-    // MARK: - View Body
-    var body: some View {
-        ZStack {
-            GlassBackdrop()
-
-            ScrollView {
-                VStack(spacing: 24) {
-                    SleepAnalysisCard(record: record)
-
-                    // Delete button
-                    Button {
-                        showingDeleteConfirmation = true
-                    } label: {
-                        HStack(spacing: 8) {
-                            Image(systemName: "trash")
-                            Text(String(localized: "stats_delete_record"))
-                        }
-                        .font(AppFonts.subheadline())
-                        .foregroundStyle(AppColors.error)
-                        .frame(maxWidth: .infinity)
-                        .frame(minHeight: 48)
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(.plain)
-                    .glassSurface(cornerRadius: 12, tint: AppColors.error.opacity(0.25), interactive: true)
-                }
-                .padding(.horizontal, AppSpacing.screenHorizontal)
-                .padding(.bottom, AppSpacing.lg)
-            }
-            .softScrollEdge()
-        }
-        .navigationTitle(record.startTime.mediumDateString)
-        .navigationBarTitleDisplayMode(.inline)
-        .confirmationDialog(
-            String(localized: "stats_delete_title"),
-            isPresented: $showingDeleteConfirmation,
-            titleVisibility: .visible
-        ) {
-            Button(String(localized: "stats_delete_confirm"), role: .destructive) {
-                StorageService.shared.deleteSleepRecord(record)
-                dismiss()
-            }
-            Button(String(localized: "stats_delete_cancel"), role: .cancel) {}
-        } message: {
-            Text(String(localized: "stats_delete_message"))
-        }
     }
 }

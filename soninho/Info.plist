@@ -48,9 +48,9 @@
 	<key>NSAlarmKitUsageDescription</key>
 	<string>So your alarm still sounds when your phone is silent or in a Focus.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Sunrise Alarm uses the microphone to measure ambient sound levels during sleep to improve sleep phase detection accuracy.</string>
+	<string>Sunrise listens for sounds like snoring while you sleep to estimate your night. Sound is analyzed on your iPhone and never recorded.</string>
 	<key>NSMotionUsageDescription</key>
-	<string>Sunrise Alarm uses motion sensors to detect your sleep phases and wake you at the optimal moment during light sleep.</string>
+	<string>Sunrise uses your movement in bed to estimate your sleep and to time the smart alarm.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>

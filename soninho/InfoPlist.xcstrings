@@ -1,1051 +1,1075 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المنبّه"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budík"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المنبّه"
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vækkeur"
           }
         },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wecker"
           }
         },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budík"
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ξυπνητήρι"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vækkeur"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wecker"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ξυπνητήρι"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herätyskello"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Herätyskello"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réveil"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Réveil"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מעורר"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מעורר"
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अलार्म"
           }
         },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "अलार्म"
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budilica"
           }
         },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budilica"
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ébresztő"
           }
         },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ébresztő"
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm"
           }
         },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alarm"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sveglia"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sveglia"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penggera"
           }
         },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Penggera"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vekkerklokke"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wekker"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wekker"
           }
         },
-        "no": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vekkerklokke"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budzik"
           }
         },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budzik"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deșteptător"
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deșteptător"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Будильник"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Будильник"
           }
         },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budík"
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budík"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Väckarklocka"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Väckarklocka"
           }
         },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ปลุก"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลุก"
           }
         },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alarm"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Будильник"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Будильник"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Báo thức"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo thức"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "闹钟"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "闹钟"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "鬧鐘"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "鬧鐘"
           }
         }
       }
     },
-    "CFBundleName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+    "CFBundleName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المنبّه"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budík"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المنبّه"
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vækkeur"
           }
         },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wecker"
           }
         },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budík"
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ξυπνητήρι"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vækkeur"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wecker"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ξυπνητήρι"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herätyskello"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Herätyskello"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réveil"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Réveil"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מעורר"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מעורר"
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अलार्म"
           }
         },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "अलार्म"
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budilica"
           }
         },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budilica"
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ébresztő"
           }
         },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ébresztő"
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm"
           }
         },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alarm"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sveglia"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sveglia"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise"
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penggera"
           }
         },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Penggera"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vekkerklokke"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wekker"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wekker"
           }
         },
-        "no": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vekkerklokke"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budzik"
           }
         },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budzik"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despertador"
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despertador"
           }
         },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deșteptător"
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deșteptător"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Будильник"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Будильник"
           }
         },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Budík"
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Budík"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Väckarklocka"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Väckarklocka"
           }
         },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ปลุก"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลุก"
           }
         },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alarm"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Будильник"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Будильник"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Báo thức"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo thức"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "闹钟"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "闹钟"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "鬧鐘"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "鬧鐘"
           }
         }
       }
     },
-    "NSMotionUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm uses motion sensors to detect your sleep phases and wake you at the optimal moment during light sleep."
+    "NSAlarmKitUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حتى ينبّهك المنبّه حتى لو كان الهاتف صامتًا أو وضع التركيز مفعّلًا."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa los sensores de movimiento para detectar tus fases de sueño y despertarte en el momento óptimo durante el sueño ligero."
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perquè l'alarma soni encara que el telèfon estigui en silenci o en un mode de concentració."
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa os sensores de movimento para detectar suas fases de sono e acordá-lo no momento ideal durante o sono leve."
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby budík zazvonil i při ztlumeném telefonu nebo zapnutém soustředění."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم Sunrise Alarm مستشعرات الحركة لرصد مراحل النوم وإيقاظك في اللحظة المثالية أثناء النوم الخفيف."
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Så din alarm stadig lyder, når telefonen er lydløs eller i et fokus."
           }
         },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm fa servir els sensors de moviment per detectar les fases del son i despertar-te en el moment òptim del son lleuger."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Damit der Wecker auch bei Stummschaltung oder aktivem Fokus klingelt."
           }
         },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm využívá pohybové senzory k rozpoznání fází spánku a probuzení v optimální chvíli lehkého spánku."
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Για να χτυπά το ξυπνητήρι ακόμη κι όταν το τηλέφωνο είναι σε σίγαση ή σε Εστίαση."
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm bruger bevægelsessensorer til at registrere dine søvnstadier og vække dig på det optimale tidspunkt under let søvn."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So your alarm still sounds when your phone is silent or in a Focus."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm nutzt Bewegungssensoren, um deine Schlafphasen zu erkennen und dich im optimalen Moment im leichten Schlaf zu wecken."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para que la alarma suene aunque el teléfono esté en silencio o en un Modo de Concentración."
           }
         },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Το Sunrise Alarm χρησιμοποιεί αισθητήρες κίνησης για να ανιχνεύει τα στάδια ύπνου και να σε ξυπνά στην ιδανική στιγμή του ελαφρού ύπνου."
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jotta herätys soi myös äänettömässä tilassa tai keskittymistilan aikana."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm käyttää liikeantureita tunnistaakseen univaiheesi ja herättääkseen sinut optimaalisella hetkellä kevyessä unessa."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour que votre alarme sonne même en mode silencieux ou en mode Concentration."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm utilise les capteurs de mouvement pour détecter vos phases de sommeil et vous réveiller au moment optimal, en sommeil léger."
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כדי שהשעון המעורר יצלצל גם כשהטלפון שקט או במצב פוקוס."
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm משתמש בחיישני התנועה לזיהוי שלבי שינה ולהשכמה ברגע המושלם בשנת השינה הקלה."
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ताकि फ़ोन साइलेंट या फ़ोकस मोड में हो तब भी अलार्म बजे."
           }
         },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm नींद के चरण पहचानने और हल्की नींद के सही पल में आपको जगाने के लिए मोशन सेंसर इस्तेमाल करता है।"
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da alarm zvoni i kad je telefon nijem ili je uključen fokus."
           }
         },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm koristi senzore pokreta za prepoznavanje faza sna i buđenje u optimalnom trenutku laganog sna."
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hogy az ébresztő néma módban vagy bekapcsolt Fókusz mellett is megszólaljon."
           }
         },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A Sunrise Alarm mozgásérzékelőkkel ismeri fel az alvási fázisaidat, és a könnyű alvás optimális pillanatában ébreszt."
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agar alarm tetap berbunyi saat ponsel senyap atau dalam mode Fokus."
           }
         },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm memakai sensor gerak untuk mendeteksi tahap tidur dan membangunkanmu di momen optimal saat tidur ringan."
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perché la sveglia suoni anche con il telefono in silenzioso o con un Full Immersion attivo."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa i sensori di movimento per rilevare le fasi del sonno e svegliarti nel momento ottimale durante il sonno leggero."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイレントモードや集中モード中でもアラームが鳴るようにするためです。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarmはモーションセンサーで睡眠ステージを検知し、浅い眠りの最適なタイミングで起こします。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무음 모드나 집중 모드에서도 알람이 울리도록 하기 위해서입니다."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm은 모션 센서로 수면 단계를 감지해 얕은 수면 중 최적의 순간에 깨워 줍니다."
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supaya penggera tetap berbunyi walaupun telefon senyap atau dalam mod Fokus."
           }
         },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm menggunakan penderia gerakan untuk mengesan peringkat tidur dan mengejutkan anda pada saat optimum semasa tidur ringan."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slik at alarmen ringer selv når telefonen er lydløs eller i et fokus."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm gebruikt bewegingssensoren om je slaapfasen te herkennen en je op het optimale moment in lichte slaap te wekken."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zodat je wekker ook afgaat als je telefoon stil staat of in een focus."
           }
         },
-        "no": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm bruker bevegelsessensorer for å gjenkjenne søvnstadiene dine og vekke deg i det optimale øyeblikket i lett søvn."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby budzik zadzwonił nawet przy wyciszonym telefonie lub włączonym trybie skupienia."
           }
         },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm używa czujników ruchu, aby rozpoznawać fazy snu i budzić Cię w optymalnym momencie lekkiego snu."
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para o alarme tocar mesmo com o celular no silencioso ou em um Foco."
           }
         },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Sunrise Alarm usa os sensores de movimento para detetar as fases do sono e acordá-lo no momento ideal durante o sono leve."
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para o alarme tocar mesmo com o telemóvel em silêncio ou num Foco."
           }
         },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm folosește senzorii de mișcare pentru a detecta fazele somnului și a te trezi în momentul optim din somnul ușor."
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pentru ca alarma să sune chiar și cu telefonul pe silențios sau cu un Focus activ."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm использует датчики движения, чтобы распознавать фазы сна и будить вас в оптимальный момент лёгкого сна."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы будильник звонил даже в беззвучном режиме или при включённом фокусировании."
           }
         },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm využíva pohybové senzory na rozpoznanie fáz spánku a zobudenie v optimálnej chvíli ľahkého spánku."
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby budík zazvonil aj pri stlmenom telefóne alebo zapnutom sústredení."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm använder rörelsesensorer för att känna av dina sömnstadier och väcka dig i det optimala ögonblicket under lätt sömn."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Så att alarmet ljuder även när telefonen är ljudlös eller i ett fokusläge."
           }
         },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm ใช้เซ็นเซอร์การเคลื่อนไหวเพื่อตรวจจับระยะการนอนและปลุกคุณในจังหวะที่ดีที่สุดช่วงหลับตื้น"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพื่อให้นาฬิกาปลุกดังแม้เครื่องจะปิดเสียงหรือเปิดโหมดโฟกัส"
           }
         },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm, uyku evrelerinizi algılamak ve sizi hafif uykudaki en uygun anda uyandırmak için hareket sensörlerini kullanır."
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telefonunuz sessizdeyken veya bir Odak açıkken bile alarmınız çalsın diye."
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm використовує датчики руху, щоб розпізнавати фази сну і будити вас в оптимальний момент легкого сну."
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щоб будильник дзвонив навіть у беззвучному режимі або з увімкненим фокусуванням."
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm dùng cảm biến chuyển động để nhận diện giai đoạn giấc ngủ và đánh thức bạn vào thời điểm hoàn hảo trong giấc ngủ nông."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để báo thức vẫn kêu khi điện thoại im lặng hoặc đang bật Chế độ tập trung."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm 使用运动传感器来检测你的睡眠阶段，并在浅睡时的最佳时刻唤醒你。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让闹钟在手机静音或开启专注模式时依然响起。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm 會使用動作感測器偵測你的睡眠階段，並在淺眠的最佳時刻喚醒你。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "讓鬧鐘在手機靜音或開啟專注模式時仍會響起。"
           }
         }
       }
     },
-    "NSMicrophoneUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm uses the microphone to measure ambient sound levels during sleep to improve sleep phase detection accuracy."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa el micrófono para medir los niveles de sonido ambiental durante el sueño y mejorar la precisión de la detección de fases de sueño."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa o microfone para medir os níveis de som ambiente durante o sono e melhorar a precisão da detecção de fases de sono."
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يستخدم Sunrise Alarm الميكروفون لقياس مستوى الضوضاء المحيطة أثناء النوم لتحسين دقة رصد مراحل النوم."
-          }
-        },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm fa servir el micròfon per mesurar el so ambiental durant el son i millorar la detecció de les fases."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm využívá mikrofon k měření okolního hluku během spánku a zpřesnění rozpoznávání fází."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm bruger mikrofonen til at måle lydniveauet i rummet under søvn og forbedre registreringen af søvnstadier."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm nutzt das Mikrofon, um die Umgebungslautstärke im Schlaf zu messen und die Erkennung der Schlafphasen zu verbessern."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Το Sunrise Alarm χρησιμοποιεί το μικρόφωνο για να μετρά τον περιβάλλοντα ήχο στον ύπνο και να βελτιώνει την ανίχνευση σταδίων."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm käyttää mikrofonia mittaamaan ympäristön äänitasoa unen aikana univaiheiden tunnistuksen parantamiseksi."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm utilise le micro pour mesurer le niveau sonore ambiant pendant le sommeil et améliorer la détection des phases."
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm משתמש במיקרופון למדידת רעשי הסביבה בזמן השינה כדי לשפר את דיוק זיהוי שלבי השינה."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm नींद के चरणों की पहचान बेहतर करने के लिए सोते समय आसपास की आवाज़ मापने हेतु माइक्रोफ़ोन इस्तेमाल करता है।"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm koristi mikrofon za mjerenje razine okolne buke tijekom sna i točnije prepoznavanje faza."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A Sunrise Alarm a mikrofonnal méri a környezeti zajszintet alvás közben a fázisfelismerés pontosításához."
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm memakai mikrofon untuk mengukur tingkat suara sekitar saat tidur dan meningkatkan akurasi deteksi tahap tidur."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm usa il microfono per misurare il rumore ambientale durante il sonno e migliorare il rilevamento delle fasi."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarmはマイクで睡眠中の環境音レベルを測定し、睡眠ステージ検知の精度を高めます。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm은 마이크로 수면 중 주변 소음 수준을 측정해 수면 단계 감지 정확도를 높입니다."
-          }
-        },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm menggunakan mikrofon untuk mengukur tahap bunyi sekeliling semasa tidur bagi meningkatkan ketepatan pengesanan peringkat tidur."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm gebruikt de microfoon om omgevingsgeluid tijdens je slaap te meten en de detectie van slaapfasen te verbeteren."
-          }
-        },
-        "no": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm bruker mikrofonen til å måle lydnivået i rommet under søvn og forbedre gjenkjenningen av søvnstadier."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm używa mikrofonu do pomiaru poziomu dźwięków otoczenia podczas snu, aby poprawić rozpoznawanie faz."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Sunrise Alarm usa o microfone para medir o som ambiente durante o sono e melhorar a deteção das fases."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm folosește microfonul pentru a măsura zgomotul ambiental din timpul somnului și a îmbunătăți detectarea fazelor."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm использует микрофон для измерения уровня фонового шума во сне и повышения точности распознавания фаз."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm využíva mikrofón na meranie okolitého hluku počas spánku a presnejšie rozpoznávanie fáz."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm använder mikrofonen för att mäta ljudnivån i rummet under sömnen och förbättra igenkänningen av sömnstadier."
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm ใช้ไมโครโฟนวัดระดับเสียงรอบข้างขณะนอน เพื่อเพิ่มความแม่นยำในการตรวจจับระยะการนอน"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm, uyku sırasında ortam ses düzeyini ölçmek ve evre algılamayı iyileştirmek için mikrofonu kullanır."
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm використовує мікрофон для вимірювання рівня фонового шуму під час сну і точнішого розпізнавання фаз."
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm dùng micrô để đo mức âm thanh xung quanh khi ngủ, giúp nhận diện giai đoạn giấc ngủ chính xác hơn."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm 使用麦克风测量睡眠期间的环境声音大小，以提升睡眠阶段检测的准确度。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sunrise Alarm 會使用麥克風測量睡眠期間的環境音量，以提升睡眠階段偵測的準確度。"
+    "NSHealthShareUsageDescription" : {
+      "comment" : "Privacy - Health Share Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Slumber uses your sleep data to provide detailed sleep analysis and personalized insights to help you sleep better."
           }
         }
       }
     },
-    "NSAlarmKitUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "So your alarm still sounds when your phone is silent or in a Focus."
+    "NSHealthUpdateUsageDescription" : {
+      "comment" : "Privacy - Health Update Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Slumber saves your sleep records to Apple Health so you can track your sleep history across all your devices."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستمع Sunrise إلى أصوات مثل الشخير أثناء نومك لتقدير ليلتك. يتم تحليل الصوت على الـ iPhone ولا يُسجَّل أبدًا."
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Para o alarme tocar mesmo com o celular no silencioso ou em um Foco."
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise escolta sons com els roncs mentre dorms per estimar la teva nit. El so s'analitza al teu iPhone i mai no es grava."
           }
         },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Para o alarme tocar mesmo com o telemóvel em silêncio ou num Foco."
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise během spánku poslouchá zvuky jako chrápání, aby odhadl tvou noc. Zvuk se analyzuje v tvém iPhonu a nikdy se nenahrává."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Para que la alarma suene aunque el teléfono esté en silencio o en un Modo de Concentración."
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise lytter efter lyde som snorken, mens du sover, for at anslå din nat. Lyden analyseres på din iPhone og optages aldrig."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Damit der Wecker auch bei Stummschaltung oder aktivem Fokus klingelt."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise hört im Schlaf auf Geräusche wie Schnarchen, um deine Nacht zu schätzen. Der Ton wird auf deinem iPhone analysiert und nie aufgenommen."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pour que votre alarme sonne même en mode silencieux ou en mode Concentration."
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Sunrise ακούει ήχους όπως το ροχαλητό ενώ κοιμάσαι, για να εκτιμήσει τη νύχτα σου. Ο ήχος αναλύεται στο iPhone σου και δεν καταγράφεται ποτέ."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perché la sveglia suoni anche con il telefono in silenzioso o con un Full Immersion attivo."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise listens for sounds like snoring while you sleep to estimate your night. Sound is analyzed on your iPhone and never recorded."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zodat je wekker ook afgaat als je telefoon stil staat of in een focus."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise escucha sonidos como los ronquidos mientras duermes para estimar tu noche. El sonido se analiza en tu iPhone y nunca se graba."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サイレントモードや集中モード中でもアラームが鳴るようにするためです。"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise kuuntelee unen aikana ääniä, kuten kuorsausta, arvioidakseen yösi. Ääni analysoidaan iPhonessasi eikä sitä koskaan tallenneta."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "무음 모드나 집중 모드에서도 알람이 울리도록 하기 위해서입니다."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise écoute les sons comme les ronflements pendant ton sommeil pour estimer ta nuit. Le son est analysé sur ton iPhone et n'est jamais enregistré."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "让闹钟在手机静音或开启专注模式时依然响起。"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise מקשיב לקולות כמו נחירות בזמן שאתם ישנים כדי להעריך את הלילה שלכם. הקול מנותח ב-iPhone שלכם ולעולם לא מוקלט."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "讓鬧鐘在手機靜音或開啟專注模式時仍會響起。"
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "आपकी रात का अनुमान लगाने के लिए Sunrise सोते समय खर्राटों जैसी आवाज़ें सुनता है। आवाज़ का विश्लेषण आपके iPhone पर होता है और इसे कभी रिकॉर्ड नहीं किया जाता।"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Чтобы будильник звонил даже в беззвучном режиме или при включённом фокусировании."
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise tijekom spavanja osluškuje zvukove poput hrkanja kako bi procijenio tvoju noć. Zvuk se analizira na tvom iPhoneu i nikad se ne snima."
           }
         },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aby budzik zadzwonił nawet przy wyciszonym telefonie lub włączonym trybie skupienia."
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Sunrise alvás közben figyeli a hangokat, például a horkolást, hogy megbecsülje az éjszakádat. A hangot az iPhone-od elemzi, és soha nem rögzíti."
           }
         },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Telefonunuz sessizdeyken veya bir Odak açıkken bile alarmınız çalsın diye."
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise mendengarkan suara seperti dengkuran saat kamu tidur untuk memperkirakan malammu. Suara dianalisis di iPhone-mu dan tidak pernah direkam."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Så att alarmet ljuder även när telefonen är ljudlös eller i ett fokusläge."
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise ascolta suoni come il russare mentre dormi per stimare la tua notte. Il suono viene analizzato sul tuo iPhone e non viene mai registrato."
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Щоб будильник дзвонив навіть у беззвучному режимі або з увімкненим фокусуванням."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunriseは睡眠中にいびきなどの音を聞き取り、夜の睡眠を推定します。音はiPhone上で分析され、録音されることはありません。"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Så din alarm stadig lyder, når telefonen er lydløs eller i et fokus."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise는 잠자는 동안 코골이 같은 소리를 듣고 밤 수면을 추정해요. 소리는 iPhone에서 분석되며 절대 녹음되지 않아요."
           }
         },
-        "no": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Slik at alarmen ringer selv når telefonen er lydløs eller i et fokus."
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise mendengar bunyi seperti dengkuran semasa anda tidur untuk menganggar malam anda. Bunyi dianalisis pada iPhone anda dan tidak pernah dirakam."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jotta herätys soi myös äänettömässä tilassa tai keskittymistilan aikana."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise lytter etter lyder som snorking mens du sover, for å anslå natten din. Lyden analyseres på iPhone og blir aldri tatt opp."
           }
         },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aby budík zazvonil i při ztlumeném telefonu nebo zapnutém soustředění."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise luistert tijdens je slaap naar geluiden zoals snurken om je nacht in te schatten. Het geluid wordt op je iPhone geanalyseerd en nooit opgenomen."
           }
         },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pentru ca alarma să sune chiar și cu telefonul pe silențios sau cu un Focus activ."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise nasłuchuje dźwięków, np. chrapania, podczas snu, aby oszacować Twoją noc. Dźwięk jest analizowany na iPhonie i nigdy nie jest nagrywany."
           }
         },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hogy az ébresztő néma módban vagy bekapcsolt Fókusz mellett is megszólaljon."
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sunrise ouve sons como o ronco enquanto você dorme para estimar sua noite. O som é analisado no seu iPhone e nunca é gravado."
           }
         },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Για να χτυπά το ξυπνητήρι ακόμη κι όταν το τηλέφωνο είναι σε σίγαση ή σε Εστίαση."
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sunrise ouve sons como o ressonar enquanto dorme para estimar a sua noite. O som é analisado no seu iPhone e nunca é gravado."
           }
         },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Da alarm zvoni i kad je telefon nijem ili je uključen fokus."
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise ascultă sunete precum sforăitul cât dormi, pentru a-ți estima noaptea. Sunetul e analizat pe iPhone-ul tău și nu e înregistrat niciodată."
           }
         },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aby budík zazvonil aj pri stlmenom telefóne alebo zapnutom sústredení."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise слушает звуки вроде храпа, пока вы спите, чтобы оценить вашу ночь. Звук анализируется на вашем iPhone и никогда не записывается."
           }
         },
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perquè l'alarma soni encara que el telèfon estigui en silenci o en un mode de concentració."
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise počas spánku počúva zvuky ako chrápanie, aby odhadol tvoju noc. Zvuk sa analyzuje v tvojom iPhone a nikdy sa nenahráva."
           }
         },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Agar alarm tetap berbunyi saat ponsel senyap atau dalam mode Fokus."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise lyssnar efter ljud som snarkning medan du sover för att uppskatta din natt. Ljudet analyseras på din iPhone och spelas aldrig in."
           }
         },
-        "ms": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Supaya penggera tetap berbunyi walaupun telefon senyap atau dalam mod Fokus."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise ฟังเสียงต่างๆ เช่น เสียงกรน ขณะที่คุณนอน เพื่อประมาณการนอนของคุณ เสียงจะถูกวิเคราะห์บน iPhone ของคุณและไม่ถูกบันทึกไว้"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حتى ينبّهك المنبّه حتى لو كان الهاتف صامتًا أو وضع التركيز مفعّلًا."
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise, gecen hakkında tahmin yapmak için uyurken horlama gibi sesleri dinler. Ses iPhone'unda analiz edilir ve asla kaydedilmez."
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "כדי שהשעון המעורר יצלצל גם כשהטלפון שקט או במצב פוקוס."
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise слухає звуки на кшталт хропіння, поки ви спите, щоб оцінити вашу ніч. Звук аналізується на вашому iPhone і ніколи не записується."
           }
         },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ताकि फ़ोन साइलेंट या फ़ोकस मोड में हो तब भी अलार्म बजे."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise lắng nghe các âm thanh như tiếng ngáy khi bạn ngủ để ước tính đêm của bạn. Âm thanh được phân tích trên iPhone của bạn và không bao giờ được ghi lại."
           }
         },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "เพื่อให้นาฬิกาปลุกดังแม้เครื่องจะปิดเสียงหรือเปิดโหมดโฟกัส"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise 会在你睡觉时聆听打鼾等声音，以估算你的夜间睡眠。声音在你的 iPhone 上分析，绝不会被录制。"
           }
         },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Để báo thức vẫn kêu khi điện thoại im lặng hoặc đang bật Chế độ tập trung."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise 會在你睡覺時聆聽打鼾等聲音，以估算你的夜間睡眠。聲音在你的 iPhone 上分析，絕不會被錄製。"
+          }
+        }
+      }
+    },
+    "NSMotionUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستخدم Sunrise حركتك في السرير لتقدير نومك وتحديد توقيت المنبه الذكي."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise fa servir els teus moviments al llit per estimar el teu son i triar el moment de l'alarma intel·ligent."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise používá tvé pohyby v posteli k odhadu spánku a k načasování chytrého budíku."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise bruger dine bevægelser i sengen til at anslå din søvn og time den smarte alarm."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise nutzt deine Bewegungen im Bett, um deinen Schlaf zu schätzen und den smarten Alarm zu timen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Sunrise χρησιμοποιεί τις κινήσεις σου στο κρεβάτι για να εκτιμήσει τον ύπνο σου και να συγχρονίσει το έξυπνο ξυπνητήρι."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise uses your movement in bed to estimate your sleep and to time the smart alarm."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise usa tus movimientos en la cama para estimar tu sueño y elegir el momento de la alarma inteligente."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise käyttää liikkeitäsi sängyssä arvioidakseen untasi ja ajoittaakseen älyherätyksen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise utilise tes mouvements dans le lit pour estimer ton sommeil et choisir le moment de l'alarme intelligente."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise משתמש בתנועות שלכם במיטה כדי להעריך את השינה שלכם ולתזמן את השעון המעורר החכם."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise बिस्तर पर आपकी हलचल से आपकी नींद का अनुमान लगाता है और स्मार्ट अलार्म का समय तय करता है।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise koristi tvoje pokrete u krevetu kako bi procijenio tvoj san i odredio trenutak pametnog alarma."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Sunrise az ágyban végzett mozgásod alapján becsüli az alvásodat, és ehhez igazítja az okos ébresztő időzítését."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise menggunakan gerakanmu di tempat tidur untuk memperkirakan tidurmu dan menentukan waktu alarm pintar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise usa i tuoi movimenti nel letto per stimare il sonno e scegliere il momento della sveglia intelligente."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunriseはベッドでの体の動きを使って睡眠を推定し、スマートアラームのタイミングを決めます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise는 침대에서의 움직임으로 수면을 추정하고 스마트 알람이 울릴 시점을 정해요."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise menggunakan pergerakan anda di atas katil untuk menganggar tidur anda dan menentukan masa penggera pintar."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise bruker bevegelsene dine i sengen til å anslå søvnen din og tilpasse tidspunktet for den smarte alarmen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise gebruikt je bewegingen in bed om je slaap in te schatten en de slimme wekker op het juiste moment te laten afgaan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise wykorzystuje Twoje ruchy w łóżku, aby oszacować sen i dobrać moment inteligentnego alarmu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sunrise usa seus movimentos na cama para estimar seu sono e acertar o momento do alarme inteligente."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Sunrise usa os seus movimentos na cama para estimar o seu sono e acertar o momento do alarme inteligente."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise folosește mișcările tale în pat pentru a-ți estima somnul și a alege momentul alarmei inteligente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise использует ваши движения в кровати, чтобы оценить сон и выбрать момент для умного будильника."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise používa tvoje pohyby v posteli na odhad spánku a načasovanie inteligentného budíka."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise använder dina rörelser i sängen för att uppskatta din sömn och tajma det smarta larmet."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise ใช้การขยับตัวบนเตียงของคุณเพื่อประมาณการนอนและกำหนดจังหวะของปลุกอัจฉริยะ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise, uykunu tahmin etmek ve akıllı alarmın zamanlamasını belirlemek için yataktaki hareketlerini kullanır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise використовує ваші рухи в ліжку, щоб оцінити сон і вибрати момент для розумного будильника."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise dùng cử động của bạn trên giường để ước tính giấc ngủ và canh thời điểm cho báo thức thông minh."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise 利用你在床上的动作来估算睡眠，并确定智能闹钟的响铃时机。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise 利用你在床上的動作來估算睡眠，並決定智慧鬧鐘的響鈴時機。"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

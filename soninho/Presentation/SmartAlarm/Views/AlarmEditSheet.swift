@@ -31,7 +31,8 @@ struct AlarmEditSheet: View {
                             difficulty: $viewModel.editingMissionDifficulty,
                             gradualWake: $viewModel.editingGradualWake,
                             gradualDuration: $viewModel.editingGradualDuration,
-                            antiRelapse: $viewModel.editingAntiRelapse
+                            antiRelapse: $viewModel.editingAntiRelapse,
+                            sunriseLightMinutes: $viewModel.editingSunriseLightMinutes
                         )
                         SnoozeSettingsSection(
                             snoozeLimit: $viewModel.editingSnoozeLimit,
@@ -111,7 +112,7 @@ struct AlarmEditSheet: View {
                             .font(AppFonts.body())
                             .foregroundStyle(AppColors.textPrimary)
 
-                        Text(String(localized: "alarm_smart_description"))
+                        Text(String(localized: "alarm_smart_description_window"))
                             .font(AppFonts.caption())
                             .foregroundStyle(AppColors.textSecondary)
                     }
@@ -290,7 +291,7 @@ struct AlarmEditSheet: View {
             return
         }
         stopPreview()
-        guard let url = AlarmSoundGenerator.alarmSoundURL(for: sound) else { return }
+        guard let url = AlarmTones.url(for: sound) else { return }
         // While a sleep night is being tracked the monitor owns a record
         // session — switching the category would kill its microphone meter.
         if !MotionSleepMonitor.shared.isMonitoring {

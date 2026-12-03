@@ -57,6 +57,36 @@ enum SystemAlarmScheduler {
         return false
     }
 
+    /// Whether Sunrise may use system alarms — read without prompting, for
+    /// the reliability notice on the Alarms tab.
+    static var alarmKitState: AlarmReliability.AlarmKitState {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            switch AlarmManager.shared.authorizationState {
+            case .authorized: return .authorized
+            case .denied: return .denied
+            case .notDetermined: return .notDetermined
+            @unknown default: return .notDetermined
+            }
+        }
+        #endif
+        return .unavailable
+    }
+
+    /// Whether the system is ringing this alarm right now. Rescheduling it
+    /// then would cancel the alert in the sleeper's face — which is what
+    /// opening the app during the ring used to do (every foreground
+    /// reschedules all alarms).
+    static func isAlerting(_ alarmId: UUID) -> Bool {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            let alarms = (try? AlarmManager.shared.alarms) ?? []
+            return alarms.contains { $0.id == alarmId && $0.state == .alerting }
+        }
+        #endif
+        return false
+    }
+
     // MARK: - Public Methods
 
     /// Asks for permission to schedule system alarms. Returns false when the
@@ -66,6 +96,11 @@ enum SystemAlarmScheduler {
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             let manager = AlarmManager.shared
+            #if DEBUG
+            if UserDefaults.standard.bool(forKey: "QASkipPermissionPrompts") {
+                return manager.authorizationState == .authorized
+            }
+            #endif
             switch manager.authorizationState {
             case .authorized:
                 return true
@@ -238,6 +273,25 @@ enum SystemAlarmScheduler {
         bytes.0 = bytes.0 ^ 0xFF
         return UUID(uuid: bytes)
     }
+
+    #if DEBUG
+    /// QA on a device: prints every AlarmKit state change (scheduled →
+    /// alerting → …) to the console, so a ring can be proven from the logs.
+    static func debugLogAlarmUpdates() {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            print("[AlarmKit] authorization=\(AlarmManager.shared.authorizationState)")
+            Task {
+                for await alarms in AlarmManager.shared.alarmUpdates {
+                    for alarm in alarms {
+                        print("[AlarmKit] \(alarm.id.uuidString.prefix(8)) state=\(alarm.state)")
+                    }
+                }
+            }
+        }
+        #endif
+    }
+    #endif
 
     static func cancel(_ alarm: AlarmModel) {
         setOwned(alarm.id.uuidString, false)

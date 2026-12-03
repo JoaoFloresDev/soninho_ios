@@ -167,11 +167,17 @@ struct SleepRecord: Codable, Identifiable {
     let startTime: Date
     let endTime: Date
     let phases: [SleepPhaseData]
-    let qualityScore: Int
+    /// The score saved with the record. Only shown for records without
+    /// staged phases (legacy); everything else is rescored on read so every
+    /// night in the history follows the same, current rules.
+    let storedScore: Int
     let notes: String?
     let createdAt: Date
     /// nil on records saved before the staging rewrite.
     let engineVersion: Int?
+    /// Movement events the engine saw over the night. nil on records saved
+    /// before 2026-10 (reliability then falls back to the phase shape).
+    let movementEvents: Int?
 
     // MARK: - Computed Properties
     var totalDuration: TimeInterval {
@@ -184,6 +190,12 @@ struct SleepRecord: Codable, Identifiable {
 
     var durationString: String {
         Date.durationString(from: startTime, to: endTime)
+    }
+
+    /// Score 0-100 by the current `SleepQualityScorer`.
+    var qualityScore: Int {
+        guard engineVersion != nil, !phases.isEmpty else { return storedScore }
+        return SleepQualityScorer.score(phases: phases, totalDuration: totalDuration)
     }
 
     var quality: SleepQuality {
@@ -229,19 +241,22 @@ struct SleepRecord: Codable, Identifiable {
         return timeAsleep / observedDuration
     }
 
+    /// Over the OBSERVED minutes, like the scorer — a gap is unknown, not
+    /// less deep sleep.
     var deepSleepPercentage: Double {
-        guard totalDuration > 0 else { return 0 }
-        return (deepSleepDuration / totalDuration) * 100
+        observedShare(of: .deep) * 100
     }
 
+    /// Over the OBSERVED minutes, like the scorer — a gap is unknown, not
+    /// less light sleep.
     var lightSleepPercentage: Double {
-        guard totalDuration > 0 else { return 0 }
-        return (lightSleepDuration / totalDuration) * 100
+        observedShare(of: .light) * 100
     }
 
+    /// Over the OBSERVED minutes, like the scorer — a gap is unknown, not
+    /// less rem sleep.
     var remSleepPercentage: Double {
-        guard totalDuration > 0 else { return 0 }
-        return (remSleepDuration / totalDuration) * 100
+        observedShare(of: .rem) * 100
     }
 
     var bedtimeHour: Int {
@@ -261,16 +276,26 @@ struct SleepRecord: Codable, Identifiable {
         qualityScore: Int,
         notes: String? = nil,
         createdAt: Date = Date(),
-        engineVersion: Int? = SleepRecord.currentEngineVersion
+        engineVersion: Int? = SleepRecord.currentEngineVersion,
+        movementEvents: Int? = nil
     ) {
         self.id = id
         self.startTime = startTime
         self.endTime = endTime
         self.phases = phases
-        self.qualityScore = qualityScore
+        self.storedScore = qualityScore
         self.notes = notes
         self.createdAt = createdAt
         self.engineVersion = engineVersion
+        self.movementEvents = movementEvents
+    }
+
+    // MARK: - Codable
+    /// The stored key stays "qualityScore" so saved nights keep decoding.
+    private enum CodingKeys: String, CodingKey {
+        case id, startTime, endTime, phases
+        case storedScore = "qualityScore"
+        case notes, createdAt, engineVersion, movementEvents
     }
 }
 
@@ -280,30 +305,44 @@ struct SleepStatistics {
 
     // MARK: - Computed Properties
 
-    /// Records produced by the current staging engine. Pre-rewrite records
-    /// carry one flat light span (zero deep, zero REM) and scores from a
-    /// different algorithm — averaging them in drags every phase metric
-    /// toward zero and turns the trend into an artifact of the deploy.
+    /// Nights with enough real signal to count (see `SleepDataReliability`):
+    /// a night the phone mostly missed, a nap, a phone on the nightstand or a
+    /// pre-rewrite flat record would each shift the averages with numbers
+    /// nobody measured. They stay in the history, marked, and out of here.
+    var reliableRecords: [SleepRecord] {
+        records.filter { $0.reliability.isReliable }
+    }
+
+    /// How many nights in the period were left out of the averages.
+    var excludedCount: Int {
+        records.count - reliableRecords.count
+    }
+
+    /// Kept for the trend and the phase averages (same set as
+    /// `reliableRecords`, which already excludes pre-rewrite records).
     var structuredRecords: [SleepRecord] {
-        records.filter { $0.engineVersion != nil }
+        reliableRecords
     }
 
     /// Records long enough to be nights — a nap must not shift "average
-    /// bedtime" by hours.
+    /// bedtime" by hours. Bed and wake times are real even when the sensor
+    /// was not, so this uses every night of 3 h or more.
     private var scheduleRecords: [SleepRecord] {
         records.filter { $0.totalDuration >= 3 * 3600 }
     }
 
     var averageDuration: TimeInterval {
-        guard !records.isEmpty else { return 0 }
-        let total = records.reduce(0) { $0 + $1.totalDuration }
-        return total / Double(records.count)
+        let counted = reliableRecords
+        guard !counted.isEmpty else { return 0 }
+        let total = counted.reduce(0) { $0 + $1.totalDuration }
+        return total / Double(counted.count)
     }
 
     var averageQualityScore: Int {
-        guard !records.isEmpty else { return 0 }
-        let total = records.reduce(0) { $0 + $1.qualityScore }
-        return total / records.count
+        let counted = reliableRecords
+        guard !counted.isEmpty else { return 0 }
+        let total = counted.reduce(0) { $0 + $1.qualityScore }
+        return total / counted.count
     }
 
     var averageDeepSleep: TimeInterval {
@@ -321,6 +360,13 @@ struct SleepStatistics {
     var averageRemSleep: TimeInterval {
         guard !structuredRecords.isEmpty else { return 0 }
         let total = structuredRecords.reduce(0) { $0 + $1.remSleepDuration }
+        return total / Double(structuredRecords.count)
+    }
+
+    /// Average still sleep (the engine's "deep" + "REM", both stillness).
+    var averageStillSleep: TimeInterval {
+        guard !structuredRecords.isEmpty else { return 0 }
+        let total = structuredRecords.reduce(0) { $0 + $1.duration(of: .still) }
         return total / Double(structuredRecords.count)
     }
 

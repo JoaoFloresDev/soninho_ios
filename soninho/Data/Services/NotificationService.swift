@@ -17,7 +17,7 @@ final class NotificationService: ObservableObject {
     static let shared = NotificationService()
 
     // MARK: - Constants
-    private enum Constants {
+    enum Constants {
         static let alarmCategoryIdentifier = "ALARM_CATEGORY"
         static let snoozeActionIdentifier = "SNOOZE_ACTION"
         static let dismissActionIdentifier = "DISMISS_ACTION"
@@ -52,6 +52,13 @@ final class NotificationService: ObservableObject {
 
     // MARK: - Authorization
     func requestAuthorization() async -> Bool {
+        #if DEBUG
+        // Device QA without a person to tap the system prompt.
+        if UserDefaults.standard.bool(forKey: "QASkipPermissionPrompts") {
+            await checkAuthorizationStatus()
+            return isAuthorized
+        }
+        #endif
         do {
             let options: UNAuthorizationOptions = [.alert, .sound, .badge]
             let granted = try await notificationCenter.requestAuthorization(options: options)
@@ -114,6 +121,11 @@ final class NotificationService: ObservableObject {
         if !isAuthorized {
             _ = await requestAuthorization()
         }
+
+        // Never touch an alarm the system is ringing right now: cancelling it
+        // to reschedule would silence it (the next foreground reschedules it
+        // once it has been stopped).
+        if SystemAlarmScheduler.isAlerting(alarm.id) { return }
 
         // Replace this alarm's scheduled notifications. A pending snooze is
         // kept: rescheduling runs on every foreground and must not swallow a
@@ -225,47 +237,6 @@ final class NotificationService: ObservableObject {
         notificationCenter.removePendingNotificationRequests(withIdentifiers: ids)
     }
 
-    // MARK: - Schedule Single Notification
-    private func scheduleNotification(
-        alarm: AlarmModel,
-        dateComponents: DateComponents,
-        repeats: Bool,
-        identifier: String,
-    ) async {
-        let content = UNMutableNotificationContent()
-
-        content.title = String(localized: "alarm_notification_title")
-        content.body = alarm.label ?? String(localized: "alarm_notification_body")
-
-        content.categoryIdentifier = Constants.alarmCategoryIdentifier
-        content.interruptionLevel = .timeSensitive
-        content.sound = AlarmSoundGenerator.notificationSound(for: alarm.sound)
-
-        content.userInfo = [
-            "alarmId": alarm.id.uuidString,
-            "isSmartAlarm": alarm.isSmartAlarm,
-            "soundName": alarm.sound.rawValue,
-            "volume": alarm.volume,
-            "vibrationEnabled": alarm.vibrationEnabled
-        ]
-
-        let trigger = UNCalendarNotificationTrigger(dateMatching: dateComponents, repeats: repeats)
-
-        let request = UNNotificationRequest(
-            identifier: identifier,
-            content: content,
-            trigger: trigger
-        )
-
-        do {
-            try await notificationCenter.add(request)
-            let nextDate = trigger.nextTriggerDate()
-            print("[\(identifier)] Scheduled for: \(nextDate?.description ?? "unknown") repeats=\(repeats)")
-        } catch {
-            print("Failed to schedule [\(identifier)]: \(error)")
-        }
-    }
-
     // MARK: - Schedule All Enabled Alarms
     func scheduleAllEnabledAlarms() async {
         let alarms = StorageService.shared.loadAlarms()
@@ -305,7 +276,7 @@ final class NotificationService: ObservableObject {
         content.title = String(localized: "alarm_notification_title")
         content.body = String(localized: "alarm_snooze_body")
         content.categoryIdentifier = Constants.alarmCategoryIdentifier
-        content.sound = AlarmSoundGenerator.notificationSound(for: alarmSound)
+        content.sound = AlarmTones.notificationSound(for: alarmSound)
         content.interruptionLevel = .timeSensitive
         content.userInfo = [
             "alarmId": alarmId,
@@ -347,7 +318,8 @@ final class NotificationService: ObservableObject {
         SystemVolume.setMax()
 
         // Tear down only the audio/vibration — keep ringing identifiers so
-        // snooze and re-ring keep working.
+        // snooze and re-ring keep working. (Also ends a pre-alarm ramp: this
+        // player takes over from it.)
         teardownAudio()
 
         do {
@@ -360,7 +332,7 @@ final class NotificationService: ObservableObject {
 
         // Use the selected alarm sound
         let alarmSound = AlarmSound(rawValue: soundName) ?? .sunrise
-        let audioURL = AlarmSoundGenerator.alarmSoundURL(for: alarmSound)
+        let audioURL = AlarmTones.url(for: alarmSound)
 
         if let url = audioURL {
             do {
@@ -369,7 +341,7 @@ final class NotificationService: ObservableObject {
                 // Honor the per-alarm volume (never fully silent — it's an alarm).
                 let targetVolume = max(0.3, volume)
                 if gradualSeconds > 0 {
-                    audioPlayer?.volume = max(0.2, targetVolume * 0.45)
+                    audioPlayer?.volume = targetVolume * 0.08
                     audioPlayer?.play()
                     audioPlayer?.setVolume(targetVolume, fadeDuration: gradualSeconds)
                 } else {
@@ -394,6 +366,7 @@ final class NotificationService: ObservableObject {
 
     /// Stops the audio and vibration without clearing the ringing identifiers.
     private func teardownAudio() {
+        WakeRampPlayer.shared.stop()
         audioPlayer?.stop()
         audioPlayer = nil
         vibrationTimer?.invalidate()
@@ -517,7 +490,9 @@ final class NotificationService: ObservableObject {
             let alarms = StorageService.shared.loadAlarms()
             if let alarm = alarms.first(where: { $0.id == uuid }) {
                 ringingAlarmTime = alarm.time
-                if alarm.gradualWakeEnabled {
+                // A sound that already rose before the alarm (bedside or
+                // background ramp) goes on at full volume, not from soft again.
+                if alarm.gradualWakeEnabled, !WakeRampPlayer.shared.didRampRecently(alarmId: alarmId) {
                     gradualSeconds = TimeInterval(alarm.gradualWakeDuration * 60)
                 }
             }
@@ -595,42 +570,5 @@ final class NotificationService: ObservableObject {
     // MARK: - Pending Notifications
     func refreshPendingNotifications() async {
         pendingNotifications = await notificationCenter.pendingNotificationRequests()
-    }
-
-    func getNextScheduledAlarm() async -> Date? {
-        await refreshPendingNotifications()
-
-        let alarmNotifications = pendingNotifications.filter {
-            $0.content.categoryIdentifier == Constants.alarmCategoryIdentifier
-        }
-
-        let dates = alarmNotifications.compactMap { request -> Date? in
-            if let trigger = request.trigger as? UNCalendarNotificationTrigger {
-                return trigger.nextTriggerDate()
-            } else if let trigger = request.trigger as? UNTimeIntervalNotificationTrigger {
-                return trigger.nextTriggerDate()
-            }
-            return nil
-        }
-
-        return dates.min()
-    }
-
-    // MARK: - Debug
-    func printPendingNotifications() async {
-        await refreshPendingNotifications()
-        print("=== Pending Notifications (\(pendingNotifications.count)) ===")
-        for request in pendingNotifications {
-            if let trigger = request.trigger as? UNCalendarNotificationTrigger {
-                print("ID: \(request.identifier)")
-                print("Next trigger: \(trigger.nextTriggerDate()?.description ?? "nil")")
-                print("Repeats: \(trigger.repeats)")
-                print("Content: \(request.content.title) - \(request.content.body)")
-                print("---")
-            } else if let trigger = request.trigger as? UNTimeIntervalNotificationTrigger {
-                print("ID: \(request.identifier) (interval: \(trigger.timeInterval)s)")
-                print("---")
-            }
-        }
     }
 }
