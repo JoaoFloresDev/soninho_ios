@@ -37,6 +37,13 @@ final class SleepSoundMonitor: NSObject {
         ]
         // Which buffers get classified: SleepSoundGate (follows the room's
         // floor; the old fixed −42 dBFS gate silenced nearly all real snoring).
+        /// Wait after a hardware change before re-arming, so the new route
+        /// settles its sample rate first.
+        static let rearmDelaySeconds: Double = 1
+        /// At most one automatic re-arm in this window; anything faster is
+        /// left to the monitor's once-a-minute watchdog (no churn loop when
+        /// our own session setup triggers another configuration change).
+        static let rearmCooldownSeconds: Double = 10
     }
 
     // MARK: - Properties
@@ -51,8 +58,19 @@ final class SleepSoundMonitor: NSObject {
     /// Called on the main queue whenever the level changes meaningfully.
     var onLevel: ((Double) -> Void)?
 
-    private let audioEngine = AVAudioEngine()
+    /// Replaced by a fresh engine whenever the hardware changes: a stopped
+    /// engine can keep a stale input format cached, and a tap in that format
+    /// is an uncatchable crash (Crashlytics 688a28c0).
+    private var audioEngine = AVAudioEngine()
     private var analyzer: SNAudioStreamAnalyzer?
+    /// The hardware format the running tap was installed with.
+    private var tapFormat: SleepAudioTapFormat.Snapshot?
+    /// Whether the owner wants audio now (start…stop) — gates automatic
+    /// re-arming, so a release for the alarm is never undone behind it.
+    private var wantsAudio = false
+    private var lastAutoRearmAt: Date?
+    private var loggedSkip = false
+    private var observers: [NSObjectProtocol] = []
     private let analysisQueue = DispatchQueue(label: "com.gambitstudio.soninho.soundAnalysis", qos: .utility)
 
     /// Per-minute accumulators, mutated on the analysis queue.
@@ -61,6 +79,17 @@ final class SleepSoundMonitor: NSObject {
     private let accumulatorLock = NSLock()
     /// Mutated only on the audio tap's thread.
     private var gate = SleepSoundGate()
+
+    // MARK: - Lifecycle
+
+    override init() {
+        super.init()
+        registerObservers()
+    }
+
+    deinit {
+        observers.forEach(NotificationCenter.default.removeObserver)
+    }
 
     // MARK: - Public Methods
 
@@ -77,8 +106,12 @@ final class SleepSoundMonitor: NSObject {
                     completion(false)
                     return
                 }
+                self?.wantsAudio = true
                 self?.startEngine()
-                completion(self?.isRunning == true)
+                // Report the permission, not the engine: a start skipped for a
+                // format mismatch must stay retryable by the watchdog, which
+                // gives up on a denied microphone. `isRunning` says the rest.
+                completion(true)
             }
         }
 
@@ -103,6 +136,8 @@ final class SleepSoundMonitor: NSObject {
     }
 
     func stop() {
+        wantsAudio = false
+        loggedSkip = false
         guard engineStarted else { return }
         tearDown()
     }
@@ -138,11 +173,33 @@ final class SleepSoundMonitor: NSObject {
             )
             try session.setActive(true)
 
+            // Never touch the input node without an input route.
+            guard session.isInputAvailable else {
+                skipStart(reason: SleepAudioTapFormat.SkipReason.noInput.rawValue)
+                return
+            }
+
+            // The tap must use what the hardware delivers NOW. The node's
+            // output format can lag a route/sample-rate change (HFP headset,
+            // 8/16 kHz), and a tap in a format the hardware is not delivering
+            // raises an Objective-C exception Swift cannot catch.
             let input = audioEngine.inputNode
-            let format = input.outputFormat(forBus: 0)
-            guard format.sampleRate > 0, format.channelCount > 0 else { return }
+            let format = input.inputFormat(forBus: 0)
+            let hardware = Self.snapshot(of: format)
+            let decision = SleepAudioTapFormat.decide(
+                hardware: hardware,
+                node: Self.snapshot(of: input.outputFormat(forBus: 0)),
+                sessionSampleRate: session.sampleRate,
+                sessionInputChannels: session.inputNumberOfChannels,
+                isInputAvailable: session.isInputAvailable
+            )
+            if case .skip(let reason) = decision {
+                skipStart(reason: reason.rawValue)
+                return
+            }
 
             gate = SleepSoundGate()
+            // Same format as the tap: the analyzer gets the tap's buffers.
             let streamAnalyzer = SNAudioStreamAnalyzer(format: format)
             let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
             request.windowDuration = CMTimeMakeWithSeconds(
@@ -156,13 +213,24 @@ final class SleepSoundMonitor: NSObject {
             try streamAnalyzer.add(request, withObserver: self)
             analyzer = streamAnalyzer
 
-            input.installTap(onBus: 0, bufferSize: 8192, format: format) { [weak self] buffer, when in
-                self?.process(buffer: buffer, at: when)
+            // Belt and braces: the format can still move between the check
+            // and the install — turn that exception into a skipped start.
+            engineStarted = true
+            do {
+                try ObjCExceptionCatcher.perform {
+                    input.installTap(onBus: 0, bufferSize: 8192, format: format) { [weak self] buffer, when in
+                        self?.process(buffer: buffer, at: when)
+                    }
+                }
+            } catch {
+                tearDown()
+                skipStart(reason: "tap_rejected")
+                return
             }
+            tapFormat = hardware
 
             audioEngine.prepare()
             try audioEngine.start()
-            engineStarted = true
         } catch {
             // A half-started engine must be fully unwound: the watchdog
             // retries once a minute, and installing a second tap on the same
@@ -172,13 +240,95 @@ final class SleepSoundMonitor: NSObject {
         }
     }
 
+    /// Leaves the engine off for now — the next hardware change or the
+    /// monitor's watchdog (once a minute) tries again on a fresh engine.
+    private func skipStart(reason: String) {
+        resetEngine()
+        if !loggedSkip {
+            loggedSkip = true
+            Analytics.featureUsed("sleep_audio_start_skipped", source: reason)
+        }
+    }
+
     private func tearDown() {
         audioEngine.inputNode.removeTap(onBus: 0)
         audioEngine.stop()
         analyzer?.completeAnalysis()
         analyzer = nil
+        tapFormat = nil
         engineStarted = false
         soundLevel = 0
+    }
+
+    /// A fresh engine re-reads the hardware; the old one may cache a stale
+    /// input format after a route or sample-rate change.
+    private func resetEngine() {
+        guard !engineStarted else { return }
+        audioEngine = AVAudioEngine()
+    }
+
+    // MARK: - Hardware Changes
+
+    private func registerObservers() {
+        let center = NotificationCenter.default
+        observers.append(center.addObserver(
+            forName: .AVAudioEngineConfigurationChange,
+            object: nil,
+            queue: .main
+        ) { [weak self] note in
+            guard let self, (note.object as AnyObject?) === self.audioEngine else { return }
+            self.handleHardwareChange()
+        })
+        observers.append(center.addObserver(
+            forName: AVAudioSession.routeChangeNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            self?.handleHardwareChange()
+        })
+    }
+
+    /// The input hardware changed under a running tap (headset in/out,
+    /// sample rate switch): the engine stops itself and the tap's format is
+    /// no longer what the microphone delivers. Tear down and re-arm on a
+    /// fresh engine; startEngine re-checks the new format before tapping.
+    private func handleHardwareChange() {
+        guard engineStarted else { return }
+        let session = AVAudioSession.sharedInstance()
+        let current = session.isInputAvailable
+            ? Self.snapshot(of: audioEngine.inputNode.inputFormat(forBus: 0))
+            : SleepAudioTapFormat.Snapshot(sampleRate: 0, channelCount: 0)
+        let formatMoved = tapFormat.map {
+            SleepAudioTapFormat.hasChanged(installed: $0, current: current)
+        } ?? true
+        guard formatMoved || !audioEngine.isRunning else { return }
+
+        tearDown()
+        resetEngine()
+        scheduleRearm()
+    }
+
+    private func scheduleRearm() {
+        guard wantsAudio else { return }
+        // Another part of the app (alarm, tone preview) took the session on
+        // purpose: leave it to the watchdog rather than snatch it back.
+        guard AVAudioSession.sharedInstance().category == .playAndRecord else { return }
+        if let last = lastAutoRearmAt,
+           Date().timeIntervalSince(last) < Tuning.rearmCooldownSeconds {
+            return
+        }
+        lastAutoRearmAt = Date()
+        DispatchQueue.main.asyncAfter(deadline: .now() + Tuning.rearmDelaySeconds) { [weak self] in
+            guard let self, self.wantsAudio, !self.isRunning else { return }
+            self.startEngine()
+        }
+    }
+
+    private static func snapshot(of format: AVAudioFormat) -> SleepAudioTapFormat.Snapshot {
+        SleepAudioTapFormat.Snapshot(
+            sampleRate: format.sampleRate,
+            channelCount: Int(format.channelCount)
+        )
     }
 
     private func process(buffer: AVAudioPCMBuffer, at when: AVAudioTime) {
