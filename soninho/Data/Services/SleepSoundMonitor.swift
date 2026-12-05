@@ -52,6 +52,12 @@ final class SleepSoundMonitor: NSObject {
     var onLevel: ((Double) -> Void)?
 
     private let audioEngine = AVAudioEngine()
+
+    // MARK: - DEBUG REPRO (crash:6758740138:sleep-tap-format) — REMOVE BEFORE MERGING
+    /// Stands in for the input node's cached output format after the route or sample
+    /// rate moved (HFP headset at 8/16 kHz, AirPods, call end) — the format the field
+    /// build hands to installTap. nil = the real `outputFormat(forBus: 0)`.
+    static var debugReproCachedNodeFormat: AVAudioFormat?
     private var analyzer: SNAudioStreamAnalyzer?
     private let analysisQueue = DispatchQueue(label: "com.gambitstudio.soninho.soundAnalysis", qos: .utility)
 
@@ -139,7 +145,8 @@ final class SleepSoundMonitor: NSObject {
             try session.setActive(true)
 
             let input = audioEngine.inputNode
-            let format = input.outputFormat(forBus: 0)
+            // MARK: - DEBUG REPRO (crash:6758740138:sleep-tap-format) — REMOVE BEFORE MERGING
+            let format = Self.debugReproCachedNodeFormat ?? input.outputFormat(forBus: 0)
             guard format.sampleRate > 0, format.channelCount > 0 else { return }
 
             gate = SleepSoundGate()
