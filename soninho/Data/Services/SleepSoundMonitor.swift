@@ -62,6 +62,12 @@ final class SleepSoundMonitor: NSObject {
     /// engine can keep a stale input format cached, and a tap in that format
     /// is an uncatchable crash (Crashlytics 688a28c0).
     private var audioEngine = AVAudioEngine()
+
+    // MARK: - DEBUG REPRO (crash:6758740138:sleep-tap-format) — REMOVE BEFORE MERGING
+    /// Stands in for the input node's cached output format after the route or sample
+    /// rate moved (HFP headset at 8/16 kHz, AirPods, call end) — the format the field
+    /// build hands to installTap. nil = the real `outputFormat(forBus: 0)`.
+    static var debugReproCachedNodeFormat: AVAudioFormat?
     private var analyzer: SNAudioStreamAnalyzer?
     /// The hardware format the running tap was installed with.
     private var tapFormat: SleepAudioTapFormat.Snapshot?
@@ -188,7 +194,8 @@ final class SleepSoundMonitor: NSObject {
             let hardware = Self.snapshot(of: format)
             let decision = SleepAudioTapFormat.decide(
                 hardware: hardware,
-                node: Self.snapshot(of: input.outputFormat(forBus: 0)),
+                // MARK: - DEBUG REPRO (crash:6758740138:sleep-tap-format) — REMOVE BEFORE MERGING
+                node: Self.snapshot(of: Self.debugReproCachedNodeFormat ?? input.outputFormat(forBus: 0)),
                 sessionSampleRate: session.sampleRate,
                 sessionInputChannels: session.inputNumberOfChannels,
                 isInputAvailable: session.isInputAvailable
