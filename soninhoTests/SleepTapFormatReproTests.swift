@@ -30,7 +30,10 @@ struct SleepTapFormatReproTests {
             options: [.defaultToSpeaker, .mixWithOthers, .allowBluetoothHFP]
         )
         try session.setActive(true)
-        let hardware = AVAudioEngine().inputNode.inputFormat(forBus: 0)
+        // Keep the probe engine alive: a temporary AVAudioEngine is released before
+        // inputFormat(forBus:) runs and the call segfaults in AVAudioIONodeImpl::AUI().
+        let probe = AVAudioEngine()
+        let hardware = probe.inputNode.inputFormat(forBus: 0)
         try #require(hardware.sampleRate > 0, "simulator has no audio input")
 
         // A rate the hardware is NOT delivering (field: 48 kHz cached, HFP at 16 kHz).
