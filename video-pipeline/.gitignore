@@ -1,0 +1,7 @@
+# renders, caches e builds são regeneráveis — não vão pro git do app
+projects/*/renders/
+projects/*/node_modules/
+projects/*/.hyperframes/
+projects/*/snapshots/
+screens/screens-tool/.build/
+*.raw.mp3

@@ -1,0 +1,2151 @@
+{
+ "tags": {
+  "acordarcedo": {
+   "videos": "31168",
+   "views": "204130567"
+  },
+  "rotinamatinal": {
+   "videos": "39759",
+   "views": "335025531"
+  },
+  "sono": {
+   "videos": "705337",
+   "views": "6006546467"
+  },
+  "soneca": {
+   "videos": "49847",
+   "views": "427580406"
+  },
+  "despertador": {
+   "videos": "54545",
+   "views": "1597369065"
+  },
+  "ciclodosono": {
+   "videos": "719",
+   "views": "23931477"
+  },
+  "dicasdesono": {
+   "videos": "2619",
+   "views": "17869587"
+  },
+  "higienedosono": {
+   "videos": "7314",
+   "views": "81429385"
+  },
+  "acordar5damanha": {
+   "videos": "55",
+   "views": "757596"
+  },
+  "sonoprofundo": {
+   "videos": "8814",
+   "views": "129998343"
+  },
+  "dormirbem": {
+   "videos": "69097",
+   "views": "546550417"
+  },
+  "qualidadedosono": {
+   "videos": "9272",
+   "views": "35704260"
+  },
+  "inerciadosono": {
+   "videos": "7",
+   "views": "13668"
+  },
+  "acordarcansado": {
+   "videos": "125",
+   "views": "780774"
+  },
+  "despertadorinteligente": {
+   "videos": "228",
+   "views": "897638"
+  },
+  "fasesdosono": {
+   "videos": "170",
+   "views": "1334238"
+  },
+  "calculadoradosono": {
+   "videos": "24",
+   "views": "781481"
+  },
+  "morningroutine": {
+   "videos": "7190203",
+   "views": "82139930426"
+  },
+  "sleeptok": {
+   "videos": "93897",
+   "views": "1527601505"
+  },
+  "sleepcycle": {
+   "videos": "6494",
+   "views": "1230112149"
+  },
+  "sleepinertia": {
+   "videos": "720",
+   "views": "31323140"
+  },
+  "snooze": {
+   "videos": "157432",
+   "views": "2031970831"
+  },
+  "dicasdesaude": {
+   "videos": "135334",
+   "views": "4247067707"
+  },
+  "produtividade": {
+   "videos": "350552",
+   "views": "1741806253"
+  },
+  "sonoleve": {
+   "videos": "1095",
+   "views": "5036949"
+  }
+ },
+ "discover": {
+  "como acordar cedo": {
+   "status": 200,
+   "detail": "{\"id\":\"1710414829059\",\"createTime\":\"1777503209\",\"uniqueWord\":\"como-acordar-cedo\",\"formattedWord\":\"como acordar cedo\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "como acordar cedo dormindo tarde": {
+   "status": 200,
+   "detail": "{\"id\":\"1651979772931\",\"createTime\":\"1770399376\",\"uniqueWord\":\"como-acordar-cedo-dormindo-tarde\",\"formattedWord\":\"como acordar cedo dormindo tarde\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "como acordar sem sono": {
+   "status": 200,
+   "detail": "{\"id\":\"650731019267\",\"createTime\":\"1760995463\",\"uniqueWord\":\"como-acordar-sem-sono\",\"formattedWord\":\"como acordar sem sono\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "como parar de apertar soneca": {
+   "status": 301
+  },
+  "como acordar cedo e não voltar a dormir": {
+   "status": 301
+  },
+  "despertador para quem tem sono pesado": {
+   "status": 200,
+   "detail": "{\"id\":\"1641178961923\",\"createTime\":\"1768849237\",\"uniqueWord\":\"despertador-para-quem-tem-sono-pesado\",\"formattedWord\":\"despertador para quem tem sono pesado\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "app despertador que te obriga a levantar": {
+   "status": 200,
+   "detail": "{\"id\":\"1634828577027\",\"createTime\":\"1767555884\",\"uniqueWord\":\"app-despertador-que-te-obriga-a-levantar\",\"formattedWord\":\"app despertador que te obriga a levantar\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "despertador inteligente": {
+   "status": 301
+  },
+  "acordar cansado mesmo dormindo bem": {
+   "status": 301
+  },
+  "por que acordo cansado": {
+   "status": 301
+  },
+  "ciclo do sono 90 minutos": {
+   "status": 301
+  },
+  "calculadora do sono": {
+   "status": 200
+  },
+  "calculadora do sono realmente funciona": {
+   "status": 301
+  },
+  "inércia do sono": {
+   "status": 301
+  },
+  "sono leve e sono profundo": {
+   "status": 301
+  },
+  "qual sono é melhor rem ou profundo": {
+   "status": 301
+  },
+  "fases do sono": {
+   "status": 301
+  },
+  "rotina matinal": {
+   "status": 200,
+   "detail": "{\"id\":\"1711623414531\",\"createTime\":\"1777416765\",\"uniqueWord\":\"rotina-matinal\",\"formattedWord\":\"rotina matinal\",\"pageType\":7,\"nlpLanguage\":\"pt\""
+  },
+  "acordar 5 da manhã": {
+   "status": 301
+  },
+  "por que a soneca do iphone é 9 minutos": {
+   "status": 301
+  },
+  "é normal acordar antes do despertador": {
+   "status": 301
+  },
+  "dormir 6 horas por dia é suficiente": {
+   "status": 301
+  },
+  "horário para dormir e acordar": {
+   "status": 301
+  },
+  "acordar com luz natural": {
+   "status": 301
+  },
+  "não consigo acordar com despertador": {
+   "status": 301
+  }
+ },
+ "youtube": {
+  "como acordar cedo": {
+   "all": [
+    {
+     "title": "APRENDA A ACORDAR CEDO COM ESSA TÉCNICA / RENATO CARIANI",
+     "views": "109.593 visualizações",
+     "age": "há 4 anos",
+     "channel": "Click Maromba ",
+     "len": "3:29"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Como ficar viciado em acordar cedo",
+     "views": "137.012 visualizações",
+     "age": "há 1 mês",
+     "channel": "Pedro Cooke",
+     "len": "21:04"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "Como acordar cedo sem ficar cansado |  6 práticas matinais",
+     "views": "328.238 visualizações",
+     "age": "há 1 ano",
+     "channel": "Bárbara Torres",
+     "len": "15:38"
+    },
+    {
+     "title": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "views": "398.088 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:59"
+    },
+    {
+     "title": "Como acordar CEDO e ter ENERGIA o DIA TODO (mesmo dormindo pouco)",
+     "views": "766.893 visualizações",
+     "age": "há 10 meses",
+     "channel": "Bem Facin",
+     "len": "6:02"
+    },
+    {
+     "title": "Não consigo acordar cedo e sempre desisto o que começo + como ter constância e ter tempo para mim?",
+     "views": "156.913 visualizações",
+     "age": "há 2 anos",
+     "channel": "Vanessa Lino",
+     "len": "18:02"
+    },
+    {
+     "title": "MUZY, COMO ACORDAR CEDO E DORMIR BEM? | MUZY EXPLICA",
+     "views": "82.211 visualizações",
+     "age": "há 4 anos",
+     "channel": "Muzy Explica",
+     "len": "1:27"
+    },
+    {
+     "title": "COMO SER VICIADA EM ACORDAR CEDO",
+     "views": "140.699 visualizações",
+     "age": "há 4 meses",
+     "channel": "Lara Santana",
+     "len": "27:54"
+    },
+    {
+     "title": "Como acordar cedo SEM ficar cansada o resto do dia",
+     "views": "69.546 visualizações",
+     "age": "há 1 mês",
+     "channel": "Thamara Geysa",
+     "len": "21:12"
+    },
+    {
+     "title": "Como ficar viciada em acordar cedo",
+     "views": "18.201 visualizações",
+     "age": "há 2 meses",
+     "channel": "Mariana Santos",
+     "len": "13:51"
+    }
+   ]
+  },
+  "como acordar cedo dormindo tarde": {
+   "all": [
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "🚨 Por Que Você NÃO Consegue Acordar Cedo? A Verdade que Está Te Sabotando",
+     "views": "20.425 visualizações",
+     "age": "há 3 anos",
+     "channel": "Julio Pereira - Neurocirurgião",
+     "len": "5:06"
+    },
+    {
+     "title": "Por Que Não Consigo Acordar Cedo E Disposto Todos Os Dias? O Que Fazer Para Dormir E Acordar Cedo?",
+     "views": "2.222 visualizações",
+     "age": "há 1 ano",
+     "channel": "Dr. Hélio Brasileiro - Otorrino e Médico do Sono.",
+     "len": "8:27"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO",
+     "views": "836.183 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:37"
+    },
+    {
+     "title": "APRENDA A ACORDAR CEDO COM ESSA TÉCNICA / RENATO CARIANI",
+     "views": "109.593 visualizações",
+     "age": "há 4 anos",
+     "channel": "Click Maromba ",
+     "len": "3:29"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    },
+    {
+     "title": "COMO SER VICIADA EM ACORDAR CEDO",
+     "views": "140.699 visualizações",
+     "age": "há 4 meses",
+     "channel": "Lara Santana",
+     "len": "27:54"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    },
+    {
+     "title": "Como dormir POUCO e acordar SEM SONO (sem café) | Tudo Explicadim",
+     "views": "784.881 visualizações",
+     "age": "há 8 meses",
+     "channel": "Tudo Explicadim",
+     "len": "6:06"
+    },
+    {
+     "title": "Existe horário ideal para dormir e acordar? | Dra Maryna Landim",
+     "views": "93.225 visualizações",
+     "age": "há 5 anos",
+     "channel": "Dra. Maryna Landim Borges",
+     "len": "3:18"
+    },
+    {
+     "title": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "views": "398.088 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:59"
+    }
+   ]
+  },
+  "como acordar sem sono": {
+   "all": [
+    {
+     "title": "COMO ACORDAR SEM SONO",
+     "views": "836.183 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:37"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO | Cortes Lutz Podcast",
+     "views": "2.246.565 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:08"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO E COM DISPOSIÇÃO",
+     "views": "453.211 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:14"
+    },
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "Como dormir POUCO e acordar SEM SONO (sem café) | Tudo Explicadim",
+     "views": "784.881 visualizações",
+     "age": "há 8 meses",
+     "channel": "Tudo Explicadim",
+     "len": "6:06"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Como acordar CEDO e ter ENERGIA o DIA TODO (mesmo dormindo pouco)",
+     "views": "766.893 visualizações",
+     "age": "há 10 meses",
+     "channel": "Bem Facin",
+     "len": "6:02"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    },
+    {
+     "title": "Como acordar cedo SEM ficar cansada o resto do dia",
+     "views": "69.546 visualizações",
+     "age": "há 1 mês",
+     "channel": "Thamara Geysa",
+     "len": "21:12"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO | feat. Emma Colchões",
+     "views": "45.709 visualizações",
+     "age": "há 1 ano",
+     "channel": "Lisa Guerra ",
+     "len": "19:19"
+    },
+    {
+     "title": "Como acordar mais cedo? Confira 5 dicas práticas para vencer a \"soneca\"",
+     "views": "2.435 visualizações",
+     "age": "há 2 anos",
+     "channel": "Tais Rezende • Psicogerontologia",
+     "len": "8:54"
+    },
+    {
+     "title": "COMO SE ACOSTUMAR A ACORDAR CEDO? 😴",
+     "views": "33.248 visualizações",
+     "age": "há 1 ano",
+     "channel": "Paulo Muzy",
+     "len": "0:55"
+    }
+   ]
+  },
+  "como parar de apertar soneca": {
+   "all": [
+    {
+     "title": "Dica para parar de apertar o botão soneca",
+     "views": "3.705 visualizações",
+     "age": "há 4 anos",
+     "channel": "THAIS GODINHO - Produtividade Compassiva",
+     "len": "1:14"
+    },
+    {
+     "title": "Como acordar mais cedo? Confira 5 dicas práticas para vencer a \"soneca\"",
+     "views": "2.435 visualizações",
+     "age": "há 2 anos",
+     "channel": "Tais Rezende • Psicogerontologia",
+     "len": "8:54"
+    },
+    {
+     "title": "Como Acordar Cedo Sem Apertar o Botão Soneca",
+     "views": "18.779 visualizações",
+     "age": "há 8 anos",
+     "channel": "Zona de Progresso",
+     "len": "5:52"
+    },
+    {
+     "title": "Saiba como o botão soneca pode ser prejudicial para o seu sono!",
+     "views": "1.593 visualizações",
+     "age": "há 3 anos",
+     "channel": "Brain School by INBS",
+     "len": "0:43"
+    },
+    {
+     "title": "Modo SONECA do DESPERTADOR: FAZ MAL?",
+     "views": "39.443 visualizações",
+     "age": "há 3 anos",
+     "channel": "Olá, Ciência!",
+     "len": "0:37"
+    },
+    {
+     "title": "DICAS PARA NÃO APERTAR O BOTÃO SONECA",
+     "views": "84 visualizações",
+     "age": "há 3 anos",
+     "channel": "CRONOSUL | Clínica de Psicologia do Sono",
+     "len": "1:09"
+    },
+    {
+     "title": "Como Parar de Apertar o Botão Soneca",
+     "views": "158 visualizações",
+     "age": "há 5 anos",
+     "channel": "Online Expert",
+     "len": "3:41"
+    },
+    {
+     "title": "Como parar de apertar o botão soneca para sempre",
+     "views": "108.938 visualizações",
+     "age": "há 10 anos",
+     "channel": "Simpletivity",
+     "len": "3:59"
+    },
+    {
+     "title": "PARE de apertar o botão soneca! | Nutricionista Maiara Lima",
+     "views": "108 visualizações",
+     "age": "há 3 anos",
+     "channel": "Nutricionista Maiara Lima",
+     "len": "2:36"
+    },
+    {
+     "title": "Você ativa diariamente o botão soneca? (RENATO CARIANI)",
+     "views": "517 visualizações",
+     "age": "há 2 anos",
+     "channel": "Vida Fit Motivação",
+     "len": "0:30"
+    },
+    {
+     "title": "Por que o botão \"SONECA\" do despertador está DESTRUINDO seu dia?",
+     "views": "1.235 visualizações",
+     "age": "há 6 meses",
+     "channel": "Brother Explica",
+     "len": "10:44"
+    },
+    {
+     "title": "SONECA IDEAL EM APENAS 30 MINUTOS",
+     "views": "4.492 visualizações",
+     "age": "há 3 anos",
+     "channel": "AnsiedadeNula",
+     "len": "0:51"
+    }
+   ]
+  },
+  "como acordar cedo e não voltar a dormir": {
+   "all": [
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO",
+     "views": "836.183 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:37"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Como sair da cama assim que o despertador toca – Como sair da cama assim que acordar",
+     "views": "66.697 visualizações",
+     "age": "há 3 anos",
+     "channel": "Geronimo Theml",
+     "len": "8:42"
+    },
+    {
+     "title": "APRENDA A ACORDAR CEDO COM ESSA TÉCNICA / RENATO CARIANI",
+     "views": "109.593 visualizações",
+     "age": "há 4 anos",
+     "channel": "Click Maromba ",
+     "len": "3:29"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    },
+    {
+     "title": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "views": "398.088 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:59"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    },
+    {
+     "title": "Como acordar cedo (e não voltar a dormir) ⏰",
+     "views": "800 visualizações",
+     "age": "há 1 ano",
+     "channel": "Flynow - Produtividade, Hábitos e Metas",
+     "len": "8:16"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO E COM DISPOSIÇÃO",
+     "views": "453.211 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:14"
+    },
+    {
+     "title": "Como acordar mais cedo? Confira 5 dicas práticas para vencer a \"soneca\"",
+     "views": "2.435 visualizações",
+     "age": "há 2 anos",
+     "channel": "Tais Rezende • Psicogerontologia",
+     "len": "8:54"
+    },
+    {
+     "title": "Como dormir POUCO e acordar SEM SONO (sem café) | Tudo Explicadim",
+     "views": "784.881 visualizações",
+     "age": "há 8 meses",
+     "channel": "Tudo Explicadim",
+     "len": "6:06"
+    }
+   ]
+  },
+  "despertador para quem tem sono pesado": {
+   "all": [
+    {
+     "title": "Para quem tem Sono pesado (Alarme acorda)",
+     "views": "242.090 visualizações",
+     "age": "há 10 anos",
+     "channel": "Gustavomgd8 Pubg mobile",
+     "len": "0:30"
+    },
+    {
+     "title": "[Engraçado] Despertador para quem tem o sono pesado",
+     "views": "28.195 visualizações",
+     "age": "há 10 anos",
+     "channel": "plus Digital",
+     "len": "0:14"
+    },
+    {
+     "title": "alarme para quem tem sono pesado 💤💤💤💤💤",
+     "views": "9.177 visualizações",
+     "age": "há 4 anos",
+     "channel": "Elias11",
+     "len": "0:12"
+    },
+    {
+     "title": "Relógio despertador vibratório para Surdos e/ou Deficientes Auditivos",
+     "views": "5.860 visualizações",
+     "age": "há 6 anos",
+     "channel": "Loja do Surdo",
+     "len": "0:17"
+    },
+    {
+     "title": "ALARMA PARA GENTE QUE TEM SONO PESADO",
+     "views": "1.337 visualizações",
+     "age": "há 4 anos",
+     "channel": "abcdefghijklmnopqrstuvwxyz",
+     "len": "0:07"
+    },
+    {
+     "title": "5 DICAS PARA ACORDAR  CEDO! (SONO PESADO)",
+     "views": "2.897 visualizações",
+     "age": "há 4 anos",
+     "channel": "Lucas Brandão",
+     "len": "4:44"
+    },
+    {
+     "title": "O MELHOR Despertador de todos!!!",
+     "views": "905.384 visualizações",
+     "age": "há 8 anos",
+     "channel": "Scryng",
+     "len": "0:31"
+    },
+    {
+     "title": "Problemas para Acordar com o Despertador? Veja Essas Dicas Tecnológicas que Podem te Ajudar! #dicas",
+     "views": "33.350 visualizações",
+     "age": "há 6 anos",
+     "channel": "Mr Zoreta",
+     "len": "17:23"
+    },
+    {
+     "title": "O melhor toque de despertador 2020 confira",
+     "views": "9.143 visualizações",
+     "age": "há 6 anos",
+     "channel": "SUSURRO clipes",
+     "len": "0:12"
+    }
+   ]
+  },
+  "app despertador que te obriga a levantar": {
+   "all": [
+    {
+     "title": "O DESPERTADOR QUE TE OBRIGA A LEVANTAR",
+     "views": "1.366 visualizações",
+     "age": "há 5 anos",
+     "channel": "Lucidez Digital",
+     "len": "13:24"
+    },
+    {
+     "title": "App da Semana: Use o Alarmy para garantir que você vai conseguir levantar de manhã",
+     "views": "15.854 visualizações",
+     "age": "há 7 anos",
+     "channel": "Mundo Conectado",
+     "len": "7:07"
+    },
+    {
+     "title": "ALARMY - COM ESSE DESPERTADOR VOCÊ NUNCA MAIS VAI PERDER A HORA!",
+     "views": "1.534 visualizações",
+     "age": "há 6 anos",
+     "channel": "Carlos Severo",
+     "len": "7:20"
+    },
+    {
+     "title": "Problemas para Acordar com o Despertador? Veja Essas Dicas Tecnológicas que Podem te Ajudar! #dicas",
+     "views": "33.350 visualizações",
+     "age": "há 6 anos",
+     "channel": "Mr Zoreta",
+     "len": "17:23"
+    },
+    {
+     "title": "Os 3 Melhores Aplicativos de Despertador para Celular GRÁTIS ⏰",
+     "views": "2.488 visualizações",
+     "age": "há 10 meses",
+     "channel": "BrBrock",
+     "len": "8:31"
+    },
+    {
+     "title": "Como Colocar o Celular para Despertar? Ativar o Despertador do Celular Samsung e Outros!",
+     "views": "263.542 visualizações",
+     "age": "há 4 anos",
+     "channel": "FVCline",
+     "len": "4:00"
+    },
+    {
+     "title": "Os 5 Melhores Apps de Despertador para Android Que Realmente Te Acordam em 2026 | Nunca Mais Perc...",
+     "views": "752 visualizações",
+     "age": "há 4 meses",
+     "channel": "Tips & Tricks",
+     "len": "6:18"
+    },
+    {
+     "title": "Esse Relógio DESPERTADOR/ALARME para Smartphone tem 1 Bilhão DOWNLOADS:💢 Funções Incríveis!",
+     "views": "5.118 visualizações",
+     "age": "há 1 ano",
+     "channel": "EMDtech",
+     "len": "9:10"
+    },
+    {
+     "title": "App em Destaque: Uniqlo Wake Up",
+     "views": "2.570 visualizações",
+     "age": "há 13 anos",
+     "channel": "Adrenaline",
+     "len": "2:23"
+    },
+    {
+     "title": "Por que um despertador pode mudar a sua vida | Vida de Titã",
+     "views": "36.965 visualizações",
+     "age": "há 3 anos",
+     "channel": "Vida de Titã",
+     "len": "10:01"
+    },
+    {
+     "title": "Melhor Alarme/Lembrete de Voz para Android",
+     "views": "11.583 visualizações",
+     "age": "há 8 anos",
+     "channel": "Mailton BR",
+     "len": "2:33"
+    }
+   ]
+  },
+  "despertador inteligente": {
+   "all": [
+    {
+     "title": "Novo Echo Spot com Alexa (2024) | Despertador inteligente",
+     "views": "146 visualizações",
+     "age": "há 2 anos",
+     "channel": "Tudo Para o Futuro",
+     "len": "0:27"
+    },
+    {
+     "title": "Novo Echo Spot com Alexa (2024) | Despertador Inteligente com Som Potente e Vibrante | #lançamento",
+     "views": "4.564 visualizações",
+     "age": "há 2 anos",
+     "channel": "Produtos Kfo",
+     "len": "0:30"
+    },
+    {
+     "title": "Lenovo Smart Clock - O Relógio Despertador Inteligente",
+     "views": "7.645 visualizações",
+     "age": "há 5 anos",
+     "channel": "You Get",
+     "len": "2:59"
+    },
+    {
+     "title": "Caixa de Som Bluetooth 15W com Relógio IDALI LIFE | Despertador LED, Rádio FM, USB e Som Potente! 🔊",
+     "views": "2.123 visualizações",
+     "age": "há 6 meses",
+     "channel": "Idali Life",
+     "len": "0:32"
+    },
+    {
+     "title": "Relógio Despertador | Como Configurar, Ligar ou Desligar o Alarme? Digital LED Clock ⏰️",
+     "views": "36.195 visualizações",
+     "age": "há 1 ano",
+     "channel": "Rostone The Expert Channel",
+     "len": "2:02"
+    },
+    {
+     "title": "Relógio Despertador Xiaomi Mi Smart Clock | Unboxing",
+     "views": "13.819 visualizações",
+     "age": "há 5 anos",
+     "channel": "You Get",
+     "len": "1:54"
+    },
+    {
+     "title": "CHEGOU! A Alexa da Xiaomi? Mi Smart Clock! Um assistente pessoal que funciona em português!",
+     "views": "133.933 visualizações",
+     "age": "há 3 anos",
+     "channel": "Jersu",
+     "len": "8:38"
+    },
+    {
+     "title": "Despertadores ainda existem! Este é até uma caixa de som Bluetooth! Lenovo TS13",
+     "views": "43.502 visualizações",
+     "age": "há 4 anos",
+     "channel": "Mr Zoreta",
+     "len": "7:11"
+    },
+    {
+     "title": "Despertador inteligente. Use a Alexa e nunca mais perca a hora na sua casa inteligente",
+     "views": "538 visualizações",
+     "age": "há 1 ano",
+     "channel": "OniSmart Construções Inteligentes",
+     "len": "7:26"
+    },
+    {
+     "title": "DESPERTADOR INTELIGENTE ⏰ Xiaomi Mi Smart Clock",
+     "views": "63.509 visualizações",
+     "age": "há 4 anos",
+     "channel": "EstiloExtra Plus",
+     "len": "2:28"
+    },
+    {
+     "title": "Por que um despertador pode mudar a sua vida | Vida de Titã",
+     "views": "36.965 visualizações",
+     "age": "há 3 anos",
+     "channel": "Vida de Titã",
+     "len": "10:01"
+    },
+    {
+     "title": "Despertador com Alexa: testamos o Echo Spot",
+     "views": "4.582 visualizações",
+     "age": "há 1 ano",
+     "channel": "UOL",
+     "len": "1:54"
+    }
+   ]
+  },
+  "acordar cansado mesmo dormindo bem": {
+   "all": [
+    {
+     "title": "Por que você acorda cansado mesmo dormindo bem?",
+     "views": "58.398 visualizações",
+     "age": "há 2 anos",
+     "channel": "Saúde Base Vital",
+     "len": "0:59"
+    },
+    {
+     "title": "Por que Acordo Cansado? Saiba o que Está Atrapalhando Seu Sono",
+     "views": "23.821 visualizações",
+     "age": "há 2 anos",
+     "channel": "Neurologia e Psiquiatria",
+     "len": "5:41"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Me dê 10 MINUTOS e eu vou te ensinar como PAREI DE ACORDAR CANSADO",
+     "views": "620.478 visualizações",
+     "age": "há 11 meses",
+     "channel": "Olá, Ciência!",
+     "len": "10:49"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO E COM DISPOSIÇÃO",
+     "views": "453.211 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:14"
+    },
+    {
+     "title": "Por que você acorda cansado mesmo dormindo 8 horas.",
+     "views": "2.822 visualizações",
+     "age": "há 4 meses",
+     "channel": "Dra Maíra Soliani",
+     "len": "12:32"
+    },
+    {
+     "title": "POR ISSO VOCÊ ESTÁ SEMPRE CANSADO",
+     "views": "3.038.491 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "10:58"
+    },
+    {
+     "title": "Acordar cansado não é normal!",
+     "views": "50.374 visualizações",
+     "age": "há 6 anos",
+     "channel": "Dra. Carolina Bagattoli",
+     "len": "5:28"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO",
+     "views": "836.183 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:37"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "Como não acordar cansado?",
+     "views": "130.447 visualizações",
+     "age": "há 2 anos",
+     "channel": "Fatos Desconhecidos",
+     "len": "1:00"
+    },
+    {
+     "title": "Como acordar CEDO e ter ENERGIA o DIA TODO (mesmo dormindo pouco)",
+     "views": "766.893 visualizações",
+     "age": "há 10 meses",
+     "channel": "Bem Facin",
+     "len": "6:02"
+    }
+   ]
+  },
+  "por que acordo cansado": {
+   "all": [
+    {
+     "title": "Por que Acordo Cansado? Saiba o que Está Atrapalhando Seu Sono",
+     "views": "23.821 visualizações",
+     "age": "há 2 anos",
+     "channel": "Neurologia e Psiquiatria",
+     "len": "5:41"
+    },
+    {
+     "title": "POR ISSO VOCÊ ESTÁ SEMPRE CANSADO",
+     "views": "3.038.491 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "10:58"
+    },
+    {
+     "title": "Por Que Você Está SEMPRE CANSADO? (Mesmo Dormindo 8h)",
+     "views": "64.117 visualizações",
+     "age": "há 9 meses",
+     "channel": "só um rabisco",
+     "len": "5:35"
+    },
+    {
+     "title": "Acordar cansado não é normal!",
+     "views": "50.374 visualizações",
+     "age": "há 6 anos",
+     "channel": "Dra. Carolina Bagattoli",
+     "len": "5:28"
+    },
+    {
+     "title": "Entenda porque você acorda cansado - por Márcia Fernandes",
+     "views": "754.930 visualizações",
+     "age": "há 7 anos",
+     "channel": "Marcia Sensitiva",
+     "len": "2:49"
+    },
+    {
+     "title": "CANSAÇO EXCESSIVO: 8 causas para o CANSAÇO e FADIGA!",
+     "views": "630.086 visualizações",
+     "age": "há 3 anos",
+     "channel": "O Seu Cardiologista - Dr. Mozar Suzigan",
+     "len": "12:03"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "Você acorda cansado? - Essas dicas são para você!",
+     "views": "45.805 visualizações",
+     "age": "há 5 anos",
+     "channel": "Thiago C Amorim",
+     "len": "8:21"
+    },
+    {
+     "title": "Por que quando eu durmo demais acordo cansado?",
+     "views": "252 visualizações",
+     "age": "há 6 anos",
+     "channel": "Dr. Bruno Pitanga",
+     "len": "3:03"
+    },
+    {
+     "title": "5 Coisas que Fazem Você se Sentir Sempre TÃO CANSADO",
+     "views": "176.712 visualizações",
+     "age": "há 11 meses",
+     "channel": "Nathan M.B.C",
+     "len": "14:04"
+    },
+    {
+     "title": "É por ISSO que você VIVE CANSADO",
+     "views": "3.819.676 visualizações",
+     "age": "há 3 anos",
+     "channel": "NeuroVox",
+     "len": "58:34"
+    },
+    {
+     "title": "O que fazer se já acordo cansado? Psicólogo ensina",
+     "views": "950 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eurekka",
+     "len": "3:48"
+    }
+   ]
+  },
+  "ciclo do sono 90 minutos": {
+   "all": [
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "Como dormir POUCO e acordar SEM SONO (sem café) | Tudo Explicadim",
+     "views": "784.881 visualizações",
+     "age": "há 8 meses",
+     "channel": "Tudo Explicadim",
+     "len": "6:06"
+    },
+    {
+     "title": "Pare de Acordar Cansado! Protocolo dos 90 minutos.",
+     "views": "213 visualizações",
+     "age": "há 1 ano",
+     "channel": "Resumo Da Vida",
+     "len": "2:59"
+    },
+    {
+     "title": "Sono | Mude Seu Modo de Dormir em 90 Minutos - Resumo",
+     "views": "1.279 visualizações",
+     "age": "há 3 anos",
+     "channel": "Já Li - Leticia Léhn",
+     "len": "25:18"
+    },
+    {
+     "title": "Como Dormir Melhor: A Regra dos 90 Minutos e os Segredos do Sono Perfeito",
+     "views": "13.366 visualizações",
+     "age": "há 1 ano",
+     "channel": "Tengo un Plan",
+     "len": "5:31"
+    },
+    {
+     "title": "Sleep Cycle D (90 Minutes) - The Best Binaural Beats - Sleep How You Want",
+     "views": "138.746 visualizações",
+     "age": "há 6 anos",
+     "channel": "Jody Hatton's Videos",
+     "len": "1:30:01"
+    },
+    {
+     "title": "Siesta guiada de 90 minutos: ciclo de sueño completo para un descanso reparador (español de España)",
+     "views": "144 visualizações",
+     "age": "há 2 meses",
+     "channel": "La madriguera de Ava",
+     "len": "1:30:10"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    },
+    {
+     "title": "Ciclo Fisiológico do Sono (90 Min): Delta Lento 0.8 Hz a REM 7.8 Hz | Portadora 108 [Áudio Contínuo]",
+     "views": "26 visualizações",
+     "age": "há 1 mês",
+     "channel": "Neuro Deep States",
+     "len": "1:30:07"
+    },
+    {
+     "title": "A regra de sono de 90 minutos explicada",
+     "views": "1.797 visualizações",
+     "age": "há 3 sem.",
+     "channel": "Versatile",
+     "len": "1:03"
+    },
+    {
+     "title": "[INICIANTE] Sons Binaurais para Dormir Melhor (Ciclo de Sono de 90 Minutos) #sonoprofundo #insônia",
+     "views": "7 visualizações",
+     "age": "há 6 meses",
+     "channel": "bruno liberdade",
+     "len": "1:30:01"
+    }
+   ]
+  },
+  "calculadora do sono": {
+   "all": [
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    }
+   ]
+  },
+  "calculadora do sono realmente funciona": {
+   "all": [
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    },
+    {
+     "title": "Quais são as 4 FASES DO SONO | DR. GUILHERME MENDONÇA [NEUROLOGISTA]",
+     "views": "31.491 visualizações",
+     "age": "há 5 anos",
+     "channel": "CORTES DO SAPIENS CAST [OFICIAL]",
+     "len": "3:04"
+    },
+    {
+     "title": "Como Testar A Eficiência Do Sono - Aprenda Aqui.",
+     "views": "1.183 visualizações",
+     "age": "há 4 anos",
+     "channel": "Dr. Hélio Brasileiro - Otorrino e Médico do Sono.",
+     "len": "8:59"
+    }
+   ]
+  },
+  "inércia do sono": {
+   "all": [
+    {
+     "title": "Saiba o que é a inércia do sono",
+     "views": "1.687 visualizações",
+     "age": "há 4 anos",
+     "channel": "Fala Brasil",
+     "len": "4:23"
+    },
+    {
+     "title": "Inércia do Sono: Mau Humor Matinal e Lentidão",
+     "views": "4.103 visualizações",
+     "age": "há 5 anos",
+     "channel": "Regenerati - Dr. Willian Rezende",
+     "len": "13:22"
+    },
+    {
+     "title": "Inércia do sono #misterio #sonhos #curiosidades",
+     "views": "73.460 visualizações",
+     "age": "há 2 meses",
+     "channel": "Felipe Terrir",
+     "len": "0:11"
+    },
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "Como dormir POUCO e acordar SEM SONO (sem café) | Tudo Explicadim",
+     "views": "784.881 visualizações",
+     "age": "há 8 meses",
+     "channel": "Tudo Explicadim",
+     "len": "6:06"
+    },
+    {
+     "title": "VOCÊ É DO TIPO DE PESSOA COM AQUELA INDISPOSIÇÃO PELA MANHÃ? INÉRCIA DO SONO -SAIBA COMO MUDAR ISSO!",
+     "views": "1.121 visualizações",
+     "age": "há 3 anos",
+     "channel": "RÔMULO MONTEIRO",
+     "len": "4:40"
+    },
+    {
+     "title": "A INÉRCIA do SONO 💤 #neurociência #neurocoisas #cérebrohumano",
+     "views": "1.649 visualizações",
+     "age": "há 1 ano",
+     "channel": "Neurocosas",
+     "len": "1:00"
+    },
+    {
+     "title": "Sono Polifásico e Inercia do Sono.",
+     "views": "426 visualizações",
+     "age": "há 6 anos",
+     "channel": "Rodrigo Fanhoni",
+     "len": "5:04"
+    },
+    {
+     "title": "Inércia do sono: por que você não consegue levantar e como resolver isso",
+     "views": "6.102 visualizações",
+     "age": "há 1 ano",
+     "channel": "Dr. Alexandre Olmos ",
+     "len": "1:24"
+    },
+    {
+     "title": "O QUE É SONO POLIFÁSICO? #shorts",
+     "views": "191.274 visualizações",
+     "age": "há 4 anos",
+     "channel": "Bruno Perini - Você MAIS Rico",
+     "len": "0:55"
+    },
+    {
+     "title": "Como Reprogramar Seu Cérebro Contra a Inércia Matinal! #psicologia #mindset #dormir #preguiça #wave",
+     "views": "1.682 visualizações",
+     "age": "há 1 ano",
+     "channel": "WAVE",
+     "len": "1:08"
+    },
+    {
+     "title": "Por que você acorda sempre cansado? (A Ciência da Inércia do Sono) A Psicologia Explica",
+     "views": "42 visualizações",
+     "age": "há 2 meses",
+     "channel": "Engrenagem_Pisiquica",
+     "len": "2:23"
+    }
+   ]
+  },
+  "sono leve e sono profundo": {
+   "all": [
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "Tenho Sono Leve e Acordo Cansado - [Diário do Sono - Tratamento Para Insônia]",
+     "views": "4.182 visualizações",
+     "age": "há 5 anos",
+     "channel": "Diário do Sono",
+     "len": "3:45"
+    },
+    {
+     "title": "COMO ATINGIR UM SONO REPARADOR?",
+     "views": "771.753 visualizações",
+     "age": "há 6 anos",
+     "channel": "Dr. Lair Ribeiro Oficial",
+     "len": "0:58"
+    },
+    {
+     "title": "SONO PROFUNDO & CURA EMOCIONAL ➤ MÚSICA RELAXANTE | PAZ INTERIOR | 1Hz FREQUÊNCIA DELTA",
+     "views": "7.439.226 visualizações",
+     "age": "Transmitido há 5 anos",
+     "channel": "Relaxar",
+     "len": "11:55:00"
+    },
+    {
+     "title": "As Fases do Sono; Não Consigo Entrar No Sono Profundo",
+     "views": "17.522 visualizações",
+     "age": "há 4 anos",
+     "channel": "Diário do Sono",
+     "len": "13:45"
+    },
+    {
+     "title": "Música Para Dormir e Descansar a Mente - Sono Tranquilo e Profundo",
+     "views": "21.794.580 visualizações",
+     "age": "há 4 anos",
+     "channel": "Cassio Toledo",
+     "len": null
+    },
+    {
+     "title": "QUAL É A DIFERENÇA ENTRE O SONO REM E SONO PROFUNDO? NEUROCIENTISTA EXPLICA - IRONCAST CORTES",
+     "views": "39.657 visualizações",
+     "age": "há 3 anos",
+     "channel": "CarianiTV",
+     "len": "6:44"
+    },
+    {
+     "title": "999HZ, FREQUÊNCIA PARA SONO PROFUNDO E REPARADOR, CURA ESPIRITUAL, EMOCIONAL MENTAL E FÍSICA!",
+     "views": "2.208.157 visualizações",
+     "age": "há 3 anos",
+     "channel": "Sons da Consciência",
+     "len": "5:27:08"
+    },
+    {
+     "title": "MÚSICA PARA SONO PROFUNDO E CURA MILAGROSA 432Hz  DORMIR RAPIDAMENTE e RELAXAMENTO PROFUNDO",
+     "views": "37.290.020 visualizações",
+     "age": "há 8 anos",
+     "channel": "Clube de Meditação e Meditaclube",
+     "len": "3:06:54"
+    },
+    {
+     "title": "Quais são as 4 FASES DO SONO | DR. GUILHERME MENDONÇA [NEUROLOGISTA]",
+     "views": "31.491 visualizações",
+     "age": "há 5 anos",
+     "channel": "CORTES DO SAPIENS CAST [OFICIAL]",
+     "len": "3:04"
+    },
+    {
+     "title": "MEDITAÇÃO PARA DORMIR: SONO PROFUNDO EM POUCOS MINUTOS",
+     "views": "6.940.194 visualizações",
+     "age": "há 5 anos",
+     "channel": "Meditar para Despertar",
+     "len": "1:05:01"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    }
+   ]
+  },
+  "qual sono é melhor rem ou profundo": {
+   "all": [
+    {
+     "title": "QUAL É A DIFERENÇA ENTRE O SONO REM E SONO PROFUNDO? NEUROCIENTISTA EXPLICA - IRONCAST CORTES",
+     "views": "39.659 visualizações",
+     "age": "há 3 anos",
+     "channel": "CarianiTV",
+     "len": "6:44"
+    },
+    {
+     "title": "SONO PROFUNDO vs. SONO REM",
+     "views": "11.376 visualizações",
+     "age": "há 1 mês",
+     "channel": "Paulo Muzy",
+     "len": "0:44"
+    },
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "O Que É O Sono REM - Você fica paralisado, Só Os Olhos Movem [Diário do Sono]",
+     "views": "26.311 visualizações",
+     "age": "há 6 anos",
+     "channel": "Diário do Sono",
+     "len": "2:38"
+    },
+    {
+     "title": "Quais são as 4 FASES DO SONO | DR. GUILHERME MENDONÇA [NEUROLOGISTA]",
+     "views": "31.491 visualizações",
+     "age": "há 5 anos",
+     "channel": "CORTES DO SAPIENS CAST [OFICIAL]",
+     "len": "3:04"
+    },
+    {
+     "title": "Neurocientista explica o que é o sono REM | Eslen Delanogare",
+     "views": "6.614 visualizações",
+     "age": "há 2 anos",
+     "channel": "Sinapse",
+     "len": "0:27"
+    },
+    {
+     "title": "SONO REM E E NÃO REM - A IMPORTANCIA DOS ESTAGIOS DO SONO",
+     "views": "1.828 visualizações",
+     "age": "há 1 ano",
+     "channel": "Cuidando da Memória",
+     "len": "9:41"
+    },
+    {
+     "title": "Sono profundo vs. sono REM: o que seu corpo realmente precisa",
+     "views": "2.349 visualizações",
+     "age": "há 1 ano",
+     "channel": "Dr. Mike Hart",
+     "len": "0:57"
+    },
+    {
+     "title": "O QUE ACONTECE quando a gente DORME: Fisiologia do SONO no ADULTO",
+     "views": "49.971 visualizações",
+     "age": "há 4 anos",
+     "channel": "Anatomia e etc. com Natalia Reinecke",
+     "len": "8:27"
+    },
+    {
+     "title": "Tudo sobre o sono REM com Dr. Barakat",
+     "views": "448 visualizações",
+     "age": "há 3 anos",
+     "channel": "RAPHAEL D’ARC",
+     "len": "0:53"
+    },
+    {
+     "title": "o que é o sono REM? Eslen Delanogare e Paulo Muzy",
+     "views": "1.223 visualizações",
+     "age": "há 3 anos",
+     "channel": "Reset Inteligência",
+     "len": "6:52"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    }
+   ]
+  },
+  "fases do sono": {
+   "all": [
+    {
+     "title": "ENTENDA OS CICLOS DO SONO EM 4 MINUTOS",
+     "views": "48.276 visualizações",
+     "age": "há 3 anos",
+     "channel": "Dr. Hiroki Shinkai",
+     "len": "4:03"
+    },
+    {
+     "title": "Quais são as 4 FASES DO SONO | DR. GUILHERME MENDONÇA [NEUROLOGISTA]",
+     "views": "31.491 visualizações",
+     "age": "há 5 anos",
+     "channel": "CORTES DO SAPIENS CAST [OFICIAL]",
+     "len": "3:04"
+    },
+    {
+     "title": "Como as fases do sono são e como nos afetam",
+     "views": "6.950 visualizações",
+     "age": "há 11 meses",
+     "channel": "Leandro Twin",
+     "len": "14:49"
+    },
+    {
+     "title": "Você Conhece as 4 Fases do Sono? Entenda o Que Acontece em Cada Uma Delas",
+     "views": "1.458 visualizações",
+     "age": "há 11 meses",
+     "channel": "Dr Fabio Aurélio",
+     "len": "5:05"
+    },
+    {
+     "title": "As Fases do Sono; Não Consigo Entrar No Sono Profundo",
+     "views": "17.523 visualizações",
+     "age": "há 4 anos",
+     "channel": "Diário do Sono",
+     "len": "13:45"
+    },
+    {
+     "title": "Você conhece as fases do sono?",
+     "views": "9.994 visualizações",
+     "age": "há 4 anos",
+     "channel": "Fundación Mapfre",
+     "len": "3:47"
+    },
+    {
+     "title": "FISIOLOGIA DO SONO PARTE 1/2 [Neuro 07]",
+     "views": "93.817 visualizações",
+     "age": "há 5 anos",
+     "channel": "Manual de Fisiologia Humana",
+     "len": "11:04"
+    },
+    {
+     "title": "Fases do sono (fases não REM e REM)",
+     "views": "35.934 visualizações",
+     "age": "há 4 anos",
+     "channel": "Enf. Maria Angela Scherer",
+     "len": "5:25"
+    },
+    {
+     "title": "O QUE ACONTECE quando a gente DORME: Fisiologia do SONO no ADULTO",
+     "views": "49.971 visualizações",
+     "age": "há 4 anos",
+     "channel": "Anatomia e etc. com Natalia Reinecke",
+     "len": "8:27"
+    },
+    {
+     "title": "Todas as Fases do Sono Explicadas: O Que Seu Cérebro Faz Enquanto Você Dorme",
+     "views": "73.352 visualizações",
+     "age": "há 1 mês",
+     "channel": "Cérebro em Pauta",
+     "len": "16:31"
+    },
+    {
+     "title": "Videoaula 17 Ciclo Sono Vigília (PARTE 1)",
+     "views": "66.581 visualizações",
+     "age": "há 5 anos",
+     "channel": "MK Fisiologia",
+     "len": "18:55"
+    },
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    }
+   ]
+  },
+  "rotina matinal": {
+   "all": [
+    {
+     "title": "A ROTINA MATINAL perfeita segundo a CIÊNCIA (foco, humor e ansiedade)",
+     "views": "253.858 visualizações",
+     "age": "há 2 anos",
+     "channel": "Rafael Gratta",
+     "len": "7:03"
+    },
+    {
+     "title": "ROTINA MATINAL 6:00 DA MANHÃ | Hábitos Saudáveis e Produtivos - Dailylife #26",
+     "views": "377.860 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "22:14"
+    },
+    {
+     "title": "A Rotina Matinal Perfeita (Segundo a Ciência)",
+     "views": "87.601 visualizações",
+     "age": "há 3 meses",
+     "channel": "Pedro Cooke",
+     "len": "15:47"
+    },
+    {
+     "title": "Os Hábitos Matinais Perfeitos (comprovados pela neurociência)",
+     "views": "422.822 visualizações",
+     "age": "há 8 meses",
+     "channel": "Gabriel Conde",
+     "len": "8:38"
+    },
+    {
+     "title": "10MIN ROTINA MATINAL",
+     "views": "54.676 visualizações",
+     "age": "há 2 anos",
+     "channel": "Renato Batista",
+     "len": "10:12"
+    },
+    {
+     "title": "Fiz o Experimento da Rotina Matinal Perfeita (quase não consegui)",
+     "views": "222.447 visualizações",
+     "age": "há 8 meses",
+     "channel": "Marcelinho Barros",
+     "len": "13:36"
+    },
+    {
+     "title": "A ROTINA MATINAL perfeita NÃO vai mudar sua vida",
+     "views": "56.560 visualizações",
+     "age": "há 1 ano",
+     "channel": "Nathan M.B.C",
+     "len": "13:30"
+    },
+    {
+     "title": "A Rotina Matinal do Neurocientista Mais Famoso do Mundo",
+     "views": "68.192 visualizações",
+     "age": "há 3 meses",
+     "channel": "Zona de Progresso",
+     "len": "12:29"
+    },
+    {
+     "title": "Uma ROTINA MATINAL realista que você pode tentar",
+     "views": "229.691 visualizações",
+     "age": "há 2 anos",
+     "channel": "Nathan M.B.C",
+     "len": "13:00"
+    },
+    {
+     "title": "Rotina Matinal para SER BEM SUCEDIDO NA VIDA",
+     "views": "60.832 visualizações",
+     "age": "há 11 meses",
+     "channel": "Certificação Italo Marsili",
+     "len": "11:26"
+    },
+    {
+     "title": "Eu Criei a Rotina Matinal Cientificamente “Perfeita”",
+     "views": "398.528 visualizações",
+     "age": "há 2 meses",
+     "channel": "Victor Lelis - CLÁSSICO",
+     "len": "14:28"
+    },
+    {
+     "title": "daily vlog 🎀🖇️ | rotina matinal produtiva, pink pilates princess & wonyoungism",
+     "views": "151.956 visualizações",
+     "age": "há 11 meses",
+     "channel": "Ana Meiras",
+     "len": "20:01"
+    }
+   ]
+  },
+  "acordar 5 da manhã": {
+   "all": [
+    {
+     "title": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "views": "398.088 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:59"
+    },
+    {
+     "title": "Como acordar cedo sem ficar cansado |  6 práticas matinais",
+     "views": "328.238 visualizações",
+     "age": "há 1 ano",
+     "channel": "Bárbara Torres",
+     "len": "15:38"
+    },
+    {
+     "title": "Como Acordar Cedo Mudou Tudo: A História Que Vai Te Fazer Levantar às 5h AMANHÃ",
+     "views": "183.714 visualizações",
+     "age": "há 2 meses",
+     "channel": "Prova Viva",
+     "len": "26:25"
+    },
+    {
+     "title": "6 Motivos para acordar 5:00 da manhã | Pablo Marçal",
+     "views": "6.593 visualizações",
+     "age": "há 3 anos",
+     "channel": "Visão Águia 🦅",
+     "len": "6:00"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Acordei 5h da manhã por 100 dias e foi isso que aprendi.",
+     "views": "13.681 visualizações",
+     "age": "há 10 meses",
+     "channel": "Cesar Roberto",
+     "len": "13:32"
+    },
+    {
+     "title": "Dicas PRÁTICAS que vão MUDAR SUA ROTINA! Ep. 1: Como ACORDAR MAIS CEDO🌞✨",
+     "views": "101.981 visualizações",
+     "age": "há 5 anos",
+     "channel": "Bianca Camargo",
+     "len": "18:24"
+    },
+    {
+     "title": "APRENDA A ACORDAR CEDO COM ESSA TÉCNICA / RENATO CARIANI",
+     "views": "109.593 visualizações",
+     "age": "há 4 anos",
+     "channel": "Click Maromba ",
+     "len": "3:29"
+    },
+    {
+     "title": "A VERDADE Sobre Acordar às 5h Que NINGUÉM Te Conta",
+     "views": "169.487 visualizações",
+     "age": "há 7 meses",
+     "channel": "Evoluindo Com Ação",
+     "len": "1:02:30"
+    },
+    {
+     "title": "COMO ACORDAR às 5 da manhã mudou MINHA VIDA",
+     "views": "72.812 visualizações",
+     "age": "há 2 anos",
+     "channel": "Helena Jacques",
+     "len": "7:14"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "ACORDEI AS 5AM POR 30 DIAS | ROTINA MATINAL",
+     "views": "1.109.179 visualizações",
+     "age": "há 6 anos",
+     "channel": "Experiência Flamino",
+     "len": "13:44"
+    }
+   ]
+  },
+  "por que a soneca do iphone é 9 minutos": {
+   "all": [
+    {
+     "title": "Por que o soneca do iPhone dura 9 minutos?",
+     "views": "413 visualizações",
+     "age": "há 1 ano",
+     "channel": "Apple Esclarecido",
+     "len": "2:55"
+    },
+    {
+     "title": "Why The iPhone's Snooze Is 9 Minutes",
+     "views": "2.032.642 visualizações",
+     "age": "há 5 anos",
+     "channel": "Apple Explained",
+     "len": "2:42"
+    },
+    {
+     "title": "O Modo Soneca Tem 9 Minutos Exatos por um Motivo Inusitado",
+     "views": "29.357 visualizações",
+     "age": "há 5 anos",
+     "channel": "INCRÍVEL",
+     "len": "9:59"
+    },
+    {
+     "title": "O iOS 26 Mudou Até a Função SONECA no iPhone ",
+     "views": "13.994 visualizações",
+     "age": "há 1 ano",
+     "channel": "EntendendoiPhone",
+     "len": "5:29"
+    },
+    {
+     "title": "Você usa modo soneca no despertador?",
+     "views": "1.289 visualizações",
+     "age": "há 10 anos",
+     "channel": "Guilherme Piazzetta",
+     "len": "1:16"
+    }
+   ]
+  },
+  "é normal acordar antes do despertador": {
+   "all": [
+    {
+     "title": "Acordar ANTES do despertador é normal ou PERIGOSO? O que seu sono está gritando! ⚠️",
+     "views": "257 visualizações",
+     "age": "há 8 meses",
+     "channel": "Dr. Victor Proença",
+     "len": "10:40"
+    },
+    {
+     "title": "Acordar Antes do Alarme Não É Magia — É Mais Estranho Que Isso",
+     "views": "111 visualizações",
+     "age": "há 2 meses",
+     "channel": "Enciclopédia do Inexplicável",
+     "len": "7:25"
+    },
+    {
+     "title": "Por que você acorda  antes do despertador? - Canal Avesso",
+     "views": "7 visualizações",
+     "age": "há 2 meses",
+     "channel": "Avesso",
+     "len": "14:39"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "😱 O Seu Cérebro Acorda Antes do Despertador... E a Ciência Explica Como",
+     "views": "24 visualizações",
+     "age": "há 2 meses",
+     "channel": "Psicologia em Linhas",
+     "len": "3:39"
+    },
+    {
+     "title": "Por Que Você Acorda Antes do Despertador | Neurociência",
+     "views": "44 visualizações",
+     "age": "há 1 mês",
+     "channel": "ScannerMental",
+     "len": "11:14"
+    },
+    {
+     "title": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "views": "398.088 visualizações",
+     "age": "há 4 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:59"
+    },
+    {
+     "title": "POR QUE ÀS VEZES VOCÊ ACORDA ANTES DO DESPERTADOR? 🧠 SEU CÉREBRO PODE SABER A HORA",
+     "views": "19 visualizações",
+     "age": "há 3 sem.",
+     "channel": "Universo Curioso ",
+     "len": "7:52"
+    }
+   ]
+  },
+  "dormir 6 horas por dia é suficiente": {
+   "all": [
+    {
+     "title": "6 horas DE SONO são SUFICIENTES?! | Muzy Explica",
+     "views": "99.357 visualizações",
+     "age": "há 1 ano",
+     "channel": "Paulo Muzy",
+     "len": "9:10"
+    },
+    {
+     "title": "Quantas HORAS devemos DORMIR por dia para evitar DOENÇAS?",
+     "views": "12.820 visualizações",
+     "age": "há 3 anos",
+     "channel": "Neurologia e Psiquiatria",
+     "len": "2:14"
+    },
+    {
+     "title": "Quantas HORAS precisamos DORMIR?",
+     "views": "134.911 visualizações",
+     "age": "há 4 anos",
+     "channel": "Paulo Jubilut",
+     "len": "3:11"
+    },
+    {
+     "title": "Adultos precisam dormir em média 6 horas por dia, diz médico | LIVE CNN",
+     "views": "50.481 visualizações",
+     "age": "há 1 ano",
+     "channel": "CNN Brasil",
+     "len": "2:50"
+    },
+    {
+     "title": "Quanto tempo devemos dormir? | Coluna #42",
+     "views": "3.046.706 visualizações",
+     "age": "há 10 anos",
+     "channel": "Drauzio Varella",
+     "len": "6:34"
+    },
+    {
+     "title": "MENOS DE 6 horas POR NOITE - Veja o que acontece com seu corpo!",
+     "views": "26.812 visualizações",
+     "age": "há 5 anos",
+     "channel": "Nutricionista Patricia Leite",
+     "len": "9:44"
+    },
+    {
+     "title": "Sono: Dormir 6 Horas é Suficiente? Tire Suas Dúvidas | Saúde Entre Nós",
+     "views": "140 visualizações",
+     "age": "há 1 dia",
+     "channel": "Sua Saúde na Rede",
+     "len": "45:13"
+    },
+    {
+     "title": "¿Dormir 6 horas es suficiente? 😴 LO QUE DICE LA CIENCIA! 🚫",
+     "views": "855 visualizações",
+     "age": "há 7 meses",
+     "channel": "Cosas de la Mente 🧠 ",
+     "len": "5:40"
+    },
+    {
+     "title": "QUANTAS HORAS DE SONO ? #insonia #dormirbem #sono",
+     "views": "248.465 visualizações",
+     "age": "há 2 anos",
+     "channel": "Cuidando da Memória",
+     "len": "0:25"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    },
+    {
+     "title": "Como Dormir 6 Horas e Acordar Melhor Que 9 (A Ciência do Sono Eficiente)",
+     "views": "100.612 visualizações",
+     "age": "há 8 meses",
+     "channel": "Sr. Stickman",
+     "len": "10:56"
+    },
+    {
+     "title": "Quantas horas você precisa DORMIR por noite?",
+     "views": "4.376.002 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "1:00"
+    }
+   ]
+  },
+  "horário para dormir e acordar": {
+   "all": [
+    {
+     "title": "Existe horário ideal para dormir e acordar? | Dra Maryna Landim",
+     "views": "93.225 visualizações",
+     "age": "há 5 anos",
+     "channel": "Dra. Maryna Landim Borges",
+     "len": "3:18"
+    },
+    {
+     "title": "Calculadora do Sono - Que horas devemos dormir e acordar - Calcular hora de dormir #shorts",
+     "views": "19.754 visualizações",
+     "age": "há 5 anos",
+     "channel": "Carla Fernandes",
+     "len": "0:06"
+    },
+    {
+     "title": "Como dormir melhor... de acordo com a ciência",
+     "views": "2.271.773 visualizações",
+     "age": "há 2 anos",
+     "channel": "Ciência Todo Dia",
+     "len": "12:45"
+    },
+    {
+     "title": "Como Realmente ACORDAR SEM SONO e DESCANSADO",
+     "views": "591.288 visualizações",
+     "age": "há 2 anos",
+     "channel": "Olá, Ciência!",
+     "len": "11:20"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    },
+    {
+     "title": "AJEITE SEU CICLO DO SONO DE UMA VEZ POR TODAS",
+     "views": "149.458 visualizações",
+     "age": "há 8 anos",
+     "channel": "Eurekka",
+     "len": "2:32"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Quantas HORAS precisamos DORMIR?",
+     "views": "134.911 visualizações",
+     "age": "há 4 anos",
+     "channel": "Paulo Jubilut",
+     "len": "3:11"
+    },
+    {
+     "title": "Como Acordar Mais Cedo",
+     "views": "360.351 visualizações",
+     "age": "há 1 ano",
+     "channel": "Gustavo Tomazoli",
+     "len": "0:29"
+    },
+    {
+     "title": "Frequência para Dormir 1000 Hz 🌙 Profundamente 🌙 Dormir e Acordar Bem 🌙 Tela Preta 🌙  Enquanto Dorme",
+     "views": "11.995 visualizações",
+     "age": "há 4 anos",
+     "channel": "Frequência para Dormir",
+     "len": "8:01:12"
+    },
+    {
+     "title": "Quantas HORAS precisamos DORMIR? | MARCIO ATALLA",
+     "views": "101.386 visualizações",
+     "age": "há 2 anos",
+     "channel": "Marcio Atalla",
+     "len": "0:49"
+    },
+    {
+     "title": "O Que Fazer Para Dormir Mais Cedo e Acordar Mais Cedo e Disposto.",
+     "views": "15.911 visualizações",
+     "age": "há 2 anos",
+     "channel": "Dr. Hélio Brasileiro - Otorrino e Médico do Sono.",
+     "len": "1:01"
+    }
+   ]
+  },
+  "acordar com luz natural": {
+   "all": [
+    {
+     "title": "Sono e luz solar",
+     "views": "1.969 visualizações",
+     "age": "há 4 anos",
+     "channel": "Dr. Giorelli",
+     "len": "3:04"
+    },
+    {
+     "title": "Como REGULAR O SONO e acordar MAIS MOTIVADO (higiene do sono) | Eslen Delanogare",
+     "views": "1.660.396 visualizações",
+     "age": "há 3 anos",
+     "channel": "Motivadores de Sucesso ",
+     "len": "14:35"
+    },
+    {
+     "title": "COMO ACORDAR SEM SONO",
+     "views": "836.183 visualizações",
+     "age": "há 3 anos",
+     "channel": "Eslen Delanogare",
+     "len": "7:37"
+    },
+    {
+     "title": "Como Acordar com Energia em 5 Minutos (A Psicologia do Despertar)",
+     "views": "314 visualizações",
+     "age": "há 5 meses",
+     "channel": "Bruno Guido",
+     "len": "6:14"
+    },
+    {
+     "title": "Os 5 Melhores Despertadores de Luz Progressiva de 2025",
+     "views": "4.489 visualizações",
+     "age": "há 1 ano",
+     "channel": "PerfecTop PT",
+     "len": "4:56"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    }
+   ]
+  },
+  "não consigo acordar com despertador": {
+   "all": [
+    {
+     "title": "Como sair da cama assim que o despertador toca – Como sair da cama assim que acordar",
+     "views": "66.697 visualizações",
+     "age": "há 3 anos",
+     "channel": "Geronimo Theml",
+     "len": "8:42"
+    },
+    {
+     "title": "Por que você não consegue acordar cedo?",
+     "views": "281.176 visualizações",
+     "age": "há 3 anos",
+     "channel": "Drauzio Varella",
+     "len": "4:05"
+    },
+    {
+     "title": "🚨 Por Que Você NÃO Consegue Acordar Cedo? A Verdade que Está Te Sabotando",
+     "views": "20.425 visualizações",
+     "age": "há 3 anos",
+     "channel": "Julio Pereira - Neurocirurgião",
+     "len": "5:06"
+    },
+    {
+     "title": "Não consigo acordar cedo e sempre desisto o que começo + como ter constância e ter tempo para mim?",
+     "views": "156.913 visualizações",
+     "age": "há 2 anos",
+     "channel": "Vanessa Lino",
+     "len": "18:02"
+    },
+    {
+     "title": "Como acordar cedo (sem ficar cansado o resto do dia)",
+     "views": "1.097.922 visualizações",
+     "age": "há 2 anos",
+     "channel": "Luana Carolina",
+     "len": "22:23"
+    },
+    {
+     "title": "Por Que Não Consigo Acordar Cedo E Disposto Todos Os Dias? O Que Fazer Para Dormir E Acordar Cedo?",
+     "views": "2.222 visualizações",
+     "age": "há 1 ano",
+     "channel": "Dr. Hélio Brasileiro - Otorrino e Médico do Sono.",
+     "len": "8:27"
+    },
+    {
+     "title": "Problemas para Acordar com o Despertador? Veja Essas Dicas Tecnológicas que Podem te Ajudar! #dicas",
+     "views": "33.350 visualizações",
+     "age": "há 6 anos",
+     "channel": "Mr Zoreta",
+     "len": "17:23"
+    },
+    {
+     "title": "7 dicas inusitadas para acordar mais cedo | Oi! Seiiti Arata 190",
+     "views": "313.867 visualizações",
+     "age": "há 5 anos",
+     "channel": "Arata Academy",
+     "len": "16:20"
+    },
+    {
+     "title": "APRENDA A ACORDAR CEDO COM ESSA TÉCNICA / RENATO CARIANI",
+     "views": "109.593 visualizações",
+     "age": "há 4 anos",
+     "channel": "Click Maromba ",
+     "len": "3:29"
+    },
+    {
+     "title": "Acordar ANTES do despertador é normal ou PERIGOSO? O que seu sono está gritando! ⚠️",
+     "views": "257 visualizações",
+     "age": "há 8 meses",
+     "channel": "Dr. Victor Proença",
+     "len": "10:40"
+    },
+    {
+     "title": "Como Acordar Cedo Sem Apertar o Botão Soneca",
+     "views": "18.779 visualizações",
+     "age": "há 8 anos",
+     "channel": "Zona de Progresso",
+     "len": "5:52"
+    },
+    {
+     "title": "DESCUBRA PORQUE VOCÊ NÃO CONSEGUE ACORDAR CEDO NESSE VIDEO! * Adeus Botão Soneca* 😴",
+     "views": "26.855 visualizações",
+     "age": "há 4 anos",
+     "channel": "May Duchini",
+     "len": "6:27"
+    }
+   ]
+  }
+ }
+}

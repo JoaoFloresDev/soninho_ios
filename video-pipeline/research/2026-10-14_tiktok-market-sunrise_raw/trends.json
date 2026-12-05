@@ -1,0 +1,103 @@
+{
+ "como acordar cedo": [
+  {
+   "mean": 37.7,
+   "last8": 37.9,
+   "first8": 19.1
+  },
+  {
+   "mean": 10.4,
+   "last8": 10.4,
+   "first8": 5.2
+  },
+  {
+   "mean": 33.7,
+   "last8": 33.6,
+   "first8": 17.1
+  }
+ ],
+ "calculadora do sono": [
+  {
+   "mean": 17.9,
+   "last8": 15.1,
+   "first8": 10
+  }
+ ],
+ "despertador inteligente": [
+  {
+   "mean": 3.8,
+   "last8": 3.6,
+   "first8": 0
+  }
+ ],
+ "rotina matinal": [
+  {
+   "mean": 1.9,
+   "last8": 4.6,
+   "first8": 0
+  }
+ ],
+ "acordar cansado": [
+  {
+   "mean": 32.2,
+   "last8": 42.9,
+   "first8": 27.6
+  }
+ ],
+ "ciclo do sono": [
+  {
+   "mean": 28.8,
+   "last8": 30.8,
+   "first8": 28.4
+  }
+ ],
+ "fases do sono": [
+  {
+   "mean": 6.7,
+   "last8": 2.4,
+   "first8": 10.2
+  }
+ ],
+ "sono profundo": [
+  {
+   "mean": 79.3,
+   "last8": 77.5,
+   "first8": 74
+  }
+ ],
+ "soneca faz mal": [
+  {
+   "mean": 0.2,
+   "last8": 0,
+   "first8": 0
+  }
+ ],
+ "inércia do sono": [
+  {
+   "mean": 0.1,
+   "last8": 0.8,
+   "first8": 0
+  }
+ ],
+ "acordar 5 da manhã": [
+  {
+   "mean": 41.7,
+   "last8": 47.1,
+   "first8": 29.5
+  }
+ ],
+ "sono pesado": [
+  {
+   "mean": 67.4,
+   "last8": 72.9,
+   "first8": 54.4
+  }
+ ],
+ "despertador com desafio": [
+  {
+   "mean": 0,
+   "last8": 0,
+   "first8": 0
+  }
+ ]
+}

@@ -26,11 +26,48 @@
       "C": "79947143-224e-46bb-a674-29beff33bfa0"
     },
     "review_submission_id": "91db0375-a9f2-4e71-8a79-77663159c134",
-    "canceled_submission_v1": "72b5e149-9863-4c49-a66d-30d5eae651a0"
+    "canceled_submission_v1": "72b5e149-9863-4c49-a66d-30d5eae651a0",
+    "state": "STOPPED",
+    "startDate": "2026-09-02T21:51:16-07:00",
+    "endDate": "2026-09-11T21:00:23-07:00",
+    "trafficProportion": 50,
+    "synced_at": "2026-10-27T15:51"
   },
   "started": null,
   "winner": null,
   "notes": "v1 (mesma ordem/layout, so cor+copy) foi cancelada antes da review e substituida pela v2 no MESMO experimento ASC. Fix no GambitScreenshotKit: deviceRimGlow por plates blurred (o .shadow() carimbava placas atras de cada glifo no ImageRenderer). Start SO apos aprovacao + re-verify de checksums (LEARNINGS 35/39).",
   "submitted": "2026-09-02",
-  "state": "WAITING_FOR_REVIEW"
+  "state": "STOPPED",
+  "adopt_log": [
+    {
+      "date": "2026-10-27",
+      "changes": [
+        {
+          "field": "state",
+          "from": "WAITING_FOR_REVIEW",
+          "to": "STOPPED"
+        },
+        {
+          "field": "asc.state",
+          "from": null,
+          "to": "STOPPED"
+        },
+        {
+          "field": "asc.startDate",
+          "from": null,
+          "to": "2026-09-02T21:51:16-07:00"
+        },
+        {
+          "field": "asc.endDate",
+          "from": null,
+          "to": "2026-09-11T21:00:23-07:00"
+        },
+        {
+          "field": "asc.trafficProportion",
+          "from": null,
+          "to": 50
+        }
+      ]
+    }
+  ]
 }

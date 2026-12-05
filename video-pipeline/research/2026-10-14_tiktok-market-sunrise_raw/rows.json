@@ -1,0 +1,597 @@
+{
+ "como acordar cedo": {
+  "G": 10,
+  "TT": 10,
+  "YT": 10,
+  "Ga": 69,
+  "TTa": 180,
+  "smax": 658000,
+  "smed": 136500,
+  "Tlist": [
+   "como acordar cedo",
+   "como acordar cedo dormindo tarde",
+   "como acordar cedo sem despertador",
+   "como acordar cedo pra escola",
+   "como acordar cedo e não voltar a dormir",
+   "como acordar cedo sem sono"
+  ],
+  "Glist": [
+   "como acordar cedo",
+   "como acordar cedo mesmo dormindo tarde",
+   "como acordar cedo com disposição",
+   "como acordar cedo sem despertador"
+  ]
+ },
+ "como acordar cedo dormindo tarde": {
+  "G": 2,
+  "TT": 7,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 360000,
+  "smed": 7000,
+  "Tlist": [
+   "como acordar cedo dormindo tarde",
+   "como acordar cedo dormindo tarde sem alarme",
+   "dormindo tarde e acordando cedo",
+   "como acordar cedo dormindo tarde sem despertador",
+   "como acordar cedo dormindo tarde e com disposição",
+   "rotina dormindo cedo pra acordar cedo"
+  ],
+  "Glist": [
+   "como acordar cedo dormindo tarde",
+   "como acordar cedo dormindo tarde sem despertador",
+   "como acordar cedo mesmo dormindo tarde"
+  ]
+ },
+ "como acordar sem sono": {
+  "G": 5,
+  "TT": 9,
+  "YT": 2,
+  "Ga": 5,
+  "TTa": 93,
+  "smax": 658000,
+  "smed": 254000,
+  "Tlist": [
+   "como acordar sem sono",
+   "como acordar sem sono para escola",
+   "como acordar sem sono de manha",
+   "como acordar sem sono dormindo tarde",
+   "como acordar sem sono pra trabalhar",
+   "como acordar cedo sem sono"
+  ],
+  "Glist": [
+   "como acordar sem sono",
+   "como acordar sem sono dormindo pouco",
+   "como acordar sem sono e com disposição",
+   "como acordar sem sono de manhã"
+  ]
+ },
+ "como parar de apertar soneca": {
+  "G": 0,
+  "TT": 1,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 14000,
+  "smed": 796,
+  "Tlist": [
+   "como parar de apertar soneca",
+   "como levantar d acama sem apertar o soneca",
+   "como nao apertar o botao soneca",
+   "como espantar a preguiça"
+  ],
+  "Glist": []
+ },
+ "soneca faz mal": {
+  "G": 1,
+  "TT": 2,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "soneca faz mal",
+   "soneca faz mal despertaodr",
+   "soneca",
+   "bebê só faz soneca no colo",
+   "soneca e gi baby",
+   "soneca viraliza"
+  ],
+  "Glist": [
+   "soneca faz mal",
+   "tirar soneca faz mal",
+   "despertador soneca faz mal",
+   "botao soneca faz mal"
+  ]
+ },
+ "botão soneca": {
+  "G": 1,
+  "TT": 5,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 39000,
+  "smed": 1132,
+  "Tlist": [
+   "botão soneca",
+   "botão soneca despertador",
+   "botão soneca tok",
+   "botão soneca melhor momento",
+   "botão soneca do iphone",
+   "cadê o botão soneca"
+  ],
+  "Glist": [
+   "botão soneca",
+   "botao soneca faz mal",
+   "botao soneca iphone"
+  ]
+ },
+ "despertador para quem tem sono pesado": {
+  "G": 1,
+  "TT": 3,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 57000,
+  "smed": 11600,
+  "Tlist": [
+   "despertador para quem tem sono pesado",
+   "despertador para quem tem sono pesado app",
+   "melhor despertador para quem tem sono pesado",
+   "melhor despertador para sono pesado",
+   "despertador para quem tem sono pesado de pedra",
+   "como acordar com despertador tendo sono pesado"
+  ],
+  "Glist": [
+   "despertador para quem tem sono pesado",
+   "melhor despertador para quem tem sono pesado",
+   "despertador para quem tem sono muito pesado",
+   "despertador irritante e barulhento para quem tem sono pesado"
+  ]
+ },
+ "despertador que te obriga": {
+  "G": 1,
+  "TT": 8,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "despertador que te obriga a levantar grátis",
+   "despertador que te obriga a levantar app",
+   "despertador que te obriga",
+   "despertador que te obriga a levantar",
+   "despertador para acordar de manhã",
+   "despertador que te obriga a fazer tarefas"
+  ],
+  "Glist": [
+   "despertador que te obriga a levantar"
+  ]
+ },
+ "despertador com desafio": {
+  "G": 1,
+  "TT": 10,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "despertador com desafio",
+   "despertador com desafio gratis",
+   "despertador com desafios",
+   "despertador com desafio de tirar foto",
+   "despertador com desafio de graca",
+   "despertador com desafios matemáticos"
+  ],
+  "Glist": [
+   "despertador com desafio",
+   "desafios despertador com jogos"
+  ]
+ },
+ "despertador com conta": {
+  "G": 2,
+  "TT": 8,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "despertador com conta de matemática",
+   "despertador com contas matematicas",
+   "despertador com conta",
+   "despertador com conta de matemática gratis",
+   "despertador com conta pra desligar",
+   "despertador para acordar de manhã"
+  ],
+  "Glist": [
+   "despertador com conta matematica",
+   "despertador com conta",
+   "despertador contagem regressiva"
+  ]
+ },
+ "despertador inteligente": {
+  "G": 10,
+  "TT": 9,
+  "YT": 8,
+  "Ga": 84,
+  "TTa": 92,
+  "smax": 248000,
+  "smed": 41000,
+  "Tlist": [
+   "despertador inteligente app",
+   "despertador inteligente digital",
+   "despertador inteligentes",
+   "despertador inteligente xiaomi",
+   "despertador inteligente infantil",
+   "despertador para acordar"
+  ],
+  "Glist": [
+   "despertador inteligente",
+   "despertador inteligente garmin",
+   "despertador inteligente app",
+   "despertador inteligente xiaomi"
+  ]
+ },
+ "acordar cansado": {
+  "G": 10,
+  "TT": 8,
+  "YT": 5,
+  "Ga": 53,
+  "TTa": 76,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "acordar cansado",
+   "acordar cansado oq é",
+   "acordar cansado para trabalhar",
+   "como não acordar cansado",
+   "acordar cansado todo dia oque é",
+   "acordar cansado ansiedade"
+  ],
+  "Glist": [
+   "acordar cansado",
+   "acordar cansado o que pode ser",
+   "acordar cansado mesmo dormindo bem",
+   "acordar cansado e sem energia"
+  ]
+ },
+ "acordar cansado mesmo dormindo bem": {
+  "G": 1,
+  "TT": 1,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 494000,
+  "smed": 6416,
+  "Tlist": [
+   "dormindo tarde e acordando cedo",
+   "acordando cansado",
+   "acordar cansado mesmo dormindo bem ronco",
+   "acabei de acordar ainda nem dormir",
+   "cansado dormindo",
+   "acordar bem"
+  ],
+  "Glist": [
+   "acordar cansado mesmo dormindo bem"
+  ]
+ },
+ "ciclo do sono 90 minutos": {
+  "G": 1,
+  "TT": 2,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 1,
+  "smax": 248000,
+  "smed": 481,
+  "Tlist": [
+   "ciclo do sono 90 minutos estudo",
+   "ciclo do sono 90 minutos",
+   "ciclo de 90 minutos del sueño",
+   "ciclos de sono 90 minutos",
+   "dormir ciclos de 90 minutos",
+   "ciclo de 90 minutos"
+  ],
+  "Glist": [
+   "ciclo do sono 90 minutos",
+   "ciclo circadiano do sono 90 minutos",
+   "como funciona o ciclo do sono de 90 minutos"
+  ]
+ },
+ "calculadora do sono": {
+  "G": 10,
+  "TT": 10,
+  "YT": 1,
+  "Ga": 16,
+  "TTa": 14,
+  "smax": 42000,
+  "smed": 11350,
+  "Tlist": [
+   "Calculadora do sono",
+   "calculadora do sono it girl",
+   "calculadora do sono infantil",
+   "calculadora do sono app",
+   "calculadora do sono por idade",
+   "calculadora do sono realmente funciona"
+  ],
+  "Glist": [
+   "calculadora do sono",
+   "calculadora do sono ciclo",
+   "calculadora do sono online",
+   "calculadora do sono por idade"
+  ]
+ },
+ "inércia do sono": {
+  "G": 5,
+  "TT": 10,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 327000,
+  "smed": 872,
+  "Tlist": [
+   "inércia do sono",
+   "inércia do sono profunda",
+   "inércia do sono de tarde",
+   "inércia do sono a tarde",
+   "inércia do sono acentuada",
+   "inércia do sono é preguiça"
+  ],
+  "Glist": [
+   "inércia do sono",
+   "inércia do sono prolongada",
+   "inércia do sono sintomas",
+   "inércia do sono tratamento"
+  ]
+ },
+ "sono leve sono profundo": {
+  "G": 1,
+  "TT": 2,
+  "YT": 0,
+  "Ga": 2,
+  "TTa": 2,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "sono leve sono profundo",
+   "sono leve sono profundo e movimento ocular",
+   "como ter um sono profundo",
+   "leve do sono",
+   "asmr sono profundo",
+   "sono profundo iron master"
+  ],
+  "Glist": [
+   "sono leve sono profundo e rem",
+   "sono leve e sono profundo",
+   "sono leve e sono profundo diferença",
+   "sono leve x sono profundo"
+  ]
+ },
+ "acordar no sono rem": {
+  "G": 1,
+  "TT": 0,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "som para acordar de manhã",
+   "como acordar cedo sem sono",
+   "Como acordar sem sono",
+   "como despertar o sono",
+   "madrugar pra regular sono",
+   "sono da tarde"
+  ],
+  "Glist": [
+   "acordar no sono rem",
+   "acordar no meio do sono rem",
+   "como nao acordar no sono rem",
+   "é bom acordar no sono rem"
+  ]
+ },
+ "acordar no meio do ciclo": {
+  "G": 1,
+  "TT": 2,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "acordar no meio do ciclo",
+   "acordar no meio do ciclo do sono",
+   "ciclo de sono para acordar bem",
+   "acordar meio dia",
+   "ciclo do dia",
+   "o que significa acordar no meio da noite"
+  ],
+  "Glist": [
+   "acordar no meio do ciclo do sono",
+   "como nao acordar no meio do ciclo do sono",
+   "o que acontece se acordar no meio do ciclo do sono"
+  ]
+ },
+ "por que acordo antes do despertador": {
+  "G": 1,
+  "TT": 1,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "por que acordo antes do despertador",
+   "despertador para acordar de manhã",
+   "acordar antes do despertador",
+   "quando me acordam antes do despertador",
+   "quando eu acordo antes do despertador",
+   "tipos de pessoas acordando o despertador"
+  ],
+  "Glist": [
+   "por que acordo antes do despertador"
+  ]
+ },
+ "rotina matinal": {
+  "G": 10,
+  "TT": 9,
+  "YT": 0,
+  "Ga": 61,
+  "TTa": 222,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "rotina matinal",
+   "rotina matinal perfeita",
+   "rotina matinal produtiva",
+   "rotina matinal antes da escola",
+   "rotina matinal para escola",
+   "rotina matinal escolar"
+  ],
+  "Glist": [
+   "rotina matinal",
+   "rotina matinal perfeita",
+   "rotina matinal cientificamente perfeita",
+   "rotina matinal de sucesso"
+  ]
+ },
+ "acordar 5 da manhã": {
+  "G": 4,
+  "TT": 10,
+  "YT": 1,
+  "Ga": 3,
+  "TTa": 128,
+  "smax": 254000,
+  "smed": 12000,
+  "Tlist": [
+   "acordar 5 da manhã",
+   "acordar 5 da manhã pra escola",
+   "acordar 5 da manhã para treinar",
+   "acordar 5 da manhã meme",
+   "acordar 5 da manhã pra correr",
+   "acordar 5 da manhã trabalhar"
+  ],
+  "Glist": [
+   "acordar 5 da manhã significado",
+   "acordar 5 da manhã",
+   "acordar 5 da manhã significado espiritual",
+   "acordar 5 da manhã faz bem"
+  ]
+ },
+ "sono pesado": {
+  "G": 10,
+  "TT": 9,
+  "YT": 3,
+  "Ga": 60,
+  "TTa": 117,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "Sono pesado",
+   "sono pesado demais",
+   "sono pesado como mudar para leve",
+   "sono pesado corpo doendo",
+   "sono pesado e to tura",
+   "sono pesado e ruim"
+  ],
+  "Glist": [
+   "sono pesado",
+   "sono pesado é normal",
+   "sono pesado o que pode ser",
+   "sono pesado após almoço"
+  ]
+ },
+ "não consigo acordar com despertador": {
+  "G": 1,
+  "TT": 2,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 3,
+  "smax": 658000,
+  "smed": 43000,
+  "Tlist": [
+   "despertador para acordar de manhã",
+   "despertador para acordar para trabalhar",
+   "não consigo acordar com despertador vitro orth",
+   "não consigo acordar com despertador por causa da depressão",
+   "despertador para acordar feliz",
+   "como acordar sem despertador"
+  ],
+  "Glist": [
+   "não consigo acordar com despertador",
+   "nao consigo acordar com despertador o que fazer",
+   "porque não consigo acordar com despertador",
+   "não consigo acordar cedo com despertador"
+  ]
+ },
+ "acordar com luz": {
+  "G": 4,
+  "TT": 9,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": null,
+  "smed": null,
+  "Tlist": [
+   "acordar com luz",
+   "acordar com luz natural",
+   "acordar com luz do sol",
+   "acordar com luz na cara",
+   "acordar com luz natutal",
+   "acordar com luz do dia"
+  ],
+  "Glist": [
+   "acordar com luz natural",
+   "acordar com luz na cara",
+   "acordar com luz do sol",
+   "acordar com luz"
+  ]
+ },
+ "por que a soneca do iphone é 9 minutos": {
+  "G": 0,
+  "TT": 0,
+  "YT": 0,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 34000,
+  "smed": 5150,
+  "Tlist": [
+   "sensor da maçã do iphone",
+   "porque iphone descarrega rapido",
+   "iphone 6s em um 1minuto",
+   "que dia é aniversário do soneca",
+   "que religião o soneca é",
+   "deixei meu iphone 40 minutos"
+  ],
+  "Glist": [
+   "porque a soneca do iphone é 9 minutos"
+  ]
+ },
+ "dormir 6 horas por dia é suficiente": {
+  "G": 1,
+  "TT": 1,
+  "YT": 1,
+  "Ga": 0,
+  "TTa": 0,
+  "smax": 845000,
+  "smed": 9600,
+  "Tlist": [
+   "dormir 6 horas por dia é suficiente",
+   "dormir 7 horas por dia é suficiente",
+   "quantas horas dormir por dia",
+   "6 horas de sono é suficiente",
+   "quantas horas dormir",
+   "dormir hora"
+  ],
+  "Glist": [
+   "dormir 6 horas por dia é suficiente",
+   "dormir 6 horas e meia por dia é suficiente",
+   "dormir 6 horas é suficiente",
+   "dormir 6 horas por dia es suficiente"
+  ]
+ }
+}
