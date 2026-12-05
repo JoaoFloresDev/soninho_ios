@@ -1,3 +1,3 @@
-Thiết kế Liquid Glass mới trên iOS 26 — nhẹ hơn, rõ hơn, sinh ra cho phòng ngủ.
-Báo lại không còn mất khi mở lại ứng dụng, và âm lượng đã đặt được tôn trọng khi chạy nền.
-Sunrise Alarm giờ nói 39 ngôn ngữ.
+Thử thách báo thức mới với Sunrise Premium — lắc, gõ chữ và trí nhớ, để bạn thật sự rời khỏi giường.
+Thử thách toán vẫn miễn phí, và các thử thách đã lưu trong báo thức của bạn vẫn hoạt động bình thường.
+Sửa lỗi và cải tiến cho những buổi sáng nhẹ nhàng hơn.

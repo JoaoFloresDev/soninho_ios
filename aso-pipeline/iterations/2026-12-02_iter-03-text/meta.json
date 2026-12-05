@@ -162,11 +162,11 @@
   "approach": "single-token keywords (de-DE) + listing honesto; name/subtitle estáveis; 2 variantes isoladas para decisão do João",
   "approach_rationale": "Os campos de keyword estão em 96-99/100 e todo token segura composição rankeada (402 composições, 0 descobertas). Só o de-DE tem 4 chars livres: entra `uhr` (uhr wecker, apple-official 55). Nenhum token sai. A única alavanca com top 10 projetado em volume oficial é o name pt-BR com `despertador` (variante 1, custo: 31 composições mudam de peso). A outra alavanca mensurável é produto/listing (conversão), que depende do fix/wake-experience.",
   "rationale": "iter-01 (−35% impressões de busca US/BR/ES/MX) tirou routine/tracker e saiu junto com prints + paywall; iter-02 (−26% FR) apostou só em pop-5. Esta não remove nada rankeado, só soma onde há espaço e volume oficial, mantém name/subtitle e isola a mudança de name do BR como variante com custo explícito.",
-  "status": "staged",
+  "status": "live",
   "started_at": "2026-12-02",
   "planned_close_at": "2027-01-13",
   "actual_closed_at": null,
-  "live_at": null,
+  "live_at": "2026-12-03",
   "hypothesis": {
     "if_we_change": "de-DE keywords +uhr (aufwachen,…,sonnenaufgang → uhr,aufwachen,…,sonnenaufgang; 100/100), sem tirar token, com name/subtitle intocados nos 6 locales",
     "then_we_expect": "uhr wecker (apple-official 55) sai de OUT (251) para top 50-100 até o D28; impressões de busca DACH ≈ estáveis (14.7/dia) — posição sem impressão esperada, porque rank > #10 tem CTR ≈ 0",
@@ -435,7 +435,7 @@
   "carrier_version": {
     "version": "1.5.0",
     "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
-    "state": "PREPARE_FOR_SUBMISSION",
+    "state": "READY_FOR_SALE",
     "release_type": "AFTER_APPROVAL",
     "build": {
       "version": "15",
@@ -512,18 +512,26 @@
     "checkpoints": [
       {
         "day": 7,
-        "date": "2026-12-09",
-        "purpose": "só status de re-index (uhr wecker / wecker uhr indexaram no de?) — sem veredito, sem rollback"
+        "date": "2026-12-10",
+        "purpose": "só status de re-index (uhr wecker / wecker uhr indexaram no de?) — sem veredito, sem rollback",
+        "phase": "reindex"
       },
       {
         "day": 14,
-        "date": "2026-12-16",
-        "purpose": "1ª leitura: impressions.py compare --targets DE,AT,CH (+BR/US se variante) × outros países × mediana do controle; pull_analytics.py positions --day 14"
+        "date": "2026-12-17",
+        "purpose": "1ª leitura: impressions.py compare --targets DE,AT,CH (+BR/US se variante) × outros países × mediana do controle; pull_analytics.py positions --day 14",
+        "phase": "first_read"
+      },
+      {
+        "day": 21,
+        "date": "2026-12-24",
+        "phase": "first_read"
       },
       {
         "day": 28,
-        "date": "2026-12-30",
-        "purpose": "final: pull_analytics.py final --write-meta (+ impressions.py compare --window 28)"
+        "date": "2026-12-31",
+        "purpose": "final: pull_analytics.py final --write-meta (+ impressions.py compare --window 28)",
+        "phase": "final"
       }
     ],
     "rollback_triggers": [
@@ -535,8 +543,8 @@
       "uhr wecker ≤ #30 antes do D14 → iter-04 abre wecker mit aufgaben (49, precisa de 9 chars)",
       "variante 1 com despertador ≤ #8 no D14 → considerar relogio no subtitle do BR (relogio despertador 50)"
     ],
-    "d0_check_at": "2026-12-04",
-    "d0_check_note": "dia seguinte ao deploy (03/12). Build 15 (VALID) anexado à 1.5.0 em 03/12; submissão para review em 03/12 com release automático após aprovação. O aso-d0-recorder re-agenda até a portadora ficar READY_FOR_SALE; checkpoints D7/D14/D28 recalculados a partir do live_at."
+    "d0_check_at": null,
+    "d0_check_note": "D0 gravado 2026-12-04 pelo aso-d0-recorder: 1.5.0 READY_FOR_SALE (GET appStoreVersions); live_at 2026-12-03 = dia em que a Apple marcou a 1.5.0 Pronto para distribuição (17:39 BRT); confirmação por Sales 7* ≥ 3 da 1.5.0 pendente — relatórios Sales de 02/12 (158 linhas, 0 do Sunrise) e 03/12 (7 linhas) incompletos do lado da Apple."
   },
   "research_done": true,
   "research_files": [
@@ -619,7 +627,7 @@
       "status": "proposta — criação só quando o João escolher"
     }
   ],
-  "deployed": false,
+  "deployed": true,
   "results": {
     "baseline": null,
     "checkpoints": [],
@@ -668,5 +676,8 @@
       "pass": true,
       "result": "PASS (decided=applied=verified: 120/120 campos planejados = proposed no GET de 03/12 após o build; verifier 444/444; gate G re-rodado exit 0; age rating 9/9 respondido)"
     }
+  },
+  "metrics": {
+    "d00_baseline": "metrics/d00_baseline.json"
   }
 }

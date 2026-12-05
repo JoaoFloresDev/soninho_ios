@@ -1,3 +1,3 @@
-Neues Liquid-Glass-Design unter iOS 26 — leichter, klarer, gemacht fürs Schlafzimmer.
-Die Schlummerfunktion übersteht jetzt das erneute Öffnen der App, und die eingestellte Lautstärke gilt auch im Hintergrund.
-Sunrise Alarm spricht jetzt 39 Sprachen.
+Neue Weck-Aufgaben mit Sunrise Premium — Schütteln, Tippen und Gedächtnis, damit du wirklich aufstehst.
+Die Rechenaufgabe bleibt kostenlos, und bereits gespeicherte Aufgaben in deinen Weckern funktionieren weiter.
+Fehlerbehebungen und Verbesserungen für entspanntere Morgen.

@@ -1621,7 +1621,198 @@
   ]
  },
  "cpp": {},
- "d0": {},
+ "d0": {
+  "state": "recorded",
+  "checked_at": "2026-12-04",
+  "carrier_state": "READY_FOR_SALE",
+  "carrier": {
+   "version": "1.5.0",
+   "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
+   "appVersionState": "READY_FOR_DISTRIBUTION",
+   "app_info_id_live": "c757580b-4e34-460a-954b-f4ee88321679"
+  },
+  "live_at": "2026-12-03",
+  "live_at_source": "ASC: GET appStoreVersions 04/12 = 1.5.0 READY_FOR_SALE; dia = 03/12 (Apple marcou 'Pronto para distribuição' 03/12 17:39 BRT = 11:39 PT). Sales 7* ≥ 3 da 1.5.0: not verified — relatório Sales de 02/12 (158 linhas, 0 do Sunrise; média ~250) e de 03/12 (7 linhas no vendor inteiro) incompletos do lado da Apple; 04/12 ainda não existe. Nenhum dia com 1.5.0 no Sales até 03/12. iTunes currentVersionReleaseDate não usado.",
+  "files": {
+   "baseline": "metrics/d00_baseline.json",
+   "impressions": "metrics/d00_impressions_r14.json",
+   "positions": "metrics/2026-12-04_d00_positions.json",
+   "astro_snapshots": [
+    "research/astro_de_2026-12-04.json",
+    "research/astro_br_2026-12-04.json",
+    "metrics/2026-12-04_astro_de.json",
+    "metrics/2026-12-04_astro_br.json"
+   ],
+   "pre_deploy_fields": "research/asc_pre_deploy_snapshot_2026-12-03.json",
+   "live_fields_full": "metrics/d00_live_fields.json",
+   "market": [
+    "research/market/snapshot_at_2026-12-04.json",
+    "research/market/snapshot_br_2026-12-04.json",
+    "research/market/snapshot_ch_2026-12-04.json",
+    "research/market/snapshot_de_2026-12-04.json"
+   ]
+  },
+  "gate_exit": 0,
+  "live_fields": {
+   "ar-SA": {
+    "promotional_text": "استيقظ على الضوء لا على الفزع: اترك Sunrise مفتوحًا بجانب السرير وهو يشحن، فتتدرّج الشاشة من الأحمر إلى الأبيض الدافئ، ثم يرتفع الصوت بهدوء."
+   },
+   "ca": {
+    "promotional_text": "Desperta't amb llum, no amb un ensurt: deixa Sunrise obert a la tauleta, carregant, i la pantalla passa del vermell al blanc càlid; després, el so puja suau."
+   },
+   "cs": {
+    "promotional_text": "Probuďte se do světla, ne leknutím: nechte Sunrise otevřený na nočním stolku na nabíječce a displej se rozzáří od červené po teplou bílou, pak jemně zesílí zvuk."
+   },
+   "da": {
+    "promotional_text": "Vågn op til lys, ikke med et sæt: lad Sunrise være åben på natbordet, mens den lader, så gløder skærmen fra rød til varm hvid, og lyden stiger blidt."
+   },
+   "de-DE": {
+    "name": "Sunrise Alarm Clock: Wecker",
+    "subtitle": "Sanftes Licht, Tiefschläfer",
+    "keywords": "uhr,aufwachen,aufstehen,schlummern,mathe,mission,laut,morgen,langschläfer,schlafzyklus,sonnenaufgang",
+    "promotional_text": "Mit Licht statt Schreck aufwachen: Lass Sunrise auf dem Nachttisch offen, iPhone am Ladekabel – der Bildschirm glüht von Rot bis Warmweiß, dann steigt dein Ton sanft an."
+   },
+   "el": {
+    "promotional_text": "Ξύπνα με φως, όχι με τρομάρα: άφησε το Sunrise ανοιχτό στο κομοδίνο, στον φορτιστή, και η οθόνη περνά από κόκκινο σε ζεστό λευκό, μετά ο ήχος δυναμώνει απαλά."
+   },
+   "en-AU": {
+    "promotional_text": "Wake to light, not a jolt: leave Sunrise open on your bedside table, plugged in, and the screen glows red to warm white, then your sound softly rises."
+   },
+   "en-CA": {
+    "promotional_text": "Wake to light, not a jolt: leave Sunrise open on your nightstand, plugged in, and the screen glows red to warm white, then your sound softly rises."
+   },
+   "en-GB": {
+    "promotional_text": "Wake to light, not a jolt: leave Sunrise open on your bedside table, plugged in, and the screen glows red to warm white, then your sound softly rises."
+   },
+   "en-US": {
+    "name": "Sunrise Alarm Clock: Wake Up",
+    "subtitle": "Gentle Light, Heavy Sleepers",
+    "keywords": "gently,sunlight,fast,mission,math,puzzle,snooze,loud,sounds,dawn,sun,lamp,morning,sleep,cycle,smart",
+    "promotional_text": "Wake to light, not a jolt: leave Sunrise open on your nightstand, plugged in, and the screen glows red to warm white, then your sound softly rises."
+   },
+   "es-ES": {
+    "name": "Sunrise Alarm Clock: Alarma",
+    "subtitle": "Despertador con Luz y Misión",
+    "keywords": "reto,despertar,temprano,sueno,pesado,matematicas,reloj,fuerte,manana,dormilon,ciclo,amanecer,suave",
+    "promotional_text": "Despierta con luz, no con un sobresalto: deja Sunrise abierta en la mesita, cargando, y la pantalla pasa del rojo al blanco cálido; al final, el sonido sube suave."
+   },
+   "es-MX": {
+    "name": "Sunrise Alarm Clock: Alarma",
+    "subtitle": "Despertador con Luz y Misión",
+    "keywords": "reto,despertar,temprano,sueno,pesado,matematicas,reloj,fuerte,manana,dormilon,ciclo,amanecer,suave",
+    "promotional_text": "Despierta con luz, no con un susto: deja Sunrise abierta en el buró, cargando, y la pantalla pasa del rojo al blanco cálido; al final, el sonido sube suavecito."
+   },
+   "fi": {
+    "promotional_text": "Herää valoon, ei säpsähtäen: jätä Sunrise auki yöpöydälle laturiin, niin näyttö hehkuu punaisesta lämpimään valkoiseen ja ääni voimistuu pehmeästi."
+   },
+   "fr-CA": {
+    "promotional_text": "Réveillez-vous avec la lumière, pas en sursaut : laissez Sunrise ouvert sur la table de chevet, branché, l'écran passe du rouge au blanc chaud, puis le son monte."
+   },
+   "fr-FR": {
+    "name": "Sunrise Alarm Clock : Réveil",
+    "subtitle": "Lumière douce, sommeil lourd",
+    "keywords": "defis,leger,se lever,tot,reveiller,alarme,aube,matin,gros dormeur,fort,maths,cycle,sonnerie,mission",
+    "promotional_text": "Réveillez-vous avec la lumière, pas en sursaut : laissez Sunrise ouvert sur la table de chevet, en charge, l'écran passe du rouge au blanc chaud, puis le son monte."
+   },
+   "he": {
+    "promotional_text": "להתעורר לאור ולא בבהלה: השאירו את Sunrise פתוח על השידה, בטעינה, והמסך עובר מאדום ללבן חם, ואז הצליל מתגבר בעדינות."
+   },
+   "hi": {
+    "promotional_text": "झटके से नहीं, रोशनी से जागें: Sunrise को बेडसाइड पर चार्जिंग के दौरान खुला छोड़ें, स्क्रीन लाल से गर्म सफ़ेद होगी, फिर आवाज़ धीरे-धीरे बढ़ेगी।"
+   },
+   "hr": {
+    "promotional_text": "Probudi se uz svjetlo, a ne trzajem: ostavi Sunrise otvoren na noćnom ormariću, na punjaču, i zaslon prelazi iz crvene u toplu bijelu, a zatim se zvuk nježno pojača."
+   },
+   "hu": {
+    "promotional_text": "Ébredj fényre, ne riadalomra: hagyd nyitva a Sunrise-t az éjjeliszekrényen, töltőn, és a kijelző vörösből meleg fehérbe vált, aztán lágyan erősödik a hang."
+   },
+   "id": {
+    "promotional_text": "Bangun dengan cahaya, bukan kaget: biarkan Sunrise terbuka di samping tempat tidur sambil diisi daya, layar berpendar merah ke putih hangat, lalu suara naik pelan."
+   },
+   "it": {
+    "promotional_text": "Svegliati con la luce, non di soprassalto: lascia Sunrise aperta sul comodino, in carica, e lo schermo passa dal rosso al bianco caldo, poi il suono sale piano."
+   },
+   "ja": {
+    "promotional_text": "びくっとではなく、光で目覚める。充電しながらSunriseを開いてベッドサイドに置くと、画面が赤から温かい白へと光り、そのあとサウンドがゆっくり大きくなります。"
+   },
+   "ko": {
+    "promotional_text": "깜짝 놀라지 말고 빛으로 깨어나세요. 충전 중인 iPhone에서 Sunrise를 열어 침대 옆에 두면 화면이 빨간색에서 따뜻한 흰색으로 밝아지고, 이어서 소리가 부드럽게 커집니다."
+   },
+   "ms": {
+    "promotional_text": "Bangun dengan cahaya, bukan terkejut: biarkan Sunrise terbuka di sisi katil semasa dicas, skrin bercahaya dari merah ke putih hangat, kemudian bunyi naik perlahan."
+   },
+   "nl-NL": {
+    "promotional_text": "Word wakker met licht, niet met een schok: laat Sunrise open op je nachtkastje, aan de lader, en het scherm gloeit van rood naar warm wit; daarna zwelt je geluid aan."
+   },
+   "no": {
+    "promotional_text": "Våkn til lys, ikke med et rykk: la Sunrise være åpen på nattbordet mens den lader, så gløder skjermen fra rød til varm hvit, og lyden stiger mykt."
+   },
+   "pl": {
+    "promotional_text": "Obudź się ze światłem, nie gwałtownie: zostaw Sunrise otwartą na szafce nocnej, na ładowarce, a ekran przejdzie od czerwieni do ciepłej bieli, potem narośnie dźwięk."
+   },
+   "pt-BR": {
+    "name": "Sunrise: Alarme Despertador",
+    "subtitle": "Alarm Clock com Luz e Missões",
+    "keywords": "anti,acordar,cedo,sono,pesado,soneca,matematica,relogio,forte,alto,manha,dorminhoco,ciclo,amanhecer",
+    "promotional_text": "Acorde com luz, não com susto: deixe o Sunrise aberto na mesa de cabeceira, carregando, e a tela vai do vermelho ao branco quente; no fim, o som sobe baixinho."
+   },
+   "pt-PT": {
+    "promotional_text": "Acorde com luz, não com sobressaltos: deixe o Sunrise aberto na mesa de cabeceira, a carregar, e o ecrã passa do vermelho ao branco quente; depois, o som sobe."
+   },
+   "ro": {
+    "promotional_text": "Trezește-te cu lumină, nu tresărind: lasă Sunrise deschisă pe noptieră, la încărcat, iar ecranul trece de la roșu la alb cald, apoi sunetul crește ușor."
+   },
+   "ru": {
+    "promotional_text": "Просыпайтесь со светом, а не вздрагивая: оставьте Sunrise открытым на тумбочке, на зарядке, — экран разгорится от красного до тёплого белого, затем нарастёт звук."
+   },
+   "sk": {
+    "promotional_text": "Zobuďte sa do svetla, nie zľaknutím: nechajte Sunrise otvorený na nočnom stolíku na nabíjačke, displej sa rozžiari od červenej po teplú bielu a potom zosilnie zvuk."
+   },
+   "sv": {
+    "promotional_text": "Vakna till ljus, inte med ett ryck: lämna Sunrise öppen på nattduksbordet medan den laddar, så glöder skärmen från rött till varmt vitt och ljudet stiger mjukt."
+   },
+   "th": {
+    "promotional_text": "ตื่นด้วยแสง ไม่ใช่สะดุ้งตื่น เปิด Sunrise ค้างไว้ข้างเตียงขณะชาร์จ หน้าจอจะเรืองจากสีแดงเป็นสีขาวอบอุ่น แล้วเสียงจะค่อย ๆ ดังขึ้น"
+   },
+   "tr": {
+    "promotional_text": "İrkilerek değil, ışıkla uyanın: Sunrise'ı başucunuzda şarjdayken açık bırakın, ekran kırmızıdan sıcak beyaza parlasın, ardından sesiniz yavaşça yükselsin."
+   },
+   "uk": {
+    "promotional_text": "Прокидайтеся зі світлом, а не здригаючись: залиште Sunrise відкритим на тумбочці, на зарядці, — екран засвітиться від червоного до теплого білого, далі зросте звук."
+   },
+   "vi": {
+    "promotional_text": "Thức dậy cùng ánh sáng, không giật mình: để Sunrise mở trên tủ đầu giường khi đang sạc, màn hình chuyển từ đỏ sang trắng ấm, rồi âm thanh tăng dần."
+   },
+   "zh-Hans": {
+    "promotional_text": "用光唤醒，而不是被吓醒：充电时让 Sunrise 保持打开放在床头，屏幕会从红色亮到暖白，随后铃声轻柔升起。"
+   },
+   "zh-Hant": {
+    "promotional_text": "用光喚醒，而不是被嚇醒：充電時讓 Sunrise 保持開啟放在床頭，螢幕會從紅色亮到暖白，接著鈴聲輕柔升起。"
+   }
+  },
+  "live_fields_check": "135/135 campos planejados (39 locales: name/subtitle/keywords de 6 locales + description/promotional_text/whats_new de 39) = proposed/; texto completo em metrics/d00_live_fields.json",
+  "live_mismatch": [],
+  "checkpoints": {
+   "d7": "2026-12-10",
+   "d14": "2026-12-17",
+   "d21": "2026-12-24",
+   "d28": "2026-12-31"
+  },
+  "next_check_at": null,
+  "notes": [
+   "live_at 2026-12-03 sem confirmação por Sales: o relatório SALES/DAILY de 02/12 veio com 158 linhas (média ~250, 0 do Sunrise) e o de 03/12 com 7 linhas no vendor inteiro — incompletos do lado da Apple (re-baixados hoje: mesmo conteúdo). ensure_sales_cache nunca re-baixa arquivo existente, então _GambitStudio/cache/sales/2026-12-02.tsv.gz e 2026-12-03.tsv.gz ficam presos assim. Owner: quando a Apple reemitir, apagar esses 2 arquivos, conferir o 1º dia com ≥ 3 updates 7* da 1.5.0 e, se for ≠ 03/12, re-rodar pull_analytics.py d0 --live-at <dia> --write-meta.",
+   "d00_baseline.json: 140 instalações 1* em 03/11–02/12 (DE 12, BR 7, CH 2, AT 1); 02/12 entra com 0 do Sunrise por causa do relatório incompleto — subcontagem provável de ~1 dia, não verificado.",
+   "ONGOING request presente (7f8194b9-bc67-4f30-8018-1f4955ec6c18, stoppedDueToInactivity=false); r15 com 5 semanas (week_start 19/10–16/11) no baseline. Nenhum POST feito.",
+   "d00_impressions_r14.json: série de impressões de busca DE+AT+CH+BR 05/11–02/12, 28/28 dias (21–57/dia).",
+   "Posições D0 (Astro, lidas 04/12 = dia seguinte ao live): de uhr wecker #80 (meta baseline 251, alvo 100), wecker uhr #152, wecker fora do top 250; br despertador #25, alarme despertador #23, relogio despertador #36. Para os termos tocados o snapshot de 04/12 pode já ter re-index (uhr wecker saiu de OUT/>154 pra #80) — o 'antes' dos alvos continua sendo targets.positions.baseline_rank (Astro 25/11 + iTunes 02/12); os 147 intocados (de 92, br 55) têm o D0 limpo. O 'ganhou-posição' de por store no arquivo D0 é artefato do baseline_rank, fase reindex, sem veredito.",
+   "Astro ainda rotula o app 6758740138 como 'Slumber: Sleep Cycle Tracker' (nome antigo no Astro; appId do payload conferido).",
+   "research/asc_pre_deploy_snapshot_2026-12-03.json = name/subtitle/keywords pré-PATCH dos 6 locales de proposed/metadata (de deploy/pre_patch_editable_snapshot.json), no formato que pull_analytics.py positions lê sozinho nos D7/D14/D28.",
+   "cadence_checkpoints do pull_analytics.py gravou também D21 (2026-12-24, fase first_read) além de D7/D14/D28.",
+   "targets.baseline_method.re_measure não reescrito (campo do owner); os ranks do D0 estão em metrics/2026-12-04_d00_positions.json.",
+   "Mercado D0: snapshot de/at/ch/br com os concorrentes de research/market/snapshot_{de,br}_2026-12-02.json; at e ch não têm snapshot de 02/12 pra comparar.",
+   "Site: a linha do Sunrise em 'ASO no ar, por app' vem do meta.json (aso_verdicts.build_rows via hub.sec_pipelines) e agora mostra iter-03, no ar desde 03/12; keyword_positions.py --apps 6758740138 re-rodado (iterations[0] = iter-03 live). Não publicado."
+  ]
+ },
  "coherence": {
   "at": "2026-12-03T12:20:00-03:00",
   "final": false,

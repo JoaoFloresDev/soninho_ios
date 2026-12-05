@@ -1,0 +1,49 @@
+{
+ "source": "deploy/pre_patch_editable_snapshot.json (taken 2026-12-03T11:50:24, before PATCH), restricted to proposed/metadata locales",
+ "info_locs": {
+  "de-DE": {
+   "name": "Sunrise Alarm Clock: Wecker",
+   "subtitle": "Sanftes Licht, Tiefschläfer"
+  },
+  "en-US": {
+   "name": "Sunrise Alarm Clock: Wake Up",
+   "subtitle": "Gentle Light, Heavy Sleepers"
+  },
+  "es-ES": {
+   "name": "Sunrise Alarm Clock: Alarma",
+   "subtitle": "Despertador con Luz y Misión"
+  },
+  "es-MX": {
+   "name": "Sunrise Alarm Clock: Alarma",
+   "subtitle": "Despertador con Luz y Misión"
+  },
+  "fr-FR": {
+   "name": "Sunrise Alarm Clock : Réveil",
+   "subtitle": "Lumière douce, sommeil lourd"
+  },
+  "pt-BR": {
+   "name": "Sunrise Alarm Clock Alarme",
+   "subtitle": "Despertador com Luz e Missões"
+  }
+ },
+ "version_locs": {
+  "de-DE": {
+   "keywords": "aufwachen,aufstehen,schlummern,mathe,mission,laut,morgen,langschläfer,schlafzyklus,sonnenaufgang"
+  },
+  "en-US": {
+   "keywords": "gently,sunlight,fast,mission,math,puzzle,snooze,loud,sounds,dawn,sun,lamp,morning,sleep,cycle,smart"
+  },
+  "es-ES": {
+   "keywords": "reto,despertar,temprano,sueno,pesado,matematicas,reloj,fuerte,manana,dormilon,ciclo,amanecer,suave"
+  },
+  "es-MX": {
+   "keywords": "reto,despertar,temprano,sueno,pesado,matematicas,reloj,fuerte,manana,dormilon,ciclo,amanecer,suave"
+  },
+  "fr-FR": {
+   "keywords": "defis,leger,se lever,tot,reveiller,alarme,aube,matin,gros dormeur,fort,maths,cycle,sonnerie,mission"
+  },
+  "pt-BR": {
+   "keywords": "anti,acordar,cedo,sono,pesado,soneca,matematica,relogio,forte,alto,manha,dorminhoco,ciclo,amanhecer"
+  }
+ }
+}

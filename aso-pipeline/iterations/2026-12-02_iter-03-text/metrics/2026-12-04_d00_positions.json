@@ -1,0 +1,1166 @@
+{
+  "mode": "small",
+  "day": 0,
+  "targets": [
+    {
+      "term": "uhr wecker",
+      "store": "de",
+      "baseline_rank": 251,
+      "current_rank": 80,
+      "delta": 171,
+      "target_rank": 100,
+      "hit": true,
+      "volume_source": "apple-official",
+      "pop_official": 55.0
+    },
+    {
+      "term": "wecker uhr",
+      "store": "de",
+      "baseline_rank": 251,
+      "current_rank": 152,
+      "delta": 99,
+      "target_rank": 100,
+      "hit": false,
+      "volume_source": "apple-below-cutoff",
+      "pop_official": null
+    },
+    {
+      "term": "wecker",
+      "store": "de",
+      "baseline_rank": 251,
+      "current_rank": 251,
+      "delta": 0,
+      "target_rank": 250,
+      "hit": false,
+      "volume_source": "apple-official",
+      "pop_official": 65.0
+    },
+    {
+      "term": "despertador",
+      "store": "br",
+      "baseline_rank": 27,
+      "current_rank": 25,
+      "delta": 2,
+      "target_rank": 8,
+      "hit": false,
+      "volume_source": "apple-official",
+      "pop_official": 62.0
+    },
+    {
+      "term": "alarme despertador",
+      "store": "br",
+      "baseline_rank": 19,
+      "current_rank": 23,
+      "delta": -4,
+      "target_rank": 6,
+      "hit": false,
+      "volume_source": "apple-official",
+      "pop_official": 52.0
+    },
+    {
+      "term": "relogio despertador",
+      "store": "br",
+      "baseline_rank": 29,
+      "current_rank": 36,
+      "delta": -7,
+      "target_rank": 20,
+      "hit": false,
+      "volume_source": "apple-official",
+      "pop_official": 50.0
+    }
+  ],
+  "controls": [
+    {
+      "term": "acordar com luz",
+      "store": "br",
+      "baseline_rank": 5,
+      "current_rank": 5,
+      "delta": 0
+    },
+    {
+      "term": "acordar de manha",
+      "store": "br",
+      "baseline_rank": 107,
+      "current_rank": 107,
+      "delta": 0
+    },
+    {
+      "term": "acorde cedo",
+      "store": "br",
+      "baseline_rank": 62,
+      "current_rank": 62,
+      "delta": 0
+    },
+    {
+      "term": "alarm clock for heavy sleepers",
+      "store": "br",
+      "baseline_rank": 166,
+      "current_rank": 166,
+      "delta": 0
+    },
+    {
+      "term": "alarme amanhecer",
+      "store": "br",
+      "baseline_rank": 6,
+      "current_rank": 6,
+      "delta": 0
+    },
+    {
+      "term": "alarme ciclo do sono",
+      "store": "br",
+      "baseline_rank": 42,
+      "current_rank": 42,
+      "delta": 0
+    },
+    {
+      "term": "alarme com 250 sons",
+      "store": "br",
+      "baseline_rank": 53,
+      "current_rank": 53,
+      "delta": 0
+    },
+    {
+      "term": "alarme com luz",
+      "store": "br",
+      "baseline_rank": 4,
+      "current_rank": 4,
+      "delta": 0
+    },
+    {
+      "term": "alarme com matematica",
+      "store": "br",
+      "baseline_rank": 25,
+      "current_rank": 25,
+      "delta": 0
+    },
+    {
+      "term": "alarme com missoes",
+      "store": "br",
+      "baseline_rank": 57,
+      "current_rank": 57,
+      "delta": 0
+    },
+    {
+      "term": "alarme forte",
+      "store": "br",
+      "baseline_rank": 158,
+      "current_rank": 158,
+      "delta": 0
+    },
+    {
+      "term": "alarme matematica",
+      "store": "br",
+      "baseline_rank": 135,
+      "current_rank": 135,
+      "delta": 0
+    },
+    {
+      "term": "alarme matematico",
+      "store": "br",
+      "baseline_rank": 59,
+      "current_rank": 59,
+      "delta": 0
+    },
+    {
+      "term": "alarme para acordar cedo",
+      "store": "br",
+      "baseline_rank": 55,
+      "current_rank": 55,
+      "delta": 0
+    },
+    {
+      "term": "alarme para sono pesado",
+      "store": "br",
+      "baseline_rank": 66,
+      "current_rank": 66,
+      "delta": 0
+    },
+    {
+      "term": "alarme soneca",
+      "store": "br",
+      "baseline_rank": 167,
+      "current_rank": 167,
+      "delta": 0
+    },
+    {
+      "term": "alarme sono pesado",
+      "store": "br",
+      "baseline_rank": 54,
+      "current_rank": 54,
+      "delta": 0
+    },
+    {
+      "term": "alarmes altos",
+      "store": "br",
+      "baseline_rank": 137,
+      "current_rank": 137,
+      "delta": 0
+    },
+    {
+      "term": "anti soneca",
+      "store": "br",
+      "baseline_rank": 3,
+      "current_rank": 3,
+      "delta": 0
+    },
+    {
+      "term": "despertador amanhecer",
+      "store": "br",
+      "baseline_rank": 8,
+      "current_rank": 8,
+      "delta": 0
+    },
+    {
+      "term": "despertador ciclo",
+      "store": "br",
+      "baseline_rank": 26,
+      "current_rank": 26,
+      "delta": 0
+    },
+    {
+      "term": "despertador ciclo do sono",
+      "store": "br",
+      "baseline_rank": 33,
+      "current_rank": 33,
+      "delta": 0
+    },
+    {
+      "term": "despertador com luz",
+      "store": "br",
+      "baseline_rank": 4,
+      "current_rank": 4,
+      "delta": 0
+    },
+    {
+      "term": "despertador com matematica",
+      "store": "br",
+      "baseline_rank": 29,
+      "current_rank": 29,
+      "delta": 0
+    },
+    {
+      "term": "despertador com missoes",
+      "store": "br",
+      "baseline_rank": 26,
+      "current_rank": 26,
+      "delta": 0
+    },
+    {
+      "term": "despertador de luz",
+      "store": "br",
+      "baseline_rank": 58,
+      "current_rank": 58,
+      "delta": 0
+    },
+    {
+      "term": "despertador de manha",
+      "store": "br",
+      "baseline_rank": 71,
+      "current_rank": 71,
+      "delta": 0
+    },
+    {
+      "term": "despertador dificil",
+      "store": "br",
+      "baseline_rank": 186,
+      "current_rank": 186,
+      "delta": 0
+    },
+    {
+      "term": "despertador dorminhoco",
+      "store": "br",
+      "baseline_rank": 13,
+      "current_rank": 13,
+      "delta": 0
+    },
+    {
+      "term": "despertador forte",
+      "store": "br",
+      "baseline_rank": 120,
+      "current_rank": 120,
+      "delta": 0
+    },
+    {
+      "term": "despertador iphone",
+      "store": "br",
+      "baseline_rank": 226,
+      "current_rank": 226,
+      "delta": 0
+    },
+    {
+      "term": "despertador luz",
+      "store": "br",
+      "baseline_rank": 32,
+      "current_rank": 32,
+      "delta": 0
+    },
+    {
+      "term": "despertador matematica",
+      "store": "br",
+      "baseline_rank": 245,
+      "current_rank": 245,
+      "delta": 0
+    },
+    {
+      "term": "despertador matematico",
+      "store": "br",
+      "baseline_rank": 77,
+      "current_rank": 77,
+      "delta": 0
+    },
+    {
+      "term": "despertador missoes",
+      "store": "br",
+      "baseline_rank": 34,
+      "current_rank": 34,
+      "delta": 0
+    },
+    {
+      "term": "despertador natural",
+      "store": "br",
+      "baseline_rank": 189,
+      "current_rank": 189,
+      "delta": 0
+    },
+    {
+      "term": "despertador para acordar cedo",
+      "store": "br",
+      "baseline_rank": 45,
+      "current_rank": 45,
+      "delta": 0
+    },
+    {
+      "term": "despertador para sono pesado",
+      "store": "br",
+      "baseline_rank": 54,
+      "current_rank": 54,
+      "delta": 0
+    },
+    {
+      "term": "despertador potente",
+      "store": "br",
+      "baseline_rank": 182,
+      "current_rank": 182,
+      "delta": 0
+    },
+    {
+      "term": "despertador sem soneca",
+      "store": "br",
+      "baseline_rank": 197,
+      "current_rank": 197,
+      "delta": 0
+    },
+    {
+      "term": "despertador sono pesado",
+      "store": "br",
+      "baseline_rank": 79,
+      "current_rank": 79,
+      "delta": 0
+    },
+    {
+      "term": "despertador suave",
+      "store": "br",
+      "baseline_rank": 167,
+      "current_rank": 167,
+      "delta": 0
+    },
+    {
+      "term": "despertador sunrise",
+      "store": "br",
+      "baseline_rank": 1,
+      "current_rank": 1,
+      "delta": 0
+    },
+    {
+      "term": "luz do amanhecer",
+      "store": "br",
+      "baseline_rank": 13,
+      "current_rank": 13,
+      "delta": 0
+    },
+    {
+      "term": "math alarm clock",
+      "store": "br",
+      "baseline_rank": 119,
+      "current_rank": 119,
+      "delta": 0
+    },
+    {
+      "term": "relogio alarme",
+      "store": "br",
+      "baseline_rank": 157,
+      "current_rank": 157,
+      "delta": 0
+    },
+    {
+      "term": "relogio despertador alto",
+      "store": "br",
+      "baseline_rank": 41,
+      "current_rank": 41,
+      "delta": 0
+    },
+    {
+      "term": "relogio despertador forte",
+      "store": "br",
+      "baseline_rank": 25,
+      "current_rank": 25,
+      "delta": 0
+    },
+    {
+      "term": "smart alarm clock",
+      "store": "br",
+      "baseline_rank": 124,
+      "current_rank": 124,
+      "delta": 0
+    },
+    {
+      "term": "sono pesado",
+      "store": "br",
+      "baseline_rank": 155,
+      "current_rank": 155,
+      "delta": 0
+    },
+    {
+      "term": "sons de alarme",
+      "store": "br",
+      "baseline_rank": 244,
+      "current_rank": 244,
+      "delta": 0
+    },
+    {
+      "term": "sunrise",
+      "store": "br",
+      "baseline_rank": 12,
+      "current_rank": 12,
+      "delta": 0
+    },
+    {
+      "term": "sunrise alarm",
+      "store": "br",
+      "baseline_rank": 18,
+      "current_rank": 18,
+      "delta": 0
+    },
+    {
+      "term": "sunrise alarm clock",
+      "store": "br",
+      "baseline_rank": 3,
+      "current_rank": 3,
+      "delta": 0
+    },
+    {
+      "term": "wake up alarm",
+      "store": "br",
+      "baseline_rank": 151,
+      "current_rank": 151,
+      "delta": 0
+    },
+    {
+      "term": "alarm",
+      "store": "de",
+      "baseline_rank": 52,
+      "current_rank": 52,
+      "delta": 0
+    },
+    {
+      "term": "alarm clock",
+      "store": "de",
+      "baseline_rank": 91,
+      "current_rank": 91,
+      "delta": 0
+    },
+    {
+      "term": "alarm clock for heavy sleepers",
+      "store": "de",
+      "baseline_rank": 55,
+      "current_rank": 55,
+      "delta": 0
+    },
+    {
+      "term": "alarm fur tiefschlafer",
+      "store": "de",
+      "baseline_rank": 37,
+      "current_rank": 37,
+      "delta": 0
+    },
+    {
+      "term": "aufstehen",
+      "store": "de",
+      "baseline_rank": 95,
+      "current_rank": 95,
+      "delta": 0
+    },
+    {
+      "term": "aufwach wecker",
+      "store": "de",
+      "baseline_rank": 105,
+      "current_rank": 105,
+      "delta": 0
+    },
+    {
+      "term": "aufwachen",
+      "store": "de",
+      "baseline_rank": 154,
+      "current_rank": 154,
+      "delta": 0
+    },
+    {
+      "term": "aufwachlicht",
+      "store": "de",
+      "baseline_rank": 11,
+      "current_rank": 11,
+      "delta": 0
+    },
+    {
+      "term": "aufwachmissionen",
+      "store": "de",
+      "baseline_rank": 49,
+      "current_rank": 49,
+      "delta": 0
+    },
+    {
+      "term": "besser aufwachen",
+      "store": "de",
+      "baseline_rank": 117,
+      "current_rank": 117,
+      "delta": 0
+    },
+    {
+      "term": "clock",
+      "store": "de",
+      "baseline_rank": 129,
+      "current_rank": 129,
+      "delta": 0
+    },
+    {
+      "term": "clock alarm",
+      "store": "de",
+      "baseline_rank": 112,
+      "current_rank": 112,
+      "delta": 0
+    },
+    {
+      "term": "gentle alarm",
+      "store": "de",
+      "baseline_rank": 47,
+      "current_rank": 47,
+      "delta": 0
+    },
+    {
+      "term": "heavy sleeper alarm",
+      "store": "de",
+      "baseline_rank": 112,
+      "current_rank": 112,
+      "delta": 0
+    },
+    {
+      "term": "langschlafer",
+      "store": "de",
+      "baseline_rank": 7,
+      "current_rank": 7,
+      "delta": 0
+    },
+    {
+      "term": "laute alarme",
+      "store": "de",
+      "baseline_rank": 114,
+      "current_rank": 114,
+      "delta": 0
+    },
+    {
+      "term": "laute alarme fur tiefschlafer",
+      "store": "de",
+      "baseline_rank": 30,
+      "current_rank": 30,
+      "delta": 0
+    },
+    {
+      "term": "laute wecker",
+      "store": "de",
+      "baseline_rank": 162,
+      "current_rank": 162,
+      "delta": 0
+    },
+    {
+      "term": "lauter alarm",
+      "store": "de",
+      "baseline_rank": 123,
+      "current_rank": 123,
+      "delta": 0
+    },
+    {
+      "term": "lauter wecker",
+      "store": "de",
+      "baseline_rank": 222,
+      "current_rank": 222,
+      "delta": 0
+    },
+    {
+      "term": "lauter wecker fur tiefschlafer",
+      "store": "de",
+      "baseline_rank": 10,
+      "current_rank": 10,
+      "delta": 0
+    },
+    {
+      "term": "licht aufwachen",
+      "store": "de",
+      "baseline_rank": 13,
+      "current_rank": 13,
+      "delta": 0
+    },
+    {
+      "term": "licht wecker",
+      "store": "de",
+      "baseline_rank": 5,
+      "current_rank": 5,
+      "delta": 0
+    },
+    {
+      "term": "lichtwecker",
+      "store": "de",
+      "baseline_rank": 6,
+      "current_rank": 6,
+      "delta": 0
+    },
+    {
+      "term": "lichtwecker app",
+      "store": "de",
+      "baseline_rank": 5,
+      "current_rank": 5,
+      "delta": 0
+    },
+    {
+      "term": "lichtwecker sonnenaufgang",
+      "store": "de",
+      "baseline_rank": 16,
+      "current_rank": 16,
+      "delta": 0
+    },
+    {
+      "term": "loud alarm",
+      "store": "de",
+      "baseline_rank": 102,
+      "current_rank": 102,
+      "delta": 0
+    },
+    {
+      "term": "loud alarm clock",
+      "store": "de",
+      "baseline_rank": 97,
+      "current_rank": 97,
+      "delta": 0
+    },
+    {
+      "term": "math alarm",
+      "store": "de",
+      "baseline_rank": 104,
+      "current_rank": 104,
+      "delta": 0
+    },
+    {
+      "term": "math alarm clock",
+      "store": "de",
+      "baseline_rank": 48,
+      "current_rank": 48,
+      "delta": 0
+    },
+    {
+      "term": "mathe alarm",
+      "store": "de",
+      "baseline_rank": 60,
+      "current_rank": 60,
+      "delta": 0
+    },
+    {
+      "term": "mathe wecker",
+      "store": "de",
+      "baseline_rank": 66,
+      "current_rank": 66,
+      "delta": 0
+    },
+    {
+      "term": "mein mathe wecker",
+      "store": "de",
+      "baseline_rank": 54,
+      "current_rank": 54,
+      "delta": 0
+    },
+    {
+      "term": "mission alarm",
+      "store": "de",
+      "baseline_rank": 76,
+      "current_rank": 76,
+      "delta": 0
+    },
+    {
+      "term": "mission wecker",
+      "store": "de",
+      "baseline_rank": 75,
+      "current_rank": 75,
+      "delta": 0
+    },
+    {
+      "term": "morgen wecker",
+      "store": "de",
+      "baseline_rank": 49,
+      "current_rank": 49,
+      "delta": 0
+    },
+    {
+      "term": "morgenlicht",
+      "store": "de",
+      "baseline_rank": 12,
+      "current_rank": 12,
+      "delta": 0
+    },
+    {
+      "term": "morgens aufstehen",
+      "store": "de",
+      "baseline_rank": 48,
+      "current_rank": 48,
+      "delta": 0
+    },
+    {
+      "term": "morgens aufwachen",
+      "store": "de",
+      "baseline_rank": 52,
+      "current_rank": 52,
+      "delta": 0
+    },
+    {
+      "term": "puzzle alarm",
+      "store": "de",
+      "baseline_rank": 69,
+      "current_rank": 69,
+      "delta": 0
+    },
+    {
+      "term": "puzzle alarm clock",
+      "store": "de",
+      "baseline_rank": 55,
+      "current_rank": 55,
+      "delta": 0
+    },
+    {
+      "term": "radiowecker",
+      "store": "de",
+      "baseline_rank": 200,
+      "current_rank": 200,
+      "delta": 0
+    },
+    {
+      "term": "sanft aufwachen",
+      "store": "de",
+      "baseline_rank": 19,
+      "current_rank": 19,
+      "delta": 0
+    },
+    {
+      "term": "sanft wecken",
+      "store": "de",
+      "baseline_rank": 22,
+      "current_rank": 22,
+      "delta": 0
+    },
+    {
+      "term": "sanfter alarm",
+      "store": "de",
+      "baseline_rank": 18,
+      "current_rank": 18,
+      "delta": 0
+    },
+    {
+      "term": "sanfter wecker",
+      "store": "de",
+      "baseline_rank": 34,
+      "current_rank": 34,
+      "delta": 0
+    },
+    {
+      "term": "sanftes licht",
+      "store": "de",
+      "baseline_rank": 16,
+      "current_rank": 16,
+      "delta": 0
+    },
+    {
+      "term": "schlafzyklus wecker",
+      "store": "de",
+      "baseline_rank": 23,
+      "current_rank": 23,
+      "delta": 0
+    },
+    {
+      "term": "schlummern",
+      "store": "de",
+      "baseline_rank": 48,
+      "current_rank": 48,
+      "delta": 0
+    },
+    {
+      "term": "smart alarm",
+      "store": "de",
+      "baseline_rank": 220,
+      "current_rank": 220,
+      "delta": 0
+    },
+    {
+      "term": "sonnenaufgang",
+      "store": "de",
+      "baseline_rank": 115,
+      "current_rank": 115,
+      "delta": 0
+    },
+    {
+      "term": "sonnenaufgang licht",
+      "store": "de",
+      "baseline_rank": 30,
+      "current_rank": 30,
+      "delta": 0
+    },
+    {
+      "term": "sonnenaufgang wecker",
+      "store": "de",
+      "baseline_rank": 86,
+      "current_rank": 86,
+      "delta": 0
+    },
+    {
+      "term": "sonnenaufgang-wecker",
+      "store": "de",
+      "baseline_rank": 12,
+      "current_rank": 12,
+      "delta": 0
+    },
+    {
+      "term": "sonnenaufgangswecker",
+      "store": "de",
+      "baseline_rank": 86,
+      "current_rank": 86,
+      "delta": 0
+    },
+    {
+      "term": "sunrise",
+      "store": "de",
+      "baseline_rank": 26,
+      "current_rank": 26,
+      "delta": 0
+    },
+    {
+      "term": "sunrise alarm",
+      "store": "de",
+      "baseline_rank": 19,
+      "current_rank": 19,
+      "delta": 0
+    },
+    {
+      "term": "sunrise alarm clock",
+      "store": "de",
+      "baseline_rank": 12,
+      "current_rank": 12,
+      "delta": 0
+    },
+    {
+      "term": "sunrise simulator",
+      "store": "de",
+      "baseline_rank": 18,
+      "current_rank": 18,
+      "delta": 0
+    },
+    {
+      "term": "tageslichtwecker",
+      "store": "de",
+      "baseline_rank": 103,
+      "current_rank": 103,
+      "delta": 0
+    },
+    {
+      "term": "tiefschlafer",
+      "store": "de",
+      "baseline_rank": 31,
+      "current_rank": 31,
+      "delta": 0
+    },
+    {
+      "term": "tiefschlafer wecker",
+      "store": "de",
+      "baseline_rank": 14,
+      "current_rank": 14,
+      "delta": 0
+    },
+    {
+      "term": "tiefschlafer-wecker",
+      "store": "de",
+      "baseline_rank": 14,
+      "current_rank": 14,
+      "delta": 0
+    },
+    {
+      "term": "wake",
+      "store": "de",
+      "baseline_rank": 15,
+      "current_rank": 15,
+      "delta": 0
+    },
+    {
+      "term": "wake up",
+      "store": "de",
+      "baseline_rank": 47,
+      "current_rank": 47,
+      "delta": 0
+    },
+    {
+      "term": "wake up alarm",
+      "store": "de",
+      "baseline_rank": 49,
+      "current_rank": 49,
+      "delta": 0
+    },
+    {
+      "term": "wake up light",
+      "store": "de",
+      "baseline_rank": 17,
+      "current_rank": 17,
+      "delta": 0
+    },
+    {
+      "term": "waking up",
+      "store": "de",
+      "baseline_rank": 156,
+      "current_rank": 156,
+      "delta": 0
+    },
+    {
+      "term": "wecker alarm",
+      "store": "de",
+      "baseline_rank": 156,
+      "current_rank": 156,
+      "delta": 0
+    },
+    {
+      "term": "wecker aufgaben",
+      "store": "de",
+      "baseline_rank": 204,
+      "current_rank": 204,
+      "delta": 0
+    },
+    {
+      "term": "wecker aufwachen",
+      "store": "de",
+      "baseline_rank": 87,
+      "current_rank": 87,
+      "delta": 0
+    },
+    {
+      "term": "wecker extrem",
+      "store": "de",
+      "baseline_rank": 208,
+      "current_rank": 208,
+      "delta": 0
+    },
+    {
+      "term": "wecker extrem laut",
+      "store": "de",
+      "baseline_rank": 72,
+      "current_rank": 72,
+      "delta": 0
+    },
+    {
+      "term": "wecker fur langschlafer",
+      "store": "de",
+      "baseline_rank": 8,
+      "current_rank": 8,
+      "delta": 0
+    },
+    {
+      "term": "wecker iphone",
+      "store": "de",
+      "baseline_rank": 134,
+      "current_rank": 134,
+      "delta": 0
+    },
+    {
+      "term": "wecker langschlafer",
+      "store": "de",
+      "baseline_rank": 7,
+      "current_rank": 7,
+      "delta": 0
+    },
+    {
+      "term": "wecker laut",
+      "store": "de",
+      "baseline_rank": 119,
+      "current_rank": 119,
+      "delta": 0
+    },
+    {
+      "term": "wecker licht",
+      "store": "de",
+      "baseline_rank": 29,
+      "current_rank": 29,
+      "delta": 0
+    },
+    {
+      "term": "wecker mathe",
+      "store": "de",
+      "baseline_rank": 78,
+      "current_rank": 78,
+      "delta": 0
+    },
+    {
+      "term": "wecker mission",
+      "store": "de",
+      "baseline_rank": 70,
+      "current_rank": 70,
+      "delta": 0
+    },
+    {
+      "term": "wecker missionen",
+      "store": "de",
+      "baseline_rank": 88,
+      "current_rank": 88,
+      "delta": 0
+    },
+    {
+      "term": "wecker mit aufgaben",
+      "store": "de",
+      "baseline_rank": 180,
+      "current_rank": 180,
+      "delta": 0
+    },
+    {
+      "term": "wecker mit licht",
+      "store": "de",
+      "baseline_rank": 210,
+      "current_rank": 210,
+      "delta": 0
+    },
+    {
+      "term": "wecker mit mathe",
+      "store": "de",
+      "baseline_rank": 93,
+      "current_rank": 93,
+      "delta": 0
+    },
+    {
+      "term": "wecker mit sonnenaufgang",
+      "store": "de",
+      "baseline_rank": 14,
+      "current_rank": 14,
+      "delta": 0
+    },
+    {
+      "term": "wecker mit spotify",
+      "store": "de",
+      "baseline_rank": 189,
+      "current_rank": 189,
+      "delta": 0
+    },
+    {
+      "term": "wecker rechenaufgaben",
+      "store": "de",
+      "baseline_rank": 60,
+      "current_rank": 60,
+      "delta": 0
+    },
+    {
+      "term": "wecker sanft",
+      "store": "de",
+      "baseline_rank": 41,
+      "current_rank": 41,
+      "delta": 0
+    },
+    {
+      "term": "wecker schlafzyklus",
+      "store": "de",
+      "baseline_rank": 22,
+      "current_rank": 22,
+      "delta": 0
+    },
+    {
+      "term": "wecker sonnenaufgang",
+      "store": "de",
+      "baseline_rank": 70,
+      "current_rank": 70,
+      "delta": 0
+    },
+    {
+      "term": "wecker tiefschlafer",
+      "store": "de",
+      "baseline_rank": 23,
+      "current_rank": 23,
+      "delta": 0
+    },
+    {
+      "term": "wecker und schlaf",
+      "store": "de",
+      "baseline_rank": 191,
+      "current_rank": 191,
+      "delta": 0
+    }
+  ],
+  "by_store": {
+    "br": {
+      "n_targets": 3,
+      "n_controls": 55,
+      "median_delta_targets": -4,
+      "median_delta_controls": 0,
+      "diff": -4,
+      "hits": 0,
+      "veredito": "não mudou",
+      "motivo": "diferença -4.0 entre ±10"
+    },
+    "de": {
+      "n_targets": 3,
+      "n_controls": 92,
+      "median_delta_targets": 99,
+      "median_delta_controls": 0.0,
+      "diff": 99.0,
+      "hits": 1,
+      "veredito": "ganhou-posição",
+      "motivo": "mediana Δ alvo − mediana Δ intocados = +99.0 (≥ 10) e 1 alvo(s) no target_rank"
+    }
+  },
+  "median_delta_targets": 1.0,
+  "median_delta_controls": 0,
+  "diff": 1.0,
+  "hits": 1,
+  "threshold": 10,
+  "rank_absent": 251,
+  "touched_tokens": [
+    "uhr"
+  ],
+  "visibility": {
+    "before": 0.0,
+    "after": 0.0,
+    "terms_counted": 5,
+    "ctr": {
+      "1": 0.28,
+      "2": 0.06,
+      "3": 0.03,
+      "4-10": 0.01,
+      ">10": 0.0
+    },
+    "note": "só termos apple-official (pop 1-100 da Apple × CTR da posição); termo abaixo do corte não entra"
+  },
+  "veredito": "re-index em curso",
+  "motivo": "D0 é leitura de antes do 1º pico de re-indexação (9 d até o pico, 14-25 d até o potencial cheio): sem veredito e sem rollback; 1ª leitura no D14, fechamento no D28",
+  "leitura": "direcional — posição não é instalação; o RR de instalação vai junto como secundário, com n",
+  "warnings": [],
+  "fonte": "pull_analytics.py positions",
+  "computed_at": "2026-12-04T17:32:44Z",
+  "fase": "reindex",
+  "veredito_preliminar": "não mudou",
+  "rollback_permitido": false,
+  "live_at": "2026-12-03",
+  "date": "2026-12-04",
+  "confounders": {
+    "algorithm_changes": {
+      "state": "ok",
+      "events": [],
+      "isolavel": true
+    },
+    "market_diff": null
+  }
+}

@@ -66,7 +66,185 @@
       "metrics_file": "metrics/2026-09-27_baseline.csv"
     },
     "checkpoints": [],
-    "final": null
+    "final": {
+      "alvo_antes": 56,
+      "alvo_depois": 29,
+      "RR": 0.518,
+      "IC_low": 0.331,
+      "IC_high": 0.811,
+      "controle_mediana": 0.981,
+      "n_alvo": 29,
+      "alvo_paises": [
+        "US",
+        "BR",
+        "ES",
+        "MX"
+      ],
+      "outros_antes": 177,
+      "outros_depois": 148,
+      "RR_outros": 0.836,
+      "IC_outros": [
+        0.672,
+        1.04
+      ],
+      "controle_apps": [
+        {
+          "app_id": "6755939574",
+          "antes": 3417,
+          "depois": 4335,
+          "RR": 1.269
+        },
+        {
+          "app_id": "1479873340",
+          "antes": 3093,
+          "depois": 3118,
+          "RR": 1.008
+        },
+        {
+          "app_id": "6758321287",
+          "antes": 388,
+          "depois": 337,
+          "RR": 0.869
+        },
+        {
+          "app_id": "1517929511",
+          "antes": 154,
+          "depois": 143,
+          "RR": 0.929
+        },
+        {
+          "app_id": "6756285965",
+          "antes": 313,
+          "depois": 307,
+          "RR": 0.981
+        }
+      ],
+      "n_controles": 5,
+      "janela": {
+        "antes": [
+          "2026-09-01",
+          "2026-09-30"
+        ],
+        "depois": [
+          "2026-10-01",
+          "2026-10-30"
+        ],
+        "dias_antes": 30,
+        "dias_depois": 30,
+        "completa": true
+      },
+      "metodo": "Sales Report 1* apenas; RR depois/antes por dia; IC 95% poisson; controle = mediana de apps sem release/PPO/texto na janela",
+      "veredito": "não dá pra saber",
+      "motivo": "n pequeno no alvo (56 → 29; piso 30 por janela)",
+      "fonte": "pull_analytics.py",
+      "computed_at": "2026-10-31T20:31:57Z",
+      "controle_tipo": "relaxado (sem release nem texto; PPO ignorado) — só 0 app(s) no estrito",
+      "mode": "standard",
+      "confounders": {
+        "algorithm_changes": {
+          "state": "ok",
+          "events": [],
+          "isolavel": true
+        }
+      },
+      "impressoes": {
+        "app_id": "6758740138",
+        "live_at": "2026-10-01",
+        "targets": [
+          "US",
+          "BR",
+          "ES",
+          "MX"
+        ],
+        "fonte": "r14 Standard DAILY · Source Type = App Store search",
+        "janela_antes": [
+          "2026-09-03",
+          "2026-09-30"
+        ],
+        "janela_depois": [
+          "2026-10-02",
+          "2026-10-29"
+        ],
+        "alvo": {
+          "antes_dia": 76.7,
+          "depois_dia": 49.6,
+          "dias_antes": 25,
+          "dias_depois": 28,
+          "delta_pct": -35.3
+        },
+        "outros": {
+          "antes_dia": 131.2,
+          "depois_dia": 137.6,
+          "dias_antes": 25,
+          "dias_depois": 28,
+          "delta_pct": 4.9
+        },
+        "total": {
+          "antes_dia": 208.0,
+          "depois_dia": 187.3,
+          "dias_antes": 25,
+          "dias_depois": 28,
+          "delta_pct": -9.9
+        },
+        "controle": {
+          "apps": [
+            {
+              "app_id": "1517929511",
+              "delta_pct": -11.4
+            },
+            {
+              "app_id": "6755939574",
+              "delta_pct": 34.1
+            },
+            {
+              "app_id": "6756285965",
+              "delta_pct": -9.8
+            },
+            {
+              "app_id": "6793906680",
+              "delta_pct": 58.0
+            },
+            {
+              "app_id": "6758321287",
+              "delta_pct": 0.7
+            },
+            {
+              "app_id": "1479692515",
+              "delta_pct": -13.7
+            },
+            {
+              "app_id": "1491372792",
+              "delta_pct": -17.9
+            },
+            {
+              "app_id": "1512222153",
+              "delta_pct": -40.0
+            },
+            {
+              "app_id": "6761505951",
+              "delta_pct": -5.2
+            },
+            {
+              "app_id": "6767075189",
+              "delta_pct": -27.0
+            },
+            {
+              "app_id": "1479873340",
+              "delta_pct": 2.4
+            }
+          ],
+          "mediana_delta_pct": -9.8,
+          "n": 11
+        },
+        "veredito": "piorou",
+        "nota": ""
+      }
+    },
+    "verdict": "nao_funcionou",
+    "verdict_why": "abaixo do ruído: controle −10% · tirou routine e tracker do inglês · mesma versão trouxe prints novos e paywall",
+    "verdict_at": "2026-11-02",
+    "verdict_number": "−35% impressões US/BR/ES/MX · n 77 → 50/dia",
+    "verdict_live_at": "2026-10-01"
   },
   "verdict": null,
   "promoted_to_current": false,

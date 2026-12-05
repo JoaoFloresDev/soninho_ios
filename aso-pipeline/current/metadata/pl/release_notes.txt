@@ -1,3 +1,3 @@
-Nowy design Liquid Glass na iOS 26 — lżejszy, czystszy, stworzony do sypialni.
-Drzemka nie znika już po ponownym otwarciu aplikacji, a ustawiona głośność jest przestrzegana w tle.
-Sunrise Alarm mówi teraz w 39 językach.
+Nowe wyzwania na pobudkę z Sunrise Premium — potrząsanie, pisanie i pamięć, żebyś naprawdę wstał z łóżka.
+Wyzwanie matematyczne pozostaje darmowe, a wyzwania już zapisane w Twoich alarmach działają dalej.
+Poprawki i ulepszenia dla spokojniejszych poranków.

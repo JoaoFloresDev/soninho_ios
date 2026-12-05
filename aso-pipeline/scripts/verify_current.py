@@ -1,143 +1,119 @@
 #!/usr/bin/env python3
 """
-verify_current.py — checks that aso-pipeline/current/metadata/ matches the
-LIVE state on App Store Connect for the live (READY_FOR_SALE) version.
+verify_current.py — checks that aso-pipeline/current/ matches the LIVE state on
+App Store Connect for ONE platform (default IOS), or refreshes it with --pull.
 
-Exit code 0 = all in sync, 1 = at least one divergence.
+    python3 scripts/verify_current.py            # diff current/ vs live (exit 1 on divergence)
+    python3 scripts/verify_current.py --pull     # rewrite current/metadata + current/asc_app.json from live
+    python3 scripts/verify_current.py --platform MAC_OS
 
-Loads APP_ID + auth from env vars or defaults to GambitStudio standard.
+Exit: 0 = in sync (or pulled) · 1 = divergence · 2 = could not read the ASC (never 0, #80b).
+
+The live state comes from sync_current_from_asc.py (same folder), which filters by
+platform: the extractor used to call a `--pull` that did not exist (F10) and fall
+back to an unfiltered sync that mirrored the macOS listing (F08, LEARNINGS #85b).
 """
 from __future__ import annotations
 
+import argparse
 import json
-import os
 import sys
-import time
-import urllib.request
 from pathlib import Path
 
-import jwt
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import sync_current_from_asc as sync  # noqa: E402
 
-KEY_ID    = os.getenv("APP_STORE_CONNECT_KEY_ID",    "67JG58Q6XH")
-ISSUER_ID = os.getenv("APP_STORE_CONNECT_ISSUER_ID", "98c49316-b223-4d64-955d-b55ae76ab9d2")
-KEY_PATH  = os.path.expanduser(os.getenv("APP_STORE_CONNECT_KEY_PATH", "~/Documents/GambitStudio/_GambitStudio/keys/asc_api_key.p8"))
-APP_ID    = os.getenv("APP_ID", "6758740138")
-
-CURRENT_META = Path(__file__).resolve().parent.parent / "current" / "metadata"
-
-STRICT_MODE = "--strict" in sys.argv
+FIELDS = ["name", "subtitle", "keywords", "description", "promotional_text", "release_notes"]
 
 
-def make_token() -> str:
-    pk = open(KEY_PATH).read()
-    n = int(time.time())
-    return jwt.encode({"iss": ISSUER_ID, "iat": n, "exp": n + 1200, "aud": "appstoreconnect-v1"},
-                      pk, algorithm="ES256", headers={"kid": KEY_ID, "typ": "JWT"})
-
-
-def api(path: str) -> dict:
-    req = urllib.request.Request(f"https://api.appstoreconnect.apple.com{path}",
-                                 headers={"Authorization": f"Bearer {make_token()}",
-                                          "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
-
-
-def fetch_live_state() -> dict:
-    """Returns: {locale: {name, subtitle, keywords, description, promotionalText, releaseNotes}}"""
-    # Find LIVE (READY_FOR_SALE) version
-    versions = api(f"/v1/apps/{APP_ID}/appStoreVersions?limit=20")
-    live_v = next((v for v in versions["data"] if v["attributes"]["appStoreState"] == "READY_FOR_SALE"), None)
-    if not live_v:
-        sys.exit("❌ No live (READY_FOR_SALE) version found on ASC.")
-
-    # Find LIVE AppInfo
-    app_infos = api(f"/v1/apps/{APP_ID}/appInfos")
-    live_ai = next((ai for ai in app_infos["data"] if ai["attributes"]["appStoreState"] == "READY_FOR_SALE"), None)
-
-    ai_locs = api(f"/v1/appInfos/{live_ai['id']}/appInfoLocalizations?limit=50")
-    ai_by_locale = {l["attributes"]["locale"]: l["attributes"] for l in ai_locs["data"]}
-
-    ver_locs = api(f"/v1/appStoreVersions/{live_v['id']}/appStoreVersionLocalizations?limit=50")
-    ver_by_locale = {l["attributes"]["locale"]: l["attributes"] for l in ver_locs["data"]}
-
-    out = {}
-    all_locales = set(ai_by_locale) | set(ver_by_locale)
-    for loc in all_locales:
-        ai = ai_by_locale.get(loc, {})
-        ver = ver_by_locale.get(loc, {})
-        out[loc] = {
-            "name":             ai.get("name") or "",
-            "subtitle":         ai.get("subtitle") or "",
-            "keywords":         ver.get("keywords") or "",
-            "description":      ver.get("description") or "",
-            "promotional_text": ver.get("promotionalText") or "",
-            "release_notes":    ver.get("whatsNew") or "",
-        }
-    return out
-
-
-def read_local(locale: str) -> dict:
-    d = CURRENT_META / locale
-    return {
-        "name":             (d / "name.txt").read_text().strip()             if (d / "name.txt").exists() else "",
-        "subtitle":         (d / "subtitle.txt").read_text().strip()         if (d / "subtitle.txt").exists() else "",
-        "keywords":         (d / "keywords.txt").read_text().strip()         if (d / "keywords.txt").exists() else "",
-        "description":      (d / "description.txt").read_text().strip()      if (d / "description.txt").exists() else "",
-        "promotional_text": (d / "promotional_text.txt").read_text().strip() if (d / "promotional_text.txt").exists() else "",
-        "release_notes":    (d / "release_notes.txt").read_text().strip()    if (d / "release_notes.txt").exists() else "",
-    }
+def read_local(meta_root: Path, locale: str) -> dict:
+    d = meta_root / locale
+    return {f: (d / f"{f}.txt").read_text(encoding="utf-8").strip() if (d / f"{f}.txt").exists() else ""
+            for f in FIELDS}
 
 
 def short(s: str, n: int = 50) -> str:
     return (s[:n] + "…") if len(s) > n else s
 
 
-def main() -> int:
-    live = fetch_live_state()
-    local_locales = sorted({d.name for d in CURRENT_META.iterdir() if d.is_dir()})
+def compare(state: dict, pipeline: Path) -> int:
+    meta_root = pipeline / "current" / "metadata"
+    live = state["metadata"]
+    local_locales = sorted(d.name for d in meta_root.iterdir() if d.is_dir()) if meta_root.is_dir() else []
+    a = state["asc_app"]
+    print(f"🔎 current/ vs ASC live — {a['platform']} {a['live_version']['versionString']}\n")
+    diffs = 0
 
-    print(f"🔎 Verifying current/metadata/ against ASC live state…\n")
-
-    total_diffs = 0
-    all_fields = ["name", "subtitle", "keywords", "description", "promotional_text", "release_notes"]
+    app_json = pipeline / "current" / "asc_app.json"
+    if not app_json.exists():
+        print("❌ current/asc_app.json ausente → rode com --pull")
+        diffs += 1
+    else:
+        try:
+            mine = json.loads(app_json.read_text(encoding="utf-8"))
+        except ValueError:
+            mine = {}
+        for key in ("platform", "primaryLocale", "primaryCategory", "secondaryCategory", "locales"):
+            if mine.get(key) != a.get(key):
+                print(f"❌ asc_app.json {key}: local={mine.get(key)!r} live={a.get(key)!r}")
+                diffs += 1
 
     for loc in local_locales:
         if loc not in live:
-            print(f"⚠️  {loc}: NOT on live ASC (folder exists locally but no live data)")
-            print(f"     → either this locale is staged for next version, or folder should be deleted\n")
+            print(f"⚠️  {loc}: pasta local sem dados na versão live {a['platform']}")
+            diffs += 1
             continue
-
-        local = read_local(loc)
-        live_loc = live[loc]
-        diffs = [f for f in all_fields if local.get(f, "").strip() != live_loc.get(f, "").strip()]
-        if not diffs:
+        local, live_loc = read_local(meta_root, loc), live[loc]
+        bad = [f for f in FIELDS if local[f].strip() != (live_loc.get(f) or "").strip()]
+        if not bad:
             print(f"✅ {loc}: in sync")
             continue
-
-        total_diffs += len(diffs)
-        print(f"❌ {loc}: {len(diffs)} divergence(s)")
-        for f in diffs:
-            print(f"     {f}:")
-            print(f"       local:  {short(local.get(f, ''))!r}")
-            print(f"       live:   {short(live_loc.get(f, ''))!r}")
-        print()
-
-    # Locales on live but missing locally
+        diffs += len(bad)
+        print(f"❌ {loc}: {len(bad)} divergence(s)")
+        for f in bad:
+            print(f"     {f}:\n       local:  {short(local[f])!r}\n       live:   {short(live_loc.get(f) or '')!r}")
     for loc in sorted(set(live) - set(local_locales)):
-        print(f"⚠️  {loc}: live on ASC but NO folder in current/metadata/")
-        print(f"     → create folder + files via verify_current --pull or sync_current_from_asc.py\n")
-        total_diffs += 1
+        print(f"⚠️  {loc}: live na ASC mas sem pasta em current/metadata/ → --pull")
+        diffs += 1
 
     print()
-    if total_diffs == 0:
-        print("✅ current/metadata/ matches ASC live state. 0 divergences.")
+    if diffs == 0:
+        print("✅ current/ bate com a ASC live. 0 divergências.")
         return 0
-    print(f"❌ Found {total_diffs} divergence(s).")
-    if STRICT_MODE:
-        return 1
-    print("   (run with --strict to exit 1 in CI mode)")
+    print(f"❌ {diffs} divergência(s). `--pull` reescreve current/ a partir da live.")
     return 1
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(usage="%(prog)s [opções]",
+                                 description="Confere current/ contra a listagem LIVE da ASC (uma plataforma)")
+    ap.add_argument("--pull", action="store_true",
+                    help="reescreve current/metadata/ e current/asc_app.json a partir da versão live")
+    ap.add_argument("--app-id", default=sync.APP_ID)
+    ap.add_argument("--platform", default=sync.PLATFORM, choices=("IOS", "MAC_OS"))
+    ap.add_argument("--pipeline", default=str(sync.PIPELINE))
+    ap.add_argument("--strict", action="store_true", help="(compat) divergência já sai com exit 1")
+    args = ap.parse_args(argv)
+    if not args.app_id or args.app_id.startswith("__"):
+        print("❌ APP_ID não configurado (passe --app-id ou rode o init.sh)", file=sys.stderr)
+        return 2
+    # never unfiltered (#85b, F08): refuse to run if the versions request lost filter[platform]
+    if "filter[platform]=" not in sync.versions_path(args.app_id, args.platform):
+        print("❌ sync_current_from_asc.versions_path perdeu o filter[platform]", file=sys.stderr)
+        return 2
+    try:
+        state = sync.fetch_state(sync.api, args.app_id, args.platform)
+    except (sync.ReadError, KeyError, OSError) as exc:
+        print(f"❌ não consegui ler a ASC: {exc}", file=sys.stderr)
+        return 2
+    pipeline = Path(args.pipeline)
+    if args.pull:
+        sync.write_current(state, pipeline)
+        print(f"✅ --pull: current/ reescrito a partir da {args.platform} live "
+              f"{state['asc_app']['live_version']['versionString']} ({len(state['metadata'])} locales)")
+        return 0
+    return compare(state, pipeline)
 
 
 if __name__ == "__main__":

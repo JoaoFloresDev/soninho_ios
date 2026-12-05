@@ -1,3 +1,3 @@
-Uusi Liquid Glass -ulkoasu iOS 26:ssa — kevyempi, selkeämpi, tehty makuuhuoneeseen.
-Torkku ei enää katoa, kun appi avataan uudelleen, ja valittu äänenvoimakkuus säilyy taustalla.
-Sunrise Alarm puhuu nyt 39 kieltä.
+Uusia herätyshaasteita Sunrise Premiumilla — ravistus, kirjoitus ja muisti, jotta todella nouset sängystä.
+Matematiikkahaaste pysyy ilmaisena, ja herätyksiisi jo tallennetut haasteet toimivat edelleen.
+Korjauksia ja parannuksia rauhallisempiin aamuihin.

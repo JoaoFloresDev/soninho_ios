@@ -1,0 +1,211 @@
+{
+  "live_at": "2026-12-03",
+  "captured_at": "2026-12-04T17:31:45Z",
+  "window": {
+    "start": "2026-11-03",
+    "end": "2026-12-02",
+    "days": 30
+  },
+  "installs_total": 140,
+  "installs_per_day": 4.67,
+  "installs_by_country": {
+    "US": 12,
+    "DE": 12,
+    "NL": 12,
+    "FR": 11,
+    "PL": 10,
+    "BR": 7,
+    "RU": 6,
+    "BE": 6,
+    "ES": 5,
+    "CA": 5,
+    "KR": 5,
+    "PT": 4,
+    "IT": 4,
+    "SE": 4,
+    "AU": 4,
+    "CN": 3,
+    "GB": 3,
+    "CH": 2,
+    "LY": 2,
+    "EG": 2,
+    "AL": 2,
+    "JP": 2,
+    "TW": 2,
+    "CZ": 2,
+    "DZ": 1,
+    "CL": 1,
+    "TR": 1,
+    "SG": 1,
+    "AT": 1,
+    "DK": 1,
+    "UA": 1,
+    "IQ": 1,
+    "IE": 1,
+    "NO": 1,
+    "GE": 1,
+    "BY": 1,
+    "IL": 1
+  },
+  "product_types": "1* only (LEARNINGS #53)",
+  "r15_weeks": [
+    {
+      "processing_date": "2026-10-30",
+      "week_start": "2026-10-19",
+      "impressions_by_territory": {
+        "BR": 147,
+        "US": 90,
+        "DE": 67,
+        "SE": 53,
+        "SA": 51,
+        "JP": 50,
+        "FR": 23,
+        "NL": 23,
+        "CH": 20,
+        "ES": 20,
+        "IT": 18,
+        "IL": 17,
+        "CN": 17,
+        "CA": 16,
+        "PL": 13,
+        "CZ": 13,
+        "BE": 9,
+        "GB": 8,
+        "KR": 7,
+        "SK": 6,
+        "VN": 6,
+        "IQ": 6,
+        "TW": 5,
+        "EG": 5
+      },
+      "page_views_by_territory": {
+        "DE": 10
+      },
+      "impressions": 690,
+      "page_views": 10
+    },
+    {
+      "processing_date": "2026-11-06",
+      "week_start": "2026-10-26",
+      "impressions_by_territory": {
+        "US": 142,
+        "BR": 110,
+        "JP": 100,
+        "DE": 41,
+        "IL": 30,
+        "FR": 27,
+        "CN": 21,
+        "IT": 15,
+        "SE": 13,
+        "ES": 11,
+        "CA": 10,
+        "SA": 9,
+        "PL": 8,
+        "FI": 7,
+        "GB": 7,
+        "TH": 7,
+        "TW": 6,
+        "CZ": 6,
+        "NO": 5
+      },
+      "page_views_by_territory": {
+        "CA": 6
+      },
+      "impressions": 575,
+      "page_views": 6
+    },
+    {
+      "processing_date": "2026-11-13",
+      "week_start": "2026-11-02",
+      "impressions_by_territory": {
+        "US": 253,
+        "BR": 112,
+        "JP": 56,
+        "ES": 49,
+        "DE": 42,
+        "FR": 27,
+        "RU": 24,
+        "PL": 17,
+        "VN": 12,
+        "CA": 8,
+        "IN": 7,
+        "SA": 7,
+        "SE": 6,
+        "AR": 6,
+        "GB": 5,
+        "CH": 5
+      },
+      "page_views_by_territory": {
+        "US": 6
+      },
+      "impressions": 636,
+      "page_views": 6
+    },
+    {
+      "processing_date": "2026-11-20",
+      "week_start": "2026-11-09",
+      "impressions_by_territory": {
+        "US": 149,
+        "BR": 130,
+        "JP": 56,
+        "DE": 49,
+        "KR": 21,
+        "CN": 13,
+        "ES": 12,
+        "PL": 10,
+        "SE": 10,
+        "FR": 10,
+        "IQ": 9,
+        "IT": 9,
+        "BE": 7,
+        "CZ": 6,
+        "UA": 6,
+        "LY": 6,
+        "RU": 5
+      },
+      "page_views_by_territory": {
+        "US": 5
+      },
+      "impressions": 508,
+      "page_views": 5
+    },
+    {
+      "processing_date": "2026-11-27",
+      "week_start": "2026-11-16",
+      "impressions_by_territory": {
+        "BR": 131,
+        "US": 114,
+        "JP": 78,
+        "DE": 54,
+        "ES": 32,
+        "FR": 31,
+        "NL": 22,
+        "KR": 17,
+        "SE": 14,
+        "VN": 14,
+        "IQ": 13,
+        "PL": 12,
+        "CN": 11,
+        "CZ": 10,
+        "IT": 7,
+        "LY": 7,
+        "CH": 6,
+        "TR": 5,
+        "SA": 5
+      },
+      "page_views_by_territory": {
+        "SE": 5
+      },
+      "impressions": 583,
+      "page_views": 5
+    }
+  ],
+  "r15_note": null,
+  "analytics_request_id": "7f8194b9-bc67-4f30-8018-1f4955ec6c18",
+  "astro_snapshot": [
+    "astro_br_2026-12-04.json",
+    "astro_de_2026-12-04.json"
+  ],
+  "astro_note": null,
+  "fonte": "pull_analytics.py d0"
+}

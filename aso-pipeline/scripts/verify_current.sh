@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# verify_current.sh — compara aso-pipeline/current/metadata/ vs ASC live state.
+# verify_current.sh — compara aso-pipeline/current/ vs a listagem LIVE da ASC (uma plataforma, default IOS).
 #
-# Sai com código 0 se tudo bater, 1 se houver divergência.
-# Usar como pre-commit hook ou rodar antes de cada deploy:
+#   ./scripts/verify_current.sh                    # diff legível (exit 1 em divergência)
+#   ./scripts/verify_current.sh --pull             # reescreve current/metadata + current/asc_app.json
+#   ./scripts/verify_current.sh --platform MAC_OS  # a listagem do Mac (app universal, #85b)
 #
-#   ./scripts/verify_current.sh           # human-readable diff
-#   ./scripts/verify_current.sh --strict  # exit 1 em qualquer diff (CI mode)
+# Exit 2 = não consegui ler a ASC (nunca 0).
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"

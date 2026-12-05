@@ -1,0 +1,79 @@
+{
+  "alvo_antes": 32,
+  "alvo_depois": 9,
+  "RR": 0.281,
+  "IC_low": 0.134,
+  "IC_high": 0.589,
+  "controle_mediana": 0.981,
+  "n_alvo": 9,
+  "alvo_paises": [
+    "FR"
+  ],
+  "outros_antes": 201,
+  "outros_depois": 168,
+  "RR_outros": 0.836,
+  "IC_outros": [
+    0.681,
+    1.026
+  ],
+  "controle_apps": [
+    {
+      "app_id": "6755939574",
+      "antes": 3417,
+      "depois": 4335,
+      "RR": 1.269
+    },
+    {
+      "app_id": "1479873340",
+      "antes": 3093,
+      "depois": 3118,
+      "RR": 1.008
+    },
+    {
+      "app_id": "6758321287",
+      "antes": 388,
+      "depois": 337,
+      "RR": 0.869
+    },
+    {
+      "app_id": "1517929511",
+      "antes": 154,
+      "depois": 143,
+      "RR": 0.929
+    },
+    {
+      "app_id": "6756285965",
+      "antes": 313,
+      "depois": 307,
+      "RR": 0.981
+    }
+  ],
+  "n_controles": 5,
+  "janela": {
+    "antes": [
+      "2026-09-01",
+      "2026-09-30"
+    ],
+    "depois": [
+      "2026-10-01",
+      "2026-10-30"
+    ],
+    "dias_antes": 30,
+    "dias_depois": 30,
+    "completa": true
+  },
+  "metodo": "Sales Report 1* apenas; RR depois/antes por dia; IC 95% poisson; controle = mediana de apps sem release/PPO/texto na janela",
+  "veredito": "não dá pra saber",
+  "motivo": "n pequeno no alvo (32 → 9; piso 30 por janela)",
+  "fonte": "pull_analytics.py",
+  "computed_at": "2026-10-31T20:32:03Z",
+  "controle_tipo": "relaxado (sem release nem texto; PPO ignorado) — só 0 app(s) no estrito",
+  "mode": "standard",
+  "confounders": {
+    "algorithm_changes": {
+      "state": "ok",
+      "events": [],
+      "isolavel": true
+    }
+  }
+}
