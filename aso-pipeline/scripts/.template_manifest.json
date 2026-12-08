@@ -1,0 +1,28 @@
+{
+  "copied_at": "2026-12-08",
+  "template": "_GambitStudio/aso/pipeline-template/scripts",
+  "files": {
+    "astro_mcp.py": "1ee6485f2a3db17599602259f8ade6d899c91ede20a064ff83800d8c4df7b213",
+    "check_research_schema.py": "c36c26d915e54e9e2b438b38dcf400f2cbe1d4928ff2808fe238cdda1d7e2662",
+    "meta_schema.py": "cab74a89865436146f8bca60a2bdcce37976fd7132f573923a59a3cc2b72b760",
+    "new_iteration.sh": "83616af852b15c1e35e947fd6733e2ff94dcab8963cb61767fdb1550ce3f85db",
+    "promote_winner.sh": "22f651e2bd2f7323ba3b2f18a95c4272c206b64382070f346e8c5c2105e34b07",
+    "pull_analytics.py": "89d5104be95fa81563dc4722e4974eb5a3f95ae7a68631b84b1a583ab283cbda",
+    "store_hints.py": "3493c572385e87250c667ed420edef940a782fa044812bd3282aac222e7abe5b",
+    "sync_current_from_asc.py": "2b5ba19c791e87b52bba7f3697128265732b72ea4ab16a632fe283891a924eb3",
+    "test_astro_mcp.py": "1b1c1a04b1cd5757a0bcd75a1c5180ede484aaf1b146e89163540f8ba03a2a66",
+    "test_iteration_lifecycle.py": "0abe0cd73113e340f565824677f8834e01387681872f79fe392a8f1d46bdba13",
+    "test_meta_schema.py": "047fb8a827c1811994486cbf9b48d024289cd8aff041656ffc37ed7148c3eec9",
+    "test_pull_analytics.py": "b492de945e89da4ced1537352b60d59bca4337ee7da633a9749d219f8e035993",
+    "test_sync_current.py": "2900e70bae8780f54b9dc50fb6194f36080dd2997bb4937f77077733cd5aa170",
+    "test_validate_proposed.py": "292740fdd56c7ce7eb5d36c0043e1f7744e8ead672a950cd64e8d4810dd0f79d",
+    "test_version_diff.py": "98eb922a96aac3f119e7e530e91207c9b8d1e75bdaf42cb486755610483d03fd",
+    "test_volume.py": "c75e7e2d105ea226e029acbcee22c4c102b60fbb5a60ee62a69e535785463405",
+    "validate_proposed.py": "0158774402937a21474625f33a30a4a8dedbf0cebddcf58b6e9bf1c642dc270a",
+    "validate_proposed.sh": "1d810b5d7a4bd4e0ece84da9f9a9d3e3fc03971ad3b04f107a098a4a98d83d1f",
+    "verify_current.py": "7b4915a514591cf9f180c40e2c17e1fca74c8a4a4b5dd7eb25001a154bed98dd",
+    "verify_current.sh": "43585e4b460ec3e2079da04849c29c38a13ff5b3688df0caa2a1b1009eaa0c01",
+    "version_diff.py": "ff1453f6bc0c4b9d33cff7a0ab58fd606b96fb472b7e5d262cab37e5727016ca",
+    "volume.py": "c1fb11a75eddb3b5a02198b19d533e1840d9f409cc9c8d204d8dace3e550baf2"
+  }
+}

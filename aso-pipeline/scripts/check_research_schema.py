@@ -11,7 +11,9 @@ Checked (only files that exist; a missing file is not this script's business):
   longtails_<store>_<YYYY-MM-DD>.csv   header LONGTAILS_HEADER, date in the name,
                                        Volume Source ∈ VOLUME_SOURCES on every row
   serp_winnability_<store>.csv         header SERP_HEADER, Volume Source ∈ VOLUME_SOURCES,
-                                       SERP Measured ∈ {yes, no}, Score ∈ the 4 scores
+                                       SERP Measured ∈ {yes, no}, Score ∈ the 4 scores,
+                                       Fit ∈ SCORED_FITS (FIT/EXPECTED/PARTIAL — MISMATCH is never scored)
+  term_fit_<locale>.csv                a `Verdict` column, Verdict ∈ FIT_VERDICTS on every row
   apple_popularity_<locale>_<date>.json  locale, storefront, generator, keywords[].volume_source
                                        ∈ {apple-official, apple-below-cutoff, not-verified}
   serp_top10_<store>.json              {<term>: {measured, our_rank, top10[], pulled_at}}
@@ -34,6 +36,12 @@ from pathlib import Path
 VOLUME_SOURCES = ("apple-official", "apple-below-cutoff", "apple-ads-search-terms", "not-verified")
 POPULARITY_SOURCES = ("apple-official", "apple-below-cutoff", "not-verified")
 SCORES = ("DOMINATE", "CLIMB", "LOTTERY", "UNWINNABLE")
+# aso-fit-checker verdicts (João 21/10/2026: "é esperado que um app desse nicho faça isso? ...
+# se a frase despertar click, jóia, depois a gente faz"). EXPECTED = the niche leaders do it and
+# we don't yet: allowed in name/subtitle/keywords, feature in research/feature_backlog.md.
+# PARTIAL = polysemous term, composition feeder only. MISMATCH never reaches the SERP stage.
+FIT_VERDICTS = ("FIT", "EXPECTED", "PARTIAL", "MISMATCH")
+SCORED_FITS = ("FIT", "EXPECTED", "PARTIAL")
 
 LONGTAILS_HEADER = ["Core Word", "Long Tail", "Source", "Popularity", "Official Pop", "Difficulty",
                     "Our Ranking", "Apps in Ranking", "Volume Source"]
@@ -41,6 +49,10 @@ SERP_HEADER = ["Term", "Fit", "Pop", "Official Pop", "Volume Source", "Diff", "O
                "Top3 Owner (ratings)", "Own Rating", "Gap", "Score", "Target Position D28",
                "Protecting/Needed Tokens", "CPP Candidate", "Notes"]
 GAP_HEADER = ["Term", "Competitors In Top10", "Our Rank", "Gap"]
+# store_hints.py (App Store autocomplete per storefront, João 31/10/2026): discovery only, never
+# volume. state keeps "the store has no suggestion" (empty) apart from "could not read" (#80b).
+STORE_HINTS_HEADER = ["term", "store", "position", "seed", "query", "date", "source", "kind", "contains_seed",
+                      "hits", "app_id", "app_title", "state"]
 
 
 # MARK: - Checks
@@ -87,7 +99,25 @@ def check_serp(path: Path) -> list[str]:
         issues += _value_issues(path, rows, "Volume Source", VOLUME_SOURCES)
         issues += _value_issues(path, rows, "SERP Measured", ("yes", "no"))
         issues += _value_issues(path, rows, "Score", SCORES)
+        issues += _value_issues(path, rows, "Fit", SCORED_FITS)
     return issues
+
+
+def check_store_hints(path: Path) -> list[str]:
+    header, rows = _read_csv(path)
+    issues = _header_issues(path, header, STORE_HINTS_HEADER)
+    if not issues:
+        issues += _value_issues(path, rows, "state", ("ok", "empty", "not-verified"))
+        ok = [r for r in rows if (r.get("state") or "").strip() == "ok"]
+        issues += _value_issues(path, ok, "kind", ("app_name", "query"))
+    return issues
+
+
+def check_term_fit(path: Path) -> list[str]:
+    header, rows = _read_csv(path)
+    if "Verdict" not in header:
+        return [f"{path.name}: sem coluna 'Verdict' (contrato: Term,Verdict,Reason,Inventory Feature,Live)"]
+    return _value_issues(path, rows, "Verdict", FIT_VERDICTS)
 
 
 def check_gap(path: Path) -> list[str]:
@@ -125,9 +155,11 @@ def check_serp_top10(path: Path) -> list[str]:
 RULES = [
     ("longtails_*.csv", check_longtails),
     ("serp_winnability_*.csv", check_serp),
+    ("term_fit_*.csv", check_term_fit),
     ("keyword_gap_*.csv", check_gap),
     ("apple_popularity_*.json", check_popularity),
     ("serp_top10_*.json", check_serp_top10),
+    ("store_hints_*.csv", check_store_hints),
 ]
 
 

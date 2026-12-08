@@ -53,6 +53,8 @@ Subcommands:
                                snapshot FILES (astro_mcp.py pull), never the Astro itself
   baselines --compare          number of record (Sales 1*) vs a 2nd counter; > 10% = exit 1
   cvr                          r15 unique impressions ÷ installs 1* per territory, with n
+  sales-day YYYY-MM-DD         read-only check: that day's Sales report per vendor (installs 1*
+                               of the app + all apps), straight from the ASC; never writes the cache
 Checkpoints: D7 = re-index only (no verdict, no rollback) · D14 first reading · D28 final.
 
 Sales cache: vendor-wide daily TSVs (`YYYY-MM-DD.tsv.gz`) in $ASO_SALES_CACHE
@@ -61,7 +63,8 @@ from /v1/salesReports; every app's pipeline shares it (one request per day per
 lab, not per app — the key's quota is 3600/h, LEARNINGS #57d).
 
 Env vars (defaults match GambitStudio):
-  APP_STORE_CONNECT_KEY_ID / _ISSUER_ID / _KEY_PATH / _VENDOR_NUMBER
+  APP_STORE_CONNECT_KEY_ID / _ISSUER_ID / _KEY_PATH
+  ASC_VENDOR_NUMBERS="a,b" (default: the lab list in scripts/asc/asc_vendors.py)
   APP_ID (default: 6758740138)   APP_BUNDLE_ID (default: com.gambitstudio.soninho)
   APP_SKU (default: )  ASO_SALES_CACHE  GAMBIT_LAB
 """
@@ -89,11 +92,15 @@ ISSUER_ID = os.environ.get("APP_STORE_CONNECT_ISSUER_ID", "98c49316-b223-4d64-95
 KEY_PATH = os.path.expanduser(
     os.environ.get("APP_STORE_CONNECT_KEY_PATH", "~/Documents/GambitStudio/_GambitStudio/keys/asc_api_key.p8")
 )
-VENDOR_NUMBER = os.environ.get("APP_STORE_CONNECT_VENDOR_NUMBER", "88531754")
 APP_ID = os.environ.get("APP_ID", "6758740138")
 BUNDLE_ID = os.environ.get("APP_BUNDLE_ID", "com.gambitstudio.soninho")
 APP_SKU = os.environ.get("APP_SKU", "")  # legacy filter for the baseline report
 LAB = Path(os.environ.get("GAMBIT_LAB", "~/Documents/GambitStudio/_GambitStudio")).expanduser()
+# Every Sales vendor of the account, from the lab's ONE list (scripts/asc/asc_vendors.py): the PF vendor until
+# 02/12/2026, the LTDA vendor after the Organization migration. A Sales day is the SUM of all of them (#154).
+sys.path.insert(0, str(LAB / "scripts" / "asc"))
+from asc_vendors import is_no_report, vendor_numbers  # noqa: E402
+VENDOR_NUMBERS = vendor_numbers()
 SALES_CACHE = Path(os.environ.get("ASO_SALES_CACHE", str(LAB / "cache" / "sales"))).expanduser()
 
 API_BASE = "https://api.appstoreconnect.apple.com"
@@ -186,38 +193,83 @@ def cache_path(d: date) -> Path:
     return SALES_CACHE / f"{d.isoformat()}.tsv.gz"
 
 
-def fetch_sales_day(sess, d: date) -> bytes | None:
-    """Raw gzipped vendor-wide SALES/SUMMARY/DAILY report; None when Apple has none."""
+class SalesReadError(RuntimeError):
+    """A vendor's Sales report could not be read (401/429/5xx/network): the day is NOT read."""
+
+
+def fetch_sales_day(sess, d: date, vendors=None) -> bytes | None:
+    """Gzipped SALES/SUMMARY/DAILY report merged over every vendor; None when no vendor has one.
+    Raises SalesReadError when ANY vendor failed — a partial day is never cached as complete (#80b, #154)."""
+    return _merge_gz_reports([_fetch_vendor_sales_day(sess, d, v) for v in (vendors or VENDOR_NUMBERS)])
+
+
+def _merge_gz_reports(parts):
+    """Gzipped TSV reports (one per vendor) -> one gzipped TSV in the first header's column order; None if all empty."""
+    import gzip as _gz
+    header, lines = None, []
+    for raw in parts:
+        if not raw:
+            continue
+        try:
+            text = _gz.decompress(raw).decode("utf-8")
+        except OSError:
+            text = raw.decode("utf-8", "ignore")
+        rows = [ln for ln in text.split("\n") if ln.strip()]
+        if not rows:
+            continue
+        if header is None:
+            header, cols = rows[0], rows[0].split("\t")
+            lines += rows[1:]
+            continue
+        own = rows[0].split("\t")
+        for ln in rows[1:]:
+            vals = dict(zip(own, ln.split("\t")))
+            lines.append("\t".join(vals.get(c, "") for c in cols))
+    if header is None:
+        return None
+    return _gz.compress(("\n".join([header] + lines) + "\n").encode("utf-8"))
+
+
+def _fetch_vendor_sales_day(sess, d: date, vendor: str) -> bytes | None:
+    """Raw gzipped SALES/SUMMARY/DAILY report of ONE vendor; None when that vendor has none (404 / 400
+    'Invalid vendor number'); SalesReadError on any other failure."""
     sess.headers["Authorization"] = f"Bearer {jwt_token()}"
-    r = sess.get(
-        f"{API_BASE}/v1/salesReports",
-        params={
-            "filter[frequency]": "DAILY", "filter[reportSubType]": "SUMMARY",
-            "filter[reportType]": "SALES", "filter[vendorNumber]": VENDOR_NUMBER,
-            "filter[reportDate]": d.isoformat(),
-        },
-        headers={"Accept": "application/a-gzip"},
-    )
-    if r.status_code == 404:
+    try:
+        r = sess.get(
+            f"{API_BASE}/v1/salesReports",
+            params={
+                "filter[frequency]": "DAILY", "filter[reportSubType]": "SUMMARY",
+                "filter[reportType]": "SALES", "filter[vendorNumber]": vendor,
+                "filter[reportDate]": d.isoformat(),
+            },
+            headers={"Accept": "application/a-gzip"},
+        )
+    except Exception as e:  # network: not read, never "no sales"
+        raise SalesReadError(f"[{d}] vendor {vendor}: {type(e).__name__}: {e}") from e
+    if is_no_report(r.status_code, r.text if r.status_code != 200 else ""):
         return None
     if r.status_code != 200:
-        print(f"  [{d}] HTTP {r.status_code}: {r.text[:200]}", file=sys.stderr)
-        return None
+        raise SalesReadError(f"[{d}] vendor {vendor}: HTTP {r.status_code}: {r.text[:200]}")
     return r.content
 
 
 def ensure_sales_cache(sess, start: date, end: date) -> int:
-    """Fill SALES_CACHE for start..end. A day older than 3d with no report is
-    cached as an EMPTY file (Apple has nothing for it); recent 404s are retried
-    next time. Returns the number of requests made."""
+    """Fill SALES_CACHE for start..end. A day older than 3d with no report on any
+    vendor is cached as an EMPTY file (Apple has nothing for it); recent 404s and
+    days where any vendor failed are retried next time. Returns the number of days fetched."""
     SALES_CACHE.mkdir(parents=True, exist_ok=True)
     n = 0
     d = start
     while d <= end:
         p = cache_path(d)
         if not p.exists():
-            raw = fetch_sales_day(sess, d)
             n += 1
+            try:
+                raw = fetch_sales_day(sess, d)
+            except SalesReadError as e:  # some vendor not read: nothing cached, retried next run
+                print(f"  ! sales {e} — day not cached", file=sys.stderr)
+                d += timedelta(days=1)
+                continue
             if raw is not None:
                 p.write_bytes(raw)
             elif (TODAY - d).days > 3:
@@ -1471,6 +1523,54 @@ def cmd_cvr(args):
     return 0
 
 
+# ─── Read-only Sales check per vendor ───────────────────────────────────────
+def _installs_of(raw: bytes | None, app_id: str | None) -> tuple[int, int]:
+    """(installs 1* of app_id, installs 1* of every app) in one gzipped Sales TSV."""
+    if not raw:
+        return 0, 0
+    try:
+        text = gzip.decompress(raw).decode("utf-8")
+    except OSError:
+        text = raw.decode("utf-8", "ignore")
+    mine = total = 0
+    for r in csv.DictReader(io.StringIO(text), delimiter="\t"):
+        if (r.get("Parent Identifier") or "").strip() or (r.get("Product Type Identifier") or "").strip() not in INSTALL:
+            continue
+        try:
+            u = int(r.get("Units") or 0)
+        except ValueError:
+            continue
+        total += u
+        if app_id and (r.get("Apple Identifier") or "").strip() == app_id:
+            mine += u
+    return mine, total
+
+
+def cmd_sales_day(args):
+    """One day, every vendor, straight from the ASC — nothing is written to the cache (#154)."""
+    d = date.fromisoformat(args.date)
+    app_id = args.app_id or (APP_ID if not APP_ID.startswith("__") else None)
+    sess = session()
+    sum_mine = sum_total = 0
+    print(f"Sales {d} — app {app_id or '(all)'} — vendors {', '.join(VENDOR_NUMBERS)} (read-only, cache untouched)")
+    for v in VENDOR_NUMBERS:
+        try:
+            raw = _fetch_vendor_sales_day(sess, d, v)
+        except SalesReadError as e:
+            print(f"  vendor {v}: NOT READ — {e}")
+            return 2
+        mine, total = _installs_of(raw, app_id)
+        sum_mine += mine; sum_total += total
+        print(f"  vendor {v}: {'no report' if raw is None else 'ok'} — installs 1* app={mine} all_apps={total}")
+    print(f"  SUM: app={sum_mine} all_apps={sum_total}")
+    cached = Path(args.cache) / f"{d.isoformat()}.tsv.gz"
+    if cached.exists():
+        c_mine, c_total = _installs_of(cached.read_bytes(), app_id)
+        flag = "matches" if (c_mine, c_total) == (sum_mine, sum_total) else "DIFFERS — delete the file to refetch"
+        print(f"  cache {cached.name}: app={c_mine} all_apps={c_total} ({flag})")
+    return 0
+
+
 # ─── Legacy baseline report (kept: extractor + Day 0 human summary) ─────────
 def cmd_baseline(args):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -1572,12 +1672,14 @@ def main(argv=None):
     p.add_argument("--weeks", type=int, default=4); p.add_argument("--since"); p.add_argument("--until")
     p.add_argument("--source", help="filter impressions by Source Type (e.g. 'App Store search')")
     p.add_argument("--countries"); p.add_argument("--out"); p.add_argument("--json", action="store_true")
+    p = sub.add_parser("sales-day", help="read-only: one day's Sales per vendor, cache untouched")
+    p.add_argument("date", help="YYYY-MM-DD")
     args = ap.parse_args(argv)
     args.cache = Path(args.cache).expanduser()
     return {"baseline": cmd_baseline, "d0": cmd_d0, "checkpoint": cmd_checkpoint, "final": cmd_final,
             "floor": cmd_floor, "quarantine": cmd_quarantine, "gate": cmd_gate, "mode": cmd_mode,
             "ratings": cmd_ratings, "positions": cmd_positions, "baselines": cmd_baselines,
-            "cvr": cmd_cvr}.get(args.cmd or "baseline")(args)
+            "cvr": cmd_cvr, "sales-day": cmd_sales_day}.get(args.cmd or "baseline")(args)
 
 
 if __name__ == "__main__":
