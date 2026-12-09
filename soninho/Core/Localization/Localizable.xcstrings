@@ -44264,24 +44264,6 @@
     "stats_awake_description" : {
       "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Time awake during the night"
-          }
-        },
-        "es-ES" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo despierto durante la noche"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo acordado durante a noite"
-          }
-        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -44316,6 +44298,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Χρόνος ξύπνιος μέσα στη νύχτα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time awake during the night"
           }
         },
         "es" : {
@@ -44406,6 +44394,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Czas czuwania w nocy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tempo acordado durante a noite"
           }
         },
         "pt-PT" : {
@@ -60333,7 +60327,7 @@
             "value" : "Calibrating…"
           }
         },
-        "es-ES" : {
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Calibrando…"
@@ -60350,24 +60344,6 @@
     "tracker_calibrating_progress" : {
       "extractionState" : "manual",
       "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Calibrating… %1$lld/%2$lld min"
-          }
-        },
-        "es-ES" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Calibrando… %1$lld/%2$lld min"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Calibrando… %1$lld/%2$lld min"
-          }
-        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -60402,6 +60378,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Βαθμονόμηση… %1$lld/%2$lld λεπτά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibrating… %1$lld/%2$lld min"
           }
         },
         "es" : {
@@ -60492,6 +60474,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kalibracja… %1$lld/%2$lld min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibrando… %1$lld/%2$lld min"
           }
         },
         "pt-PT" : {

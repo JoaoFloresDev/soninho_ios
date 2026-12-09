@@ -76,6 +76,8 @@ final class ReviewService {
     }
 
     // MARK: - Properties
+    /// Analytics hook, wired in `@main` (`review_prompt_requested` with its `trigger`).
+    var onEvent: ((String, [String: Any]) -> Void)?
     private let defaults = UserDefaults.standard
     /// A request is waiting for its moment; a second aha-moment inside that
     /// window must not queue another one.
@@ -123,7 +125,7 @@ final class ReviewService {
             // attempt for the next aha-moment.
             guard !self.isWakeUpScreenVisible, self.requestNativeReview() else { return }
             self.recordRequest(date: Date())
-            Analytics.log("review_prompt_requested", ["trigger": trigger.rawValue])
+            self.onEvent?("review_prompt_requested", ["trigger": trigger.rawValue])
         }
         return true
     }

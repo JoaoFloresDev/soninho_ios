@@ -14,6 +14,8 @@ struct OnboardingView: View {
     @StateObject private var viewModel = OnboardingViewModel()
     @Binding var isOnboardingComplete: Bool
     @State private var showPaywall = false
+    /// A subscriber still gets the paywall step, in its "você é Premium" state.
+    @State private var paywallMode: PaywallView.Mode = .offer
 
     // MARK: - Constants
     /// One curve for every stage change: onboarding → paywall → app all push sideways.
@@ -23,7 +25,7 @@ struct OnboardingView: View {
     var body: some View {
         ZStack {
             if showPaywall {
-                PaywallView(isPresented: paywallPresented)
+                PaywallView(isPresented: paywallPresented, mode: paywallMode)
                     .transition(.push(from: .trailing))
             } else {
                 pages
@@ -108,10 +110,9 @@ struct OnboardingView: View {
     /// The paywall comes right after the last step; whatever the user does
     /// there (buy, restore or close), onboarding ends when it goes away.
     private func finishOnboarding() {
-        guard !StoreKitManager.shared.isPremium else {
-            completeOnboarding()
-            return
-        }
+        // Always shown, never skipped for a subscription flag: a subscriber
+        // sees the paywall in its owned state and closes it.
+        paywallMode = .forCurrentUser
         PaywallAnalytics.source = "onboarding"
         // Last step seen: onboarding is done for good even if the app is killed on the
         // paywall (next launch opens the app; the paywall stays on the PRO pill).

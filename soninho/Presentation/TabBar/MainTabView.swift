@@ -11,6 +11,8 @@ import SwiftUI
 extension Notification.Name {
     static let didSwitchToDataTab = Notification.Name("didSwitchToDataTab")
     static let didRequestSwitchToSleepTab = Notification.Name("didRequestSwitchToSleepTab")
+    /// Deep link `soninho://alarm` (or the bare scheme): land on the Alarm tab.
+    static let didRequestSwitchToAlarmTab = Notification.Name("didRequestSwitchToAlarmTab")
     static let didRequestStartSleepTracking = Notification.Name("didRequestStartSleepTracking")
     /// Posted when an alarm is fully dismissed (not snoozed) — ends any active
     /// sleep tracking session.
@@ -118,6 +120,9 @@ struct MainTabView: View {
             selectedTab = .tracker
         }
         .onReceive(NotificationCenter.default.publisher(for: .didRequestAddAlarm)) { _ in
+            selectedTab = .alarm
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .didRequestSwitchToAlarmTab)) { _ in
             selectedTab = .alarm
         }
     }

@@ -21,7 +21,9 @@ struct SoninhoApp: App {
     // MARK: - Init
     init() {
         Analytics.configure()
+        // MARK: - Analytics hooks
         PaywallAnalytics.onEvent = { name, params in Analytics.log(name, params) }
+        ReviewService.shared.onEvent = { name, params in Analytics.log(name, params) }
         SunriseFeaturePoll.start()
         StoreKitManager.shared.configure(
             weekly: AppConstants.weeklyProductId,
@@ -127,6 +129,24 @@ struct SoninhoApp: App {
             .onAppear {
                 handleAppLaunch()
             }
+            .onOpenURL { url in
+                handleDeepLink(url)
+            }
+        }
+    }
+
+    // MARK: - Deep Links
+    /// `soninho://alarm` (or `soninho://` / `soninho://home`) opens the Alarm tab,
+    /// `soninho://sleep` the Sleep tab. Before onboarding is done the link is ignored.
+    private func handleDeepLink(_ url: URL) {
+        guard let link = DeepLink(url: url) else { return }
+        Analytics.log("feature_used", ["name": "deeplink", "source": link.rawValue])
+        guard isOnboardingComplete else { return }
+        switch link {
+        case .home, .alarm:
+            NotificationCenter.default.post(name: .didRequestSwitchToAlarmTab, object: nil)
+        case .sleep:
+            NotificationCenter.default.post(name: .didRequestSwitchToSleepTab, object: nil)
         }
     }
 
