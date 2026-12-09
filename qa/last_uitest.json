@@ -1,0 +1,118 @@
+{
+  "app": "soninho",
+  "app_dir": "/Users/joaoflores/Documents/GambitStudio/Apps/intermediate/soninho_ios/soninho-integration",
+  "bundle_id": "com.gambitstudio.soninho",
+  "commit": "8bf3855f10cd10d566bd80f7a3bd61e2e8ad931f",
+  "dirty_paths": [],
+  "started_at": "2026-12-09T03:43:57-03:00",
+  "finished_at": "2026-12-09T04:30:14-03:00",
+  "pass": true,
+  "configuration": "Debug",
+  "simulator": "BE55253D-DDE3-4173-96A4-45CF8F072C9C",
+  "xcode": "Xcode 26.1",
+  "kit_pins": {
+    "paywallkit": "2dc0139d35ce5c4e7bdc58ef34f1d843a2ac7ca4"
+  },
+  "taps_total": 130,
+  "tests": [
+    {
+      "name": "test_01_FirstRun_Onboarding_Paywall_Plans_Close",
+      "result": "pass",
+      "taps": 0,
+      "seconds": 110
+    },
+    {
+      "name": "test_02_Paywall_CTA_Cancel_Restore",
+      "result": "pass",
+      "taps": 8,
+      "seconds": 198
+    },
+    {
+      "name": "test_03_Paywall_LegalLinks",
+      "result": "pass",
+      "taps": 5,
+      "seconds": 115
+    },
+    {
+      "name": "test_04_Tabs_Crawl",
+      "result": "pass",
+      "taps": 35,
+      "seconds": 329
+    },
+    {
+      "name": "test_05_Returning_User_Paywall_From_App",
+      "result": "pass",
+      "taps": 7,
+      "seconds": 137
+    },
+    {
+      "name": "test_06_DeepLinks",
+      "result": "skip",
+      "taps": 0,
+      "seconds": 81
+    },
+    {
+      "name": "test_201_Flow_sleep_tab_open",
+      "result": "pass",
+      "taps": 4,
+      "seconds": 105
+    },
+    {
+      "name": "test_202_Flow_alarm_sheet_cancel_then_sleep_tab",
+      "result": "pass",
+      "taps": 7,
+      "seconds": 178
+    },
+    {
+      "name": "test_203_Flow_alarm_create_save_relaunch",
+      "result": "pass",
+      "taps": 7,
+      "seconds": 181
+    },
+    {
+      "name": "test_204_Flow_gated_mission_paywall",
+      "result": "pass",
+      "taps": 16,
+      "seconds": 269
+    },
+    {
+      "name": "test_205_Flow_settings_paywall_restore_relaunch",
+      "result": "pass",
+      "taps": 8,
+      "seconds": 182
+    },
+    {
+      "name": "test_301_State_first_run_onboarding",
+      "result": "pass",
+      "taps": 10,
+      "seconds": 160
+    },
+    {
+      "name": "test_302_State_stats_seeded_nights",
+      "result": "pass",
+      "taps": 9,
+      "seconds": 190
+    },
+    {
+      "name": "test_303_State_smart_alarm_seeded",
+      "result": "pass",
+      "taps": 5,
+      "seconds": 184
+    },
+    {
+      "name": "test_304_State_bedside_light_seeded",
+      "result": "pass",
+      "taps": 3,
+      "seconds": 141
+    },
+    {
+      "name": "test_305_State_premium_look_owned_paywall",
+      "result": "pass",
+      "taps": 6,
+      "seconds": 187
+    }
+  ],
+  "artifacts": "/Users/joaoflores/Documents/GambitStudio/Apps/intermediate/soninho_ios/soninho-integration/qa/uitest_runs/2026-12-09_034357",
+  "generator": "state_tree.py v1",
+  "partial": false
+}
