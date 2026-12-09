@@ -23,7 +23,7 @@ final class OnboardingViewModel: ObservableObject {
     private let storageService: StorageService
 
     // MARK: - Published Properties
-    @Published var currentPage = 0 {
+    @Published var currentPage = TestStates.onboardingPageIndex ?? 0 {
         didSet { Analytics.onboardingStepViewed(currentPage + 1) }
     }
     private let startedAt = Date()

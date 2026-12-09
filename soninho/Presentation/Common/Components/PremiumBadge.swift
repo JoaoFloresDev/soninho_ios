@@ -37,9 +37,9 @@ struct PremiumBadge: View {
 /// Whether the premium look should show. `-QAPremiumUI` forces it in DEBUG builds so
 /// the subscriber screens can be checked in the simulator without a purchase.
 enum PremiumUI {
-    static var isForced: Bool {
+    @MainActor static var isForced: Bool {
         #if DEBUG
-        return ProcessInfo.processInfo.arguments.contains("-QAPremiumUI")
+        return ProcessInfo.processInfo.arguments.contains("-QAPremiumUI") || TestStates.forcesPremiumUI
         #else
         return false
         #endif
