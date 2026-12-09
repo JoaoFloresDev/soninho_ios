@@ -8,6 +8,7 @@
 import SwiftUI
 import UserNotifications
 import PaywallKit
+import FirebaseCrashlytics
 
 @main
 struct SoninhoApp: App {
@@ -23,6 +24,11 @@ struct SoninhoApp: App {
         Analytics.configure()
         // MARK: - Analytics hooks
         PaywallAnalytics.onEvent = { name, params in Analytics.log(name, params) }
+        // PaywallKit crash reporting (taxonomy §6, LEARNINGS #152): paywall_source / products_state keys,
+        // breadcrumbs and a non-fatal per StoreKit error or paywall shown without prices. A cancel never lands here.
+        PaywallDiagnostics.onSetKey = { key, value in Crashlytics.crashlytics().setCustomValue(value, forKey: key) }
+        PaywallDiagnostics.onLog = { message in Crashlytics.crashlytics().log(message) }
+        PaywallDiagnostics.onNonFatal = { error, info in Crashlytics.crashlytics().record(error: error, userInfo: info) }
         ReviewService.shared.onEvent = { name, params in Analytics.log(name, params) }
         SunriseFeaturePoll.start()
         StoreKitManager.shared.configure(
