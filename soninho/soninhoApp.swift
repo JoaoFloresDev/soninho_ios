@@ -22,6 +22,7 @@ struct SoninhoApp: App {
     init() {
         Analytics.configure()
         PaywallAnalytics.onEvent = { name, params in Analytics.log(name, params) }
+        SunriseFeaturePoll.start()
         StoreKitManager.shared.configure(
             weekly: AppConstants.weeklyProductId,
             yearly: AppConstants.yearlyProductId
@@ -136,6 +137,8 @@ struct SoninhoApp: App {
     private func handleScenePhaseChange(_ phase: ScenePhase) {
         switch phase {
         case .active:
+            // One calendar day of use for the feature poll's display rule.
+            FeaturePollService.shared.recordUse()
             // Stop background keep-alive when app is fully in foreground
             BackgroundAlarmPlayer.shared.stopBackgroundKeepAlive()
             Task {
