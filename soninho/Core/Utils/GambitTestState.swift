@@ -91,6 +91,12 @@ public enum GambitTestState {
     /// Stays `.inactive` until `bootstrap()` runs (DEBUG builds of the app only).
     public private(set) static var configuration: GambitTestConfiguration = .inactive
     private static var windowObserver: NSObjectProtocol?
+    private static var didSignalReady = false
+
+    /// Line written to stderr once the root view is on screen. capture_states.py launches with
+    /// `simctl launch --stderr=<file>` and shoots right after it — on the Intel Mac the first frame
+    /// lands 1.5-4 s after `simctl launch` returns, so a fixed wait caught the launch screen.
+    public static let readyMarker = "[GambitTestState] ready"
 
     /// The requested state name, or nil.
     public static var current: String? { configuration.state }
@@ -138,6 +144,14 @@ public enum GambitTestState {
         return number - 1
     }
 
+    /// Called by `gambitTestMode()` on the root's first appearance (next runloop turn, so the
+    /// frame is committed). Writes `readyMarker` to stderr (unbuffered) once per launch.
+    public static func signalReady() {
+        guard configuration.state != nil, !didSignalReady else { return }
+        didSignalReady = true
+        FileHandle.standardError.write(Data("\(readyMarker) state=\(configuration.state ?? "-")\n".utf8))
+    }
+
     // MARK: - Helpers
     /// Unit tests only: sets the configuration without touching UIKit.
     static func setConfigurationForTesting(_ newValue: GambitTestConfiguration) {
@@ -157,15 +171,22 @@ public enum GambitTestState {
 // MARK: - SwiftUI
 private struct GambitTestModeModifier: ViewModifier {
     let fast: Bool
+    let signalsReady: Bool
 
     func body(content: Content) -> some View {
-        if fast {
-            content.transaction { transaction in
-                transaction.disablesAnimations = true
-                transaction.animation = nil
+        Group {
+            if fast {
+                content.transaction { transaction in
+                    transaction.disablesAnimations = true
+                    transaction.animation = nil
+                }
+            } else {
+                content
             }
-        } else {
-            content
+        }
+        .onAppear {
+            guard signalsReady else { return }
+            DispatchQueue.main.async { GambitTestState.signalReady() }
         }
     }
 }
@@ -175,7 +196,8 @@ public extension View {
     /// A no-op unless `GambitTestState.bootstrap()` ran with a state or `-gambitFast YES`.
     @MainActor
     func gambitTestMode() -> some View {
-        modifier(GambitTestModeModifier(fast: GambitTestState.isFast))
+        modifier(GambitTestModeModifier(fast: GambitTestState.isFast,
+                                        signalsReady: GambitTestState.current != nil))
     }
 }
 #endif
