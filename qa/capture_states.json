@@ -1,18 +1,157 @@
 {
- "_note": "States of -gambitState (soninho/Core/Utils/TestStates.swift). Captured with zero taps by _GambitStudio/tools/sim-capture/capture_states.py. baseline_args = how to reach the same screen with test mode OFF (only where no tap is needed), for the glass/fidelity comparison.",
+ "_note": "States of -gambitState (soninho/Core/Utils/TestStates.swift). Captured with zero taps by _GambitStudio/tools/sim-capture/capture_states.py. baseline_args = how to reach the same screen with test mode OFF (only where no tap is needed), for the glass/fidelity comparison. Entries with gambit_state + args reuse a screen with extra DEBUG launch args (data seeds, QA previews).",
  "app": "sunrise",
  "bundle_id": "com.gambitstudio.soninho",
- "launch_arguments": ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"],
+ "launch_arguments": [
+  "-AppleLanguages",
+  "(en)",
+  "-AppleLocale",
+  "en_US"
+ ],
  "states": [
-  {"name": "onboarding.1", "job": "new user, first screen: what the app promises", "baseline_args": ["-hasCompletedOnboarding", "NO"]},
-  {"name": "onboarding.2", "job": "new user, page 2: the smart wake window"},
-  {"name": "onboarding.3", "job": "new user, page 3: sleep estimate, CTA Get started"},
-  {"name": "paywall", "job": "after onboarding: decide whether to subscribe or close (X after 1 s)", "wait": 1.2},
-  {"name": "paywall.owned", "job": "subscriber opens Premium from Settings: confirms what is active", "wait": 1.2},
-  {"name": "tab.alarm", "job": "returning user: set or check tomorrow's alarm", "baseline_args": ["-hasCompletedOnboarding", "YES"]},
-  {"name": "tab.sleep", "job": "bedtime: start tracking the night"},
-  {"name": "tab.stats", "job": "morning: read last nights (seeded DEBUG-SEED nights)"},
-  {"name": "tab.settings", "job": "adjust sleep settings / open Premium"},
-  {"name": "premium", "job": "subscriber on the Alarm tab: premium marker visible", "baseline_args": ["-hasCompletedOnboarding", "YES", "-QAPremiumUI"]}
+  {
+   "name": "onboarding.1",
+   "job": "new user, first screen: what the app promises",
+   "baseline_args": [
+    "-hasCompletedOnboarding",
+    "NO"
+   ]
+  },
+  {
+   "name": "onboarding.2",
+   "job": "new user, page 2: the smart wake window"
+  },
+  {
+   "name": "onboarding.3",
+   "job": "new user, page 3: sleep estimate, CTA Get started"
+  },
+  {
+   "name": "paywall",
+   "job": "after onboarding: decide whether to subscribe or close (X after 1 s)",
+   "wait": 1.2
+  },
+  {
+   "name": "paywall.owned",
+   "job": "subscriber opens Premium from Settings: confirms what is active",
+   "wait": 1.2
+  },
+  {
+   "name": "tab.alarm",
+   "job": "returning user: set or check tomorrow's alarm",
+   "baseline_args": [
+    "-hasCompletedOnboarding",
+    "YES"
+   ]
+  },
+  {
+   "name": "tab.sleep",
+   "job": "bedtime: start tracking the night"
+  },
+  {
+   "name": "tab.stats",
+   "job": "morning: read last nights (seeded DEBUG-SEED nights)"
+  },
+  {
+   "name": "tab.settings",
+   "job": "adjust sleep settings / open Premium"
+  },
+  {
+   "name": "premium",
+   "job": "subscriber on the Alarm tab: premium marker visible",
+   "baseline_args": [
+    "-hasCompletedOnboarding",
+    "YES",
+    "-QAPremiumUI"
+   ]
+  },
+  {
+   "name": "sleep.light",
+   "gambit_state": "tab.sleep",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-QASleepLightSeed",
+    "20"
+   ],
+   "wait": 2.0,
+   "job": "bedtime, light on: check when the dawn light starts and the alarm, then tap Começar (row right above Começar, subtitle never wraps one time alone)"
+  },
+  {
+   "name": "sleep.light.off",
+   "gambit_state": "tab.sleep",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-QASleepLightSeed",
+    "0"
+   ],
+   "wait": 2.0,
+   "job": "bedtime, light off: see the light is off and turn it on if wanted, then Começar"
+  },
+  {
+   "name": "sleep.noalarm",
+   "gambit_state": "tab.sleep",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-SmartWakeTestReset",
+    "1"
+   ],
+   "wait": 2.0,
+   "job": "bedtime with no alarm in the next hours: understand the light needs an alarm and tap Criar alarme"
+  },
+  {
+   "name": "sleep.tracking",
+   "gambit_state": "tab.sleep",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-QASleepLightSeed",
+    "20",
+    "-QATrackingPreview",
+    "1"
+   ],
+   "wait": 2.0,
+   "job": "in bed, tracking running, light not open: put the phone down, optionally tap Ativar luz do amanhecer; cancel only inside the ⋯"
+  },
+  {
+   "name": "sleep.tracking.nolight",
+   "gambit_state": "tab.sleep",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-QASleepLightSeed",
+    "0",
+    "-QATrackingPreview",
+    "1"
+   ],
+   "wait": 2.0,
+   "job": "in bed, tracking running, no light: put the phone down; in the morning tap Acordar"
+  },
+  {
+   "name": "alarm.light",
+   "gambit_state": "tab.alarm",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-QASleepLightSeed",
+    "20"
+   ],
+   "wait": 2.0,
+   "job": "returning user on the Alarm tab with tonight's alarm (light on): check/edit alarms; no dawn-light card here"
+  },
+  {
+   "name": "alarm.poll",
+   "gambit_state": "tab.alarm",
+   "args": [
+    "-QASkipPermissionPrompts",
+    "YES",
+    "-SmartWakeTestReset",
+    "1",
+    "-featurePollPreview"
+   ],
+   "wait": 2.0,
+   "job": "engaged user (5+ days) on the Alarm tab: answer the one-tap poll at the end or ignore it; it must be the last block"
+  }
  ]
 }
