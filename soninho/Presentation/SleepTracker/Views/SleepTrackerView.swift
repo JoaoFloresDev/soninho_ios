@@ -218,7 +218,7 @@ struct SleepTrackerView: View {
                         icon: "waveform.path.ecg",
                         title: String(localized: "tracker_step2_title"),
                         description: String(localized: "tracker_step2_desc_estimate"),
-                        color: AppColors.deepSleep
+                        color: AppColors.primary
                     )
 
                     StepCard(
@@ -527,11 +527,12 @@ struct SleepTrackerView: View {
         min(1.0, CGFloat(movementInTurns / 2))
     }
 
+    /// Warm family only: quiet = warm grey, then orange, amber, red.
     private var movementBarColor: Color {
         if movementInTurns < 0.15 {
-            return AppColors.deepSleep
+            return AppColors.textTertiary
         } else if movementInTurns < 0.5 {
-            return AppColors.lightSleep
+            return AppColors.primary.opacity(0.6)
         } else if movementInTurns < 1.0 {
             return AppColors.warning
         } else {
@@ -577,9 +578,9 @@ struct SleepTrackerView: View {
 
     private var soundBarColor: Color {
         if viewModel.soundLevel < 0.08 {
-            return AppColors.deepSleep
+            return AppColors.textTertiary
         } else if viewModel.soundLevel < 0.18 {
-            return AppColors.lightSleep
+            return AppColors.primary.opacity(0.6)
         } else if viewModel.soundLevel < 0.35 {
             return AppColors.warning
         } else {
