@@ -86,6 +86,18 @@ final class StorageService: ObservableObject {
         AlarmOccurrenceLedger.clear(alarmId: alarm.id.uuidString)
     }
 
+    /// Changes only the sunrise light minutes of one alarm. Unlike saveAlarm
+    /// it keeps the occurrence ledger: the light does not move the alarm, so
+    /// an occurrence that already rang early must stay skipped.
+    func updateSunriseLightMinutes(_ minutes: Int, forAlarmId id: UUID) {
+        var alarms = loadAlarms()
+        guard let index = alarms.firstIndex(where: { $0.id == id }) else { return }
+        alarms[index].sunriseLightMinutes = minutes
+        if let alarmsData = try? encoder.encode(alarms) {
+            defaults.set(alarmsData, forKey: StorageKeys.savedAlarms)
+        }
+    }
+
     func loadAlarms() -> [AlarmModel] {
         guard let data = defaults.data(forKey: StorageKeys.savedAlarms) else { return [] }
         if let alarms = try? decoder.decode([AlarmModel].self, from: data) {

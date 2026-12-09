@@ -15,6 +15,12 @@ extension Notification.Name {
     /// Posted when an alarm is fully dismissed (not snoozed) — ends any active
     /// sleep tracking session.
     static let didCompleteAlarm = Notification.Name("didCompleteAlarm")
+    /// Asks the Alarm tab to open the new-alarm sheet (from the Sleep tab's
+    /// sunrise light row when there is no alarm tonight).
+    static let didRequestAddAlarm = Notification.Name("didRequestAddAlarm")
+    /// Posted after any alarm is saved, toggled, deleted or has its sunrise
+    /// light changed — the object is the sender, so it can skip its own post.
+    static let didChangeAlarms = Notification.Name("didChangeAlarms")
 }
 
 // MARK: - Tab Item
@@ -110,6 +116,9 @@ struct MainTabView: View {
         }
         .onReceive(NotificationCenter.default.publisher(for: .didRequestSwitchToSleepTab)) { _ in
             selectedTab = .tracker
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .didRequestAddAlarm)) { _ in
+            selectedTab = .alarm
         }
     }
 }

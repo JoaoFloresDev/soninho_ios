@@ -31,12 +31,13 @@ final class SmartAlarmViewModel: ObservableObject {
     /// Whether the alarm can be silenced (permissions / iOS version) — shown
     /// on the Alarms tab so it never fails quietly.
     @Published private(set) var reliability: AlarmReliability = .systemAlarm
-    /// Set right after saving an alarm with the sunrise light on, to walk the
-    /// user through leaving Sunrise open on the nightstand tonight.
-    @Published var bedsideSetupPlan: BedsideSunrisePlan?
 
     // MARK: - Private Properties
     private var clockTimer: Timer?
+    private var cancellables = Set<AnyCancellable>()
+    /// The add sheet was opened from the Sleep tab's light row: saving goes
+    /// back there, where the night starts.
+    private var returnsToSleepTabAfterSave = false
 
     // Editing state
     @Published var editingTime = Date()
@@ -119,6 +120,7 @@ final class SmartAlarmViewModel: ObservableObject {
         // Scheduling is owned by the App (launch + every foreground), so the
         // ViewModel only mirrors storage here.
         loadAlarms()
+        observeAlarmChanges()
 
         clockTimer = Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { [weak self] _ in
             Task { @MainActor in
@@ -148,6 +150,7 @@ final class SmartAlarmViewModel: ObservableObject {
         var updatedAlarm = alarm
         updatedAlarm.isEnabled.toggle()
         storageService.saveAlarm(updatedAlarm)
+        postAlarmsChanged()
 
         if let index = alarms.firstIndex(where: { $0.id == alarm.id }) {
             alarms[index] = updatedAlarm
@@ -189,6 +192,7 @@ final class SmartAlarmViewModel: ObservableObject {
             snoozeLimit: alarm.snoozeLimit
         )
         storageService.saveAlarm(copy)
+        postAlarmsChanged()
         alarms.append(copy)
         sortAlarms()
         startEditing(copy)
@@ -196,6 +200,7 @@ final class SmartAlarmViewModel: ObservableObject {
 
     func deleteAlarm(_ alarm: AlarmModel) {
         storageService.deleteAlarm(alarm)
+        postAlarmsChanged()
         alarms.removeAll { $0.id == alarm.id }
 
         Task {
@@ -205,6 +210,7 @@ final class SmartAlarmViewModel: ObservableObject {
     }
 
     func startEditing(_ alarm: AlarmModel) {
+        returnsToSleepTabAfterSave = false
         selectedAlarm = alarm
         editingTime = alarm.time
         editingIsSmartAlarm = alarm.isSmartAlarm
@@ -225,7 +231,8 @@ final class SmartAlarmViewModel: ObservableObject {
         isEditing = true
     }
 
-    func startAddingNew() {
+    func startAddingNew(returnsToSleepTab: Bool = false) {
+        returnsToSleepTabAfterSave = returnsToSleepTab
         selectedAlarm = nil
         editingTime = storageService.defaultWakeTime
         editingIsSmartAlarm = true
@@ -280,6 +287,7 @@ final class SmartAlarmViewModel: ObservableObject {
         }
 
         storageService.saveAlarm(alarm)
+        postAlarmsChanged()
 
         if let index = alarms.firstIndex(where: { $0.id == alarm.id }) {
             alarms[index] = alarm
@@ -301,21 +309,30 @@ final class SmartAlarmViewModel: ObservableObject {
         isEditing = false
         showingAddSheet = false
 
-        // Light on and the alarm is tonight: show the nightstand step once the
-        // editor has gone (the Alarms tab presents it).
-        if alarm.isEnabled, alarm.isSunriseLightEnabled, !BedsideSunriseViewModel.shared.isActive,
-           let plan = BedsideSunrisePlan.next(from: [alarm]) {
-            try? await Task.sleep(nanoseconds: 450_000_000)
-            bedsideSetupPlan = plan
-            Analytics.screen("bedside_setup")
+        // Created from the Sleep tab's light row: back to where the night
+        // starts, which now shows the light for this alarm.
+        if returnsToSleepTabAfterSave {
+            returnsToSleepTabAfterSave = false
+            try? await Task.sleep(nanoseconds: 350_000_000)
+            NotificationCenter.default.post(name: .didRequestSwitchToSleepTab, object: nil)
         }
     }
 
-    /// The gradual sound minutes of the alarm behind a plan (nil = off).
-    func soundRampMinutes(for plan: BedsideSunrisePlan) -> Int? {
-        alarms.first { $0.id == plan.alarmId }
-            .flatMap { WakeRampCurve.duration(for: $0) }
-            .map { Int($0 / 60) }
+    // MARK: - Alarm Change Sync
+    /// The Sleep tab writes the light minutes straight to storage; reload so
+    /// a later toggle or edit here never writes back a stale value.
+    private func observeAlarmChanges() {
+        NotificationCenter.default.publisher(for: .didChangeAlarms)
+            .receive(on: RunLoop.main)
+            .sink { [weak self] notification in
+                guard let self, (notification.object as AnyObject?) !== self else { return }
+                self.loadAlarms()
+            }
+            .store(in: &cancellables)
+    }
+
+    private func postAlarmsChanged() {
+        NotificationCenter.default.post(name: .didChangeAlarms, object: self)
     }
 
     /// Re-reads the permissions behind the reliability notice.

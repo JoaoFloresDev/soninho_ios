@@ -34,11 +34,6 @@ struct SmartAlarmView: View {
                         // Next Alarm Card
                         nextAlarmCard
 
-                        // Bedside sunrise light for tonight's alarm
-                        SunriseLightCard(alarms: viewModel.alarms) {
-                            _ = BedsideSunriseViewModel.shared.start(source: "alarm_tab")
-                        }
-
                         // Alarms List
                         alarmsSection
                     }
@@ -54,13 +49,12 @@ struct SmartAlarmView: View {
                 // Back from Settings: the notice follows what the user changed.
                 if phase == .active { Task { await viewModel.refreshReliability() } }
             }
-            .sheet(item: $viewModel.bedsideSetupPlan) { plan in
-                BedsideSetupSheet(
-                    plan: plan,
-                    soundRampMinutes: viewModel.soundRampMinutes(for: plan),
-                    reliability: viewModel.reliability
-                ) {
-                    _ = BedsideSunriseViewModel.shared.start(source: "alarm_setup")
+            // "Criar alarme" from the Sleep tab's light row: the tab switch
+            // lands first, then the new-alarm sheet.
+            .onReceive(NotificationCenter.default.publisher(for: .didRequestAddAlarm)) { _ in
+                Task {
+                    try? await Task.sleep(nanoseconds: 350_000_000)
+                    viewModel.startAddingNew(returnsToSleepTab: true)
                 }
             }
             // Own header instead of the system large title, whose inset sits too close to the edge.
