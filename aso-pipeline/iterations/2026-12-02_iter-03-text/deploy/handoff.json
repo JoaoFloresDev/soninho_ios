@@ -9,7 +9,17 @@
   "version": "1.5.0",
   "state": "PREPARE_FOR_SUBMISSION",
   "app_info_id": "c757580b-4e34-460a-954b-f4ee88321679",
-  "release_type": "AFTER_APPROVAL"
+  "release_type": "AFTER_APPROVAL",
+  "build": {
+   "version": "15",
+   "id": "1efc232e-0f39-4726-bd08-759778e2258f",
+   "processing_state": "VALID",
+   "uploaded": "2026-12-03T07:09:53-08:00",
+   "attached": true,
+   "checked_at": "2026-12-03T12:20:00-03:00",
+   "app_commit": "7e7072f",
+   "tag": "release/1.5.0"
+  }
  },
  "live": {
   "version_id": "64ed2a05-d40f-4e2d-b8c4-77cf5db9bc6e",
@@ -584,7 +594,16 @@
    "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
    "state": "PREPARE_FOR_SUBMISSION",
    "app_info_id": "c757580b-4e34-460a-954b-f4ee88321679",
-   "build_attached": null
+   "build_attached": {
+    "version": "15",
+    "id": "1efc232e-0f39-4726-bd08-759778e2258f",
+    "processing_state": "VALID",
+    "uploaded": "2026-12-03T07:09:53-08:00",
+    "attached": true,
+    "checked_at": "2026-12-03T12:20:00-03:00",
+    "app_commit": "7e7072f",
+    "tag": "release/1.5.0"
+   }
   },
   "method": "direct PATCH /v1/appStoreVersionLocalizations + /v1/appInfoLocalizations, ASC_WEB_FALLBACK=0, no fastlane",
   "restore": {
@@ -1603,5 +1622,30 @@
  },
  "cpp": {},
  "d0": {},
- "coherence": {}
+ "coherence": {
+  "at": "2026-12-03T12:20:00-03:00",
+  "final": false,
+  "pass": true,
+  "checks": {
+   "decided_eq_applied": "120/120 locale×campo de locales[].fields com readback_ok no apply; nada fora do plano (gate.restore vazio); listing aplicado com authorizations.listing_text=true",
+   "applied_eq_verified": "verify.verdict ok — 444/444, 0 regressões, 0 diverged_fixed, not_verified/still_broken vazios",
+   "fresh_get": "GET público 03/12 após o build anexado: 120/120 campos planejados = proposed/ (39 appStoreVersionLocalizations, 39 appInfoLocalizations); 1.5.0 PREPARE_FOR_SUBMISSION, releaseType AFTER_APPROVAL, build 15 VALID",
+   "gate_g_recheck": "listing_check.py --only submittable exit 0 (9/9 PASS) com o build anexado — status staged mantido",
+   "age_rating": "8 campos 2026 + socialMedia respondidos (0 null)",
+   "authorizations": "cpp=false e cpp-builder skip — nenhum CPP criado; accepted_losses vazio e nenhuma perda"
+  },
+  "mismatches": [],
+  "fixed": [
+   "meta.json carrier_version.build + carrier_plan.editable_version.build = build 15 (1efc232e…, VALID), app commit 7e7072f, tag release/1.5.0",
+   "handoff editable.build e apply.carrier.build_attached (era null)",
+   "meta.json carrier_plan.blocker_resolved (whatsNew/listing + build — o blocker antigo não vale mais)",
+   "meta.json cadence.d0_check_note atualizado; cadence.d0_check_at mantido 2026-12-04"
+  ],
+  "sent_back": [],
+  "notes": [
+   "verify.notes 'build ainda não anexado' era verdade às 11:55 — superado pelo attach; não é divergência do verifier, não re-spawn",
+   "board: deploy já em Feito; nenhum item de espera criado. #317 (testar fix/wake-experience e pedir a versão) é do João/coordenador, não mexido"
+  ],
+  "next": "aso-d0-recorder via scan.py aso_d0_due (cadence.d0_check_at 2026-12-04), depois aso-deployer coherence final"
+ }
 }

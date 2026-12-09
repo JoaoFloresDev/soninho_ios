@@ -37596,6 +37596,838 @@
         }
       }
     },
+    "sleep_light_create_alarm" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضبط منبه"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una alarma"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastavit budík"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indstil alarm"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wecker stellen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ρύθμιση"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set alarm"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear alarma"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aseta herätys"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une alarme"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרת השכמה"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अलार्म लगाएं"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Postavi alarm"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ébresztő"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atur alarm"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta sveglia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アラームを設定"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알람 설정"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tetapkan penggera"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Still alarm"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wekker zetten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustaw alarm"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar alarme"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar alarme"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setează alarma"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завести"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastaviť budík"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ larm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งปลุก"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm kur"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завести"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt báo thức"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置闹钟"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定鬧鐘"
+          }
+        }
+      }
+    },
+    "sleep_light_menu_a11y %@" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضوء الشروق: %@"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Llum d'alba: %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Světlo svítání: %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solopgangslys: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonnenaufgangslicht: %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φως ανατολής: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunrise light: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luz de amanecer: %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auringonnousuvalo: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumière de l'aube: %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אור זריחה: %@"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "सूर्योदय रोशनी: %@"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svjetlo izlaska sunca: %@"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napfelkelte-fény: %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cahaya matahari terbit: %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luce dell'alba: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日の出ライト：%@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일출 조명: %@"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cahaya matahari terbit: %@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soloppgangslys: %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zonsopganglicht: %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Światło wschodu słońca: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luz do amanhecer: %@"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luz do amanhecer: %@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumina răsăritului: %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свет рассвета: %@"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svetlo východu slnka: %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soluppgångsljus: %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสงพระอาทิตย์ขึ้น: %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gün doğumu ışığı: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Світло світанку: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ánh sáng bình minh: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日出光照：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日出光照：%@"
+          }
+        }
+      }
+    },
+    "sleep_light_no_alarm" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا منبه في الساعات القادمة"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cap alarma en les pròximes hores"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žádný budík v příštích hodinách"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen alarm de næste timer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Wecker in den nächsten Stunden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κανένα ξυπνητήρι τις επόμενες ώρες"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No alarm in the next few hours"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ninguna alarma en las próximas horas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei herätystä lähituntien aikana"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune alarme dans les prochaines heures"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין השכמה בשעות הקרובות"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अगले कुछ घंटों में कोई अलार्म नहीं"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nema alarma u sljedećim satima"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nincs ébresztő a következő órákban"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ada alarm beberapa jam ke depan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna sveglia nelle prossime ore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この先数時間にアラームはありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앞으로 몇 시간 내 알람이 없어요"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiada penggera dalam beberapa jam lagi"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen alarm de neste timene"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen alarm in de komende uren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak alarmu w najbliższych godzinach"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum alarme nas próximas horas"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum alarme nas próximas horas"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicio alarmă în orele următoare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет будильника в ближайшие часы"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žiadny budík v najbližších hodinách"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inget larm de närmaste timmarna"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีปลุกในอีกไม่กี่ชั่วโมงนี้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önümüzdeki saatlerde alarm yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає будильника найближчими годинами"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có báo thức trong vài giờ tới"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接下来几小时内没有闹钟"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接下來幾小時內沒有鬧鐘"
+          }
+        }
+      }
+    },
+    "sleep_light_schedule %@ %@" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبدأ %1$@ · المنبه %2$@"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comença a les %1$@ · alarma a les %2$@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Začne v %1$@ · budík v %2$@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starter kl. %1$@ · alarm kl. %2$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginnt um %1$@ · Wecker um %2$@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ξεκινά %1$@ · ξυπνητήρι %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts at %1$@ · alarm at %2$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empieza a las %1$@ · alarma a las %2$@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkaa klo %1$@ · herätys klo %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commence à %1$@ · alarme à %2$@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתחיל ב-%1$@ · השכמה ב-%2$@"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ बजे शुरू · अलार्म %2$@ बजे"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počinje u %1$@ · alarm u %2$@"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indul: %1$@ · ébresztő: %2$@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mulai %1$@ · alarm %2$@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inizia alle %1$@ · sveglia alle %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ に開始 · アラーム %2$@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 시작 · 알람 %2$@"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bermula %1$@ · penggera %2$@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starter kl. %1$@ · alarm kl. %2$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begint om %1$@ · alarm om %2$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start o %1$@ · alarm o %2$@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Começa às %1$@ · alarme às %2$@"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Começa às %1$@ · alarme às %2$@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Începe la %1$@ · alarmă la %2$@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начнётся в %1$@ · будильник в %2$@"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Začne o %1$@ · budík o %2$@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startar %1$@ · larm %2$@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่ม %1$@ · ปลุก %2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@'da başlar · alarm %2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Почнеться о %1$@ · будильник о %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bắt đầu %1$@ · báo thức %2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 开始 · 闹钟 %2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 開始 · 鬧鐘 %2$@"
+          }
+        }
+      }
+    },
     "sleep_phase_awake" : {
       "localizations" : {
         "ar" : {
@@ -49471,214 +50303,6 @@
     "Stop alarm" : {
 
     },
-    "sunrise_light_card_schedule %@ %@" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يبدأ الضوء الساعة %1$@ لمنبه الساعة %2$@."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La llum comença a les %1$@ per a la teva alarma de les %2$@."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Světlo začne v %1$@ pro tvůj budík v %2$@."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lyset starter kl. %1$@ til din alarm kl. %2$@."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das Licht beginnt um %1$@ für deinen Wecker um %2$@."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Το φως ξεκινά στις %1$@ για το ξυπνητήρι των %2$@."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The light starts at %1$@ for your %2$@ alarm."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La luz empieza a las %1$@ para tu alarma de las %2$@."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Valo alkaa klo %1$@ herätykseesi klo %2$@."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La lumière commence à %1$@ pour ton alarme de %2$@."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "האור מתחיל ב-%1$@ לקראת ההשכמה של %2$@."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%2$@ के अलार्म के लिए रोशनी %1$@ बजे शुरू होगी।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Svjetlo počinje u %1$@ za tvoj alarm u %2$@."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A fény %1$@-kor indul a %2$@-as ébresztődhöz."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cahaya mulai pukul %1$@ untuk alarm %2$@ kamu."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La luce inizia alle %1$@ per la sveglia delle %2$@."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%2$@ のアラームに向けて %1$@ からライトが点きます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%2$@ 알람을 위해 %1$@부터 조명이 켜져요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cahaya bermula pada %1$@ untuk penggera %2$@ anda."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lyset starter kl. %1$@ for alarmen din kl. %2$@."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het licht begint om %1$@ voor je alarm van %2$@."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Światło zaczyna się o %1$@ przed alarmem o %2$@."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A luz começa às %1$@ para o seu alarme das %2$@."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A luz começa às %1$@ para o seu alarme das %2$@."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumina începe la %1$@ pentru alarma de la %2$@."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Свет начнётся в %1$@ для будильника на %2$@."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Svetlo začne o %1$@ pre tvoj budík o %2$@."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ljuset startar %1$@ inför ditt larm %2$@."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แสงเริ่มเวลา %1$@ สำหรับนาฬิกาปลุก %2$@"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Işık, %2$@ alarmın için %1$@'da başlar."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Світло почнеться о %1$@ для будильника на %2$@."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ánh sáng bắt đầu lúc %1$@ cho báo thức %2$@ của bạn."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "光照将在 %1$@ 开始，迎接 %2$@ 的闹钟。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "光照將在 %1$@ 開始，迎接 %2$@ 的鬧鐘。"
-          }
-        }
-      }
-    },
     "sunrise_light_edit_description" : {
       "localizations" : {
         "ar" : {
@@ -49892,413 +50516,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لكي يعمل الضوء، اترك Sunrise مفتوحًا على الطاولة بجانب السرير والـ iPhone قيد الشحن. إذا أُغلق التطبيق، يرن المنبه على أي حال، لكن دون ضوء."
+            "value" : "يضيء الضوء عندما تبدأ ليلتك في تبويب النوم، والـ iPhone قيد الشحن على الطاولة بجانب السرير. إذا أُغلق التطبيق، يرن المنبه على أي حال، لكن دون ضوء."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per a la llum, deixa Sunrise obert a la tauleta amb l'iPhone carregant. Si l'app està tancada, l'alarma sona igualment, sense la llum."
+            "value" : "La llum s'encén quan comences la nit a la pestanya Son, amb l'iPhone carregant a la tauleta. Si l'app està tancada, l'alarma sona igualment, sense la llum."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby světlo fungovalo, nech Sunrise otevřený na nočním stolku a iPhone na nabíječce. Když je aplikace zavřená, budík zazvoní i tak, jen bez světla."
+            "value" : "Světlo se rozsvítí, když začneš noc na kartě Spánek, s iPhonem na nabíječce na nočním stolku. Když je aplikace zavřená, budík zazvoní i tak, jen bez světla."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For at få lyset skal Sunrise være åben på natbordet, mens iPhone lader. Er appen lukket, ringer alarmen stadig, bare uden lys."
+            "value" : "Lyset tænder, når du starter natten under fanen Søvn, med iPhone til opladning på natbordet. Er appen lukket, ringer alarmen stadig, bare uden lys."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Für das Licht lass Sunrise auf dem Nachttisch geöffnet, während das iPhone lädt. Ist die App geschlossen, klingelt der Wecker trotzdem, nur ohne Licht."
+            "value" : "Das Licht geht an, wenn du die Nacht im Tab Schlaf startest, mit dem iPhone ladend auf dem Nachttisch. Ist die App geschlossen, klingelt der Wecker trotzdem, nur ohne Licht."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Για το φως, άφησε το Sunrise ανοιχτό στο κομοδίνο με το iPhone να φορτίζει. Αν η εφαρμογή είναι κλειστή, το ξυπνητήρι χτυπά κανονικά, χωρίς το φως."
+            "value" : "Το φως ανάβει όταν ξεκινάς τη νύχτα στην καρτέλα Ύπνος, με το iPhone να φορτίζει στο κομοδίνο. Αν η εφαρμογή είναι κλειστή, το ξυπνητήρι χτυπά κανονικά, χωρίς το φως."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For the light, leave Sunrise open on the nightstand with the iPhone charging. If the app is closed, the alarm still rings, without the light."
+            "value" : "The light comes on when you start your night in the Sleep tab, with your iPhone charging on the nightstand. If the app is closed, the alarm still rings, just without the light."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para la luz, deja Sunrise abierta en la mesita con el iPhone cargando. Si la app está cerrada, la alarma suena igual, sin la luz."
+            "value" : "La luz se enciende cuando empiezas la noche en la pestaña Dormir, con el iPhone cargando en la mesita. Si la app está cerrada, la alarma suena igual, sin la luz."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valoa varten jätä Sunrise auki yöpöydälle ja iPhone lataukseen. Jos sovellus on suljettu, herätys soi silti, mutta ilman valoa."
+            "value" : "Valo syttyy, kun aloitat yön Uni-välilehdellä ja iPhone latautuu yöpöydällä. Jos sovellus on suljettu, herätys soi silti, mutta ilman valoa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour la lumière, laisse Sunrise ouvert sur la table de chevet, iPhone en charge. Si l'app est fermée, l'alarme sonne quand même, sans la lumière."
+            "value" : "La lumière s'allume quand tu commences ta nuit dans l'onglet Sommeil, iPhone en charge sur la table de chevet. Si l'app est fermée, l'alarme sonne quand même, sans la lumière."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "כדי שהאור יעבוד, השאירו את Sunrise פתוח על השידה וה-iPhone בטעינה. אם האפליקציה סגורה, ההשכמה עדיין מצלצלת, אבל בלי אור."
+            "value" : "האור נדלק כשמתחילים את הלילה בלשונית שינה, וה-iPhone בטעינה על השידה. אם האפליקציה סגורה, ההשכמה עדיין מצלצלת, אבל בלי אור."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "रोशनी के लिए Sunrise को बेडसाइड टेबल पर खुला रखें और iPhone चार्ज होता रहे। ऐप बंद हो तो भी अलार्म बजेगा, बस रोशनी के बिना।"
+            "value" : "रोशनी तब जलती है जब आप नींद टैब में रात शुरू करते हैं, और iPhone बेडसाइड टेबल पर चार्ज हो रहा हो। ऐप बंद हो तो भी अलार्म बजेगा, बस रोशनी के बिना।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Za svjetlo ostavi Sunrise otvoren na noćnom ormariću, a iPhone na punjaču. Ako je aplikacija zatvorena, alarm i dalje zvoni, samo bez svjetla."
+            "value" : "Svjetlo se pali kad započneš noć na kartici San, s iPhoneom na punjaču na noćnom ormariću. Ako je aplikacija zatvorena, alarm i dalje zvoni, samo bez svjetla."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A fényhez hagyd nyitva a Sunrise-t az éjjeliszekrényen, töltőn lévő iPhone-nal. Ha az app be van zárva, az ébresztő így is szól, csak fény nélkül."
+            "value" : "A fény akkor kapcsol be, amikor az Alvás lapon elindítod az éjszakát, a töltőn lévő iPhone-nal az éjjeliszekrényen. Ha az app be van zárva, az ébresztő így is szól, csak fény nélkül."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agar cahaya menyala, biarkan Sunrise terbuka di meja samping tempat tidur dengan iPhone sedang diisi daya. Jika aplikasi ditutup, alarm tetap berbunyi, hanya tanpa cahaya."
+            "value" : "Cahaya menyala saat kamu memulai malam di tab Tidur, dengan iPhone sedang diisi daya di meja samping tempat tidur. Jika aplikasi ditutup, alarm tetap berbunyi, hanya tanpa cahaya."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per la luce, lascia Sunrise aperta sul comodino con l'iPhone in carica. Se l'app è chiusa, la sveglia suona comunque, senza la luce."
+            "value" : "La luce si accende quando inizi la notte nella scheda Sonno, con l'iPhone in carica sul comodino. Se l'app è chiusa, la sveglia suona comunque, senza la luce."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ライトを使うには、iPhoneを充電しながらSunriseを開いたままベッドサイドに置いてください。アプリを閉じていてもアラームは鳴りますが、ライトは点きません。"
+            "value" : "ライトは「睡眠」タブで夜を始めると点きます。iPhoneは充電しながらベッドサイドに置いてください。アプリを閉じていてもアラームは鳴りますが、ライトは点きません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "조명을 쓰려면 iPhone을 충전하면서 Sunrise를 열어 둔 채 침대 옆 탁자에 두세요. 앱이 닫혀 있어도 알람은 울리지만 조명은 켜지지 않아요."
+            "value" : "조명은 수면 탭에서 밤을 시작하면 켜져요. iPhone은 충전하면서 침대 옆 탁자에 두세요. 앱이 닫혀 있어도 알람은 울리지만 조명은 켜지지 않아요."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk cahaya, biarkan Sunrise terbuka di meja sisi katil dengan iPhone sedang dicas. Jika apl ditutup, penggera tetap berbunyi, cuma tanpa cahaya."
+            "value" : "Cahaya menyala apabila anda memulakan malam di tab Tidur, dengan iPhone sedang dicas di meja sisi katil. Jika apl ditutup, penggera tetap berbunyi, cuma tanpa cahaya."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For lyset må Sunrise være åpen på nattbordet mens iPhone lader. Er appen lukket, ringer alarmen likevel, bare uten lys."
+            "value" : "Lyset tennes når du starter natten i fanen Søvn, med iPhone til lading på nattbordet. Er appen lukket, ringer alarmen likevel, bare uten lys."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voor het licht laat je Sunrise open op het nachtkastje terwijl de iPhone oplaadt. Is de app gesloten, dan gaat het alarm toch af, alleen zonder licht."
+            "value" : "Het licht gaat aan wanneer je de nacht start in het tabblad Slaap, met de iPhone aan de lader op het nachtkastje. Is de app gesloten, dan gaat het alarm toch af, alleen zonder licht."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby działało światło, zostaw Sunrise otwartą na szafce nocnej, a iPhone na ładowarce. Gdy aplikacja jest zamknięta, alarm i tak zadzwoni, tylko bez światła."
+            "value" : "Światło włącza się, gdy zaczynasz noc w karcie Sen, z iPhone'em na ładowarce na szafce nocnej. Gdy aplikacja jest zamknięta, alarm i tak zadzwoni, tylko bez światła."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para a luz funcionar, deixe o Sunrise aberto na mesa de cabeceira com o iPhone carregando. Se o app estiver fechado, o alarme toca do mesmo jeito, só sem a luz."
+            "value" : "A luz acende quando você começa a noite na aba Dormir, com o iPhone carregando na mesa de cabeceira. Se o app estiver fechado, o alarme toca do mesmo jeito, só sem a luz."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para a luz funcionar, deixe o Sunrise aberto na mesa de cabeceira com o iPhone a carregar. Se a app estiver fechada, o alarme toca na mesma, só sem a luz."
+            "value" : "A luz acende quando começa a noite no separador Dormir, com o iPhone a carregar na mesa de cabeceira. Se a app estiver fechada, o alarme toca na mesma, só sem a luz."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pentru lumină, lasă Sunrise deschisă pe noptieră, cu iPhone-ul la încărcat. Dacă aplicația e închisă, alarma sună oricum, doar fără lumină."
+            "value" : "Lumina se aprinde când începi noaptea în fila Somn, cu iPhone-ul la încărcat pe noptieră. Dacă aplicația e închisă, alarma sună oricum, doar fără lumină."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы работал свет, оставьте Sunrise открытым на тумбочке, а iPhone на зарядке. Если приложение закрыто, будильник всё равно зазвонит, только без света."
+            "value" : "Свет включается, когда вы начинаете ночь на вкладке «Сон», а iPhone заряжается на тумбочке. Если приложение закрыто, будильник всё равно зазвонит, только без света."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby svetlo fungovalo, nechaj Sunrise otvorený na nočnom stolíku a iPhone na nabíjačke. Keď je aplikácia zatvorená, budík zazvoní aj tak, len bez svetla."
+            "value" : "Svetlo sa rozsvieti, keď začneš noc na karte Spánok, s iPhonom na nabíjačke na nočnom stolíku. Keď je aplikácia zatvorená, budík zazvoní aj tak, len bez svetla."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "För ljuset ska Sunrise vara öppen på nattduksbordet medan iPhone laddas. Är appen stängd ringer larmet ändå, bara utan ljus."
+            "value" : "Ljuset tänds när du startar natten under fliken Sömn, med iPhone på laddning på nattduksbordet. Är appen stängd ringer larmet ändå, bara utan ljus."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เพื่อให้แสงทำงาน ให้เปิด Sunrise ค้างไว้บนโต๊ะข้างเตียงขณะชาร์จ iPhone ถ้าปิดแอป นาฬิกาปลุกยังดังตามปกติ แต่ไม่มีแสง"
+            "value" : "แสงจะเปิดเมื่อคุณเริ่มคืนในแท็บนอน โดยชาร์จ iPhone ไว้บนโต๊ะข้างเตียง ถ้าปิดแอป นาฬิกาปลุกยังดังตามปกติ แต่ไม่มีแสง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Işık için Sunrise'ı başucunda açık bırakın ve iPhone şarjda olsun. Uygulama kapalıysa alarm yine çalar, sadece ışık olmadan."
+            "value" : "Işık, Uyku sekmesinde geceyi başlattığınızda, iPhone başucunda şarjdayken yanar. Uygulama kapalıysa alarm yine çalar, sadece ışık olmadan."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Щоб працювало світло, залиште Sunrise відкритим на тумбочці, а iPhone на зарядці. Якщо застосунок закрито, будильник однаково задзвонить, лише без світла."
+            "value" : "Світло вмикається, коли ви починаєте ніч на вкладці «Сон», а iPhone заряджається на тумбочці. Якщо застосунок закрито, будильник однаково задзвонить, лише без світла."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Để có ánh sáng, hãy để Sunrise mở trên tủ đầu giường và cắm sạc iPhone. Nếu ứng dụng bị đóng, báo thức vẫn reo, chỉ là không có ánh sáng."
+            "value" : "Ánh sáng bật khi bạn bắt đầu đêm ở tab Ngủ, với iPhone đang sạc trên tủ đầu giường. Nếu ứng dụng bị đóng, báo thức vẫn reo, chỉ là không có ánh sáng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要使用光照，请让 Sunrise 保持打开，把 iPhone 放在床头柜上充电。若应用已关闭，闹钟仍会响，只是没有光照。"
+            "value" : "在“睡眠”标签开始夜晚时，光照就会亮起，请把 iPhone 放在床头柜上充电。若应用已关闭，闹钟仍会响，只是没有光照。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要使用光照，請讓 Sunrise 保持開啟，把 iPhone 放在床頭櫃上充電。若 App 已關閉，鬧鐘仍會響，只是沒有光照。"
-          }
-        }
-      }
-    },
-    "sunrise_light_no_alarm" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فعّل ضوء الشروق في منبهك التالي لاستخدامه."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activa la llum d'alba a la teva propera alarma per fer-la servir."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapni světlo svítání u dalšího budíku, abys ho mohl použít."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Slå solopgangslys til i din næste alarm for at bruge det."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schalte das Sonnenaufgangslicht in deinem nächsten Wecker ein, um es zu nutzen."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ενεργοποίησε το φως ανατολής στο επόμενο ξυπνητήρι για να το χρησιμοποιήσεις."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turn on Sunrise light in your next alarm to use it."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activa la luz de amanecer en tu próxima alarma para usarla."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ota auringonnousuvalo käyttöön seuraavassa herätyksessä."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Active la lumière de l'aube dans ta prochaine alarme pour l'utiliser."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "הפעילו אור זריחה בהשכמה הבאה כדי להשתמש בו."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "इस्तेमाल करने के लिए अपने अगले अलार्म में सूर्योदय रोशनी चालू करें।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uključi svjetlo izlaska sunca u sljedećem alarmu da ga koristiš."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kapcsold be a napfelkelte-fényt a következő ébresztőnél a használathoz."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktifkan cahaya matahari terbit di alarm berikutnya untuk memakainya."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attiva la luce dell'alba nella prossima sveglia per usarla."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使うには、次のアラームで日の出ライトをオンにしてください。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사용하려면 다음 알람에서 일출 조명을 켜세요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hidupkan cahaya matahari terbit dalam penggera seterusnya untuk menggunakannya."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Slå på soloppgangslys i neste alarm for å bruke det."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zet zonsopganglicht aan in je volgende alarm om het te gebruiken."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Włącz światło wschodu słońca w następnym alarmie, aby z niego korzystać."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ative a luz do amanhecer no seu próximo alarme para usar."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ative a luz do amanhecer no seu próximo alarme para a usar."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activează lumina răsăritului la următoarea alarmă ca s-o folosești."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Включите свет рассвета в следующем будильнике, чтобы им пользоваться."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapni svetlo východu slnka pri ďalšom budíku, aby si ho mohol použiť."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Slå på soluppgångsljus i ditt nästa larm för att använda det."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดแสงพระอาทิตย์ขึ้นในนาฬิกาปลุกถัดไปเพื่อใช้งาน"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kullanmak için sonraki alarmında gün doğumu ışığını aç."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Увімкніть світло світанку в наступному будильнику, щоб ним користуватися."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bật ánh sáng bình minh trong báo thức tiếp theo để sử dụng."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在下一个闹钟中开启日出光照即可使用。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在下一個鬧鐘中開啟日出光照即可使用。"
+            "value" : "在「睡眠」分頁開始夜晚時，光照就會亮起，請把 iPhone 放在床頭櫃上充電。若 App 已關閉，鬧鐘仍會響，只是沒有光照。"
           }
         }
       }
@@ -61806,6 +62222,214 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "繼續追蹤"
+          }
+        }
+      }
+    },
+    "tracker_more_options" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مزيد من الخيارات"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Més opcions"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Další možnosti"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flere muligheder"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere Optionen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Περισσότερες επιλογές"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More options"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más opciones"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää valintoja"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus d'options"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפשרויות נוספות"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "और विकल्प"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Više opcija"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "További lehetőségek"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opsi lainnya"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altre opzioni"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他のオプション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추가 옵션"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagi pilihan"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flere valg"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meer opties"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Więcej opcji"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mais opções"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mais opções"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai multe opțiuni"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другие параметры"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ďalšie možnosti"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fler alternativ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวเลือกเพิ่มเติม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diğer seçenekler"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Інші параметри"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tùy chọn khác"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多选项"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多選項"
           }
         }
       }
@@ -75551,1887 +76175,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打開設定"
-          }
-        }
-      }
-    },
-    "bedside_setup_title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شروق الليلة"
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'alba d'aquesta nit"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dnešní svítání"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nattens solopgang"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sonnenaufgang heute Nacht"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Η αποψινή ανατολή"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tonight's sunrise"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El amanecer de esta noche"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tämän yön auringonnousu"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'aube de cette nuit"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "הזריחה של הלילה"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "आज रात का सूर्योदय"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Večerašnji izlazak sunca"
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A ma éjszakai napfelkelte"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Matahari terbit malam ini"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'alba di stanotte"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今夜の日の出"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "오늘 밤의 일출"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Matahari terbit malam ini"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nattens soloppgang"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zonsopgang van vannacht"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dzisiejszy wschód słońca"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O amanhecer de hoje"
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O amanhecer desta noite"
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Răsăritul din noaptea asta"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Рассвет этой ночью"
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dnešný východ slnka"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nattens soluppgång"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "พระอาทิตย์ขึ้นของคืนนี้"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu gecenin gün doğumu"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Світанок цієї ночі"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bình minh đêm nay"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今晚的日出"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今晚的日出"
-          }
-        }
-      }
-    },
-    "bedside_setup_subtitle %@" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لكي يعمل الضوء قبل منبه الساعة %@، يجب أن يبقى Sunrise مفتوحًا."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Per a la llum abans de l'alarma de les %@, Sunrise ha de quedar obert."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby se světlo rozsvítilo před budíkem v %@, musí Sunrise zůstat otevřený."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "For at få lyset før din alarm kl. %@ skal Sunrise forblive åben."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Für das Licht vor deinem Wecker um %@ muss Sunrise geöffnet bleiben."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Για το φως πριν από το ξυπνητήρι των %@, το Sunrise πρέπει να μείνει ανοιχτό."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "For the light before your %@ alarm, Sunrise needs to stay open."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para la luz antes de tu alarma de las %@, Sunrise debe quedarse abierta."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jotta valo syttyy ennen klo %@ herätystäsi, Sunrisen täytyy pysyä auki."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pour la lumière avant ton alarme de %@, Sunrise doit rester ouvert."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "כדי שהאור יופיע לפני ההשכמה של %@, Sunrise צריך להישאר פתוח."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "आपके %@ के अलार्म से पहले रोशनी के लिए Sunrise को खुला रहना होगा।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Za svjetlo prije alarma u %@ Sunrise mora ostati otvoren."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ahhoz, hogy a fény a %@-es ébresztő előtt bekapcsoljon, a Sunrise-nak nyitva kell maradnia."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agar cahaya menyala sebelum alarm pukul %@, Sunrise harus tetap terbuka."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Per la luce prima della sveglia delle %@, Sunrise deve restare aperta."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@のアラーム前にライトを点けるには、Sunriseを開いたままにする必要があります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 알람 전에 조명이 켜지려면 Sunrise가 열려 있어야 해요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Untuk cahaya sebelum penggera %@ anda, Sunrise perlu terus dibuka."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "For lyset før alarmen din kl. %@ må Sunrise være åpen."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voor het licht vóór je alarm van %@ moet Sunrise open blijven."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby światło zadziałało przed alarmem o %@, Sunrise musi zostać otwarta."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para a luz antes do seu alarme das %@, o Sunrise precisa ficar aberto."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para a luz antes do seu alarme das %@, o Sunrise tem de ficar aberto."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pentru lumina dinaintea alarmei de la %@, Sunrise trebuie să rămână deschisă."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чтобы свет включился перед будильником на %@, Sunrise должен оставаться открытым."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby sa svetlo rozsvietilo pred budíkom o %@, musí Sunrise zostať otvorený."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "För ljuset före ditt larm kl. %@ behöver Sunrise vara öppen."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เพื่อให้มีแสงก่อนนาฬิกาปลุกเวลา %@ ต้องเปิด Sunrise ค้างไว้"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ alarmından önceki ışık için Sunrise'ın açık kalması gerekir."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Щоб світло ввімкнулося перед будильником о %@, Sunrise має залишатися відкритим."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Để có ánh sáng trước báo thức lúc %@, Sunrise cần được để mở."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "要在 %@ 的闹钟前亮起光照，Sunrise 需要保持打开。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "要在 %@ 的鬧鐘前亮起光照，Sunrise 需要保持開啟。"
-          }
-        }
-      }
-    },
-    "bedside_setup_step_plug" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "صِل الـ iPhone بالشاحن."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connecta l'iPhone al carregador."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Připoj iPhone k nabíječce."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sæt din iPhone til opladning."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schließ dein iPhone ans Ladegerät an."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Βάλε το iPhone στον φορτιστή."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plug in your iPhone."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conecta el iPhone al cargador."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kytke iPhone laturiin."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Branche ton iPhone."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "חברו את ה-iPhone למטען."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "अपना iPhone चार्जिंग पर लगाएँ।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Priključi iPhone na punjač."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tedd töltőre az iPhone-t."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Colokkan iPhone ke pengisi daya."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Metti in carica l'iPhone."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iPhoneを充電器につないでください。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iPhone을 충전기에 연결하세요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cas iPhone anda."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sett iPhone til lading."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sluit je iPhone aan op de lader."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podłącz iPhone'a do ładowarki."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Coloque o iPhone para carregar."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ligue o iPhone ao carregador."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pune iPhone-ul la încărcat."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поставьте iPhone на зарядку."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pripoj iPhone k nabíjačke."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sätt iPhone på laddning."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เสียบชาร์จ iPhone ของคุณ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iPhone'unu şarja tak."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поставте iPhone на зарядку."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cắm sạc iPhone của bạn."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "给 iPhone 接上充电器。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "為 iPhone 接上充電器。"
-          }
-        }
-      }
-    },
-    "bedside_setup_step_nightstand" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اترك Sunrise مفتوحًا على الطاولة بجانب السرير، والشاشة باتجاهك."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deixa Sunrise obert a la tauleta, amb la pantalla cap a tu."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nech Sunrise otevřený na nočním stolku, obrazovkou k sobě."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lad Sunrise være åben på natbordet med skærmen vendt mod dig."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lass Sunrise auf dem Nachttisch geöffnet, mit dem Bildschirm zu dir."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Άφησε το Sunrise ανοιχτό στο κομοδίνο, με την οθόνη προς εσένα."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leave Sunrise open on your nightstand, screen facing you."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deja Sunrise abierta en la mesita, con la pantalla hacia ti."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jätä Sunrise auki yöpöydälle näyttö sinuun päin."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laisse Sunrise ouvert sur ta table de chevet, écran tourné vers toi."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "השאירו את Sunrise פתוח על השידה, עם המסך מופנה אליכם."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunrise को बेडसाइड टेबल पर खुला छोड़ें, स्क्रीन आपकी ओर हो।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ostavi Sunrise otvoren na noćnom ormariću, sa zaslonom okrenutim prema sebi."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hagyd nyitva a Sunrise-t az éjjeliszekrényen, a képernyővel feléd."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Biarkan Sunrise terbuka di meja samping tempat tidur, dengan layar menghadapmu."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lascia Sunrise aperta sul comodino, con lo schermo rivolto verso di te."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画面を自分に向けて、Sunriseを開いたままベッドサイドに置いてください。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "화면이 나를 향하도록 Sunrise를 열어 둔 채 침대 옆 탁자에 두세요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Biarkan Sunrise terbuka di meja sisi katil, dengan skrin menghadap anda."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La Sunrise være åpen på nattbordet, med skjermen vendt mot deg."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laat Sunrise open op je nachtkastje, met het scherm naar je toe."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zostaw Sunrise otwartą na szafce nocnej, ekranem do siebie."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deixe o Sunrise aberto na mesa de cabeceira, com a tela virada para você."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deixe o Sunrise aberto na mesa de cabeceira, com o ecrã virado para si."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lasă Sunrise deschisă pe noptieră, cu ecranul spre tine."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оставьте Sunrise открытым на тумбочке, экраном к себе."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nechaj Sunrise otvorený na nočnom stolíku, obrazovkou k sebe."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lämna Sunrise öppen på nattduksbordet med skärmen mot dig."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิด Sunrise ค้างไว้บนโต๊ะข้างเตียง โดยหันหน้าจอเข้าหาคุณ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunrise'ı başucunda, ekranı sana dönük şekilde açık bırak."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Залиште Sunrise відкритим на тумбочці, екраном до себе."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Để Sunrise mở trên tủ đầu giường, màn hình hướng về phía bạn."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "让 Sunrise 保持打开放在床头柜上，屏幕朝向你。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讓 Sunrise 保持開啟放在床頭櫃上，螢幕朝向你。"
-          }
-        }
-      }
-    },
-    "bedside_setup_step_glow %lld" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تبقى الشاشة شبه سوداء، ثم تتوهج من الأحمر إلى الأبيض الدافئ في آخر %lld دقيقة."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La pantalla queda gairebé negra i, els últims %lld min, brilla del vermell al blanc càlid."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obrazovka zůstane skoro černá a v posledních %lld min se rozzáří od červené po teplou bílou."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skærmen er næsten sort og lyser de sidste %lld min op fra rød til varm hvid."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Bildschirm bleibt fast schwarz und leuchtet in den letzten %lld Min. von Rot bis Warmweiß."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Η οθόνη μένει σχεδόν μαύρη και στα τελευταία %lld λεπ. φωτίζεται από κόκκινο σε ζεστό λευκό."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The screen stays almost black, then glows from red to warm white in the last %lld min."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La pantalla se queda casi negra y en los últimos %lld min brilla del rojo al blanco cálido."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Näyttö pysyy lähes mustana ja hehkuu viimeisten %lld min aikana punaisesta lämpimän valkoiseen."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'écran reste presque noir, puis passe du rouge au blanc chaud durant les %lld dernières min."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "המסך נשאר כמעט שחור, ובמשך %lld הדק׳ האחרונות זוהר מאדום ללבן חם."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "स्क्रीन लगभग काली रहती है, फिर आख़िरी %lld मिनट में लाल से गर्म सफ़ेद तक चमकती है।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zaslon ostaje gotovo crn, a u zadnjih %lld min zasja od crvene do tople bijele."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A képernyő szinte fekete marad, majd az utolsó %lld percben vörösből meleg fehérre világosodik."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Layar tetap hampir hitam, lalu menyala dari merah ke putih hangat dalam %lld mnt terakhir."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lo schermo resta quasi nero, poi negli ultimi %lld min si illumina dal rosso al bianco caldo."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画面はほぼ黒のままで、最後の%lld分で赤から暖かい白へと明るくなります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "화면은 거의 검은색으로 유지되다가 마지막 %lld분 동안 빨간색에서 따뜻한 흰색으로 밝아져요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skrin kekal hampir gelap, kemudian bercahaya dari merah ke putih hangat dalam %lld min terakhir."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skjermen er nesten svart og lyser opp fra rødt til varmhvitt de siste %lld min."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het scherm blijft bijna zwart en gloeit in de laatste %lld min van rood naar warm wit."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekran pozostaje prawie czarny, a w ostatnich %lld min rozjaśnia się od czerwieni do ciepłej bieli."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A tela fica quase preta e, nos últimos %lld min, brilha do vermelho ao branco quente."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O ecrã fica quase preto e, nos últimos %lld min, brilha do vermelho ao branco quente."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ecranul rămâne aproape negru, apoi în ultimele %lld min se luminează de la roșu la alb cald."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экран остаётся почти чёрным, а в последние %lld мин светится от красного до тёплого белого."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obrazovka zostane takmer čierna a v posledných %lld min sa rozžiari od červenej po teplú bielu."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skärmen är nästan svart och lyser upp från rött till varmvitt de sista %lld min."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หน้าจอจะเกือบดำ แล้วค่อยๆ สว่างจากสีแดงเป็นสีขาวอุ่นใน %lld นาทีสุดท้าย"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekran neredeyse siyah kalır, son %lld dk içinde kırmızıdan sıcak beyaza doğru parlar."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Екран залишається майже чорним, а в останні %lld хв світиться від червоного до теплого білого."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Màn hình gần như tối đen, rồi sáng dần từ đỏ sang trắng ấm trong %lld phút cuối."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "屏幕几乎保持全黑，在最后 %lld 分钟由红色渐亮为暖白色。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "螢幕幾乎保持全黑，在最後 %lld 分鐘由紅色漸亮為暖白色。"
-          }
-        }
-      }
-    },
-    "bedside_setup_step_sound %lld" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يبدأ صوتك بهدوء قبل المنبه بـ %lld دقيقة ويرتفع إلى أعلى مستوى."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El teu so comença suau %lld min abans de l'alarma i puja fins al volum màxim."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tvůj zvuk začne potichu %lld min před budíkem a zesílí na plnou hlasitost."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Din lyd starter blidt %lld min før alarmen og stiger til fuld lydstyrke."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dein Ton beginnt %lld Min. vor dem Wecker leise und steigt bis zur vollen Lautstärke."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ο ήχος σου ξεκινά απαλά %lld λεπ. πριν από το ξυπνητήρι και ανεβαίνει στη μέγιστη ένταση."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your sound starts softly %lld min before the alarm and rises to full volume."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tu sonido empieza suave %lld min antes de la alarma y sube hasta el volumen máximo."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Äänesi alkaa hiljaa %lld min ennen herätystä ja voimistuu täyteen äänenvoimakkuuteen."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ton son commence doucement %lld min avant l'alarme et monte jusqu'au volume maximal."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "הצליל שלכם מתחיל בעדינות %lld דק׳ לפני ההשכמה ועולה לעוצמה מלאה."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "आपकी आवाज़ अलार्म से %lld मिनट पहले धीमे से शुरू होती है और पूरी आवाज़ तक बढ़ती है।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tvoj zvuk počinje tiho %lld min prije alarma i raste do pune glasnoće."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A hangod %lld perccel az ébresztő előtt halkan indul, és a teljes hangerőig erősödik."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suaramu mulai pelan %lld mnt sebelum alarm dan naik hingga volume penuh."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il tuo suono parte piano %lld min prima della sveglia e sale fino al volume massimo."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サウンドはアラームの%lld分前に小さく鳴り始め、最大音量まで上がります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사운드가 알람 %lld분 전에 작게 시작해서 최대 음량까지 올라가요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bunyi anda bermula perlahan %lld min sebelum penggera dan meningkat ke kelantangan penuh."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lyden din starter mykt %lld min før alarmen og øker til full lydstyrke."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je geluid begint %lld min vóór het alarm zacht en loopt op tot het volle volume."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Twój dźwięk zaczyna się cicho %lld min przed alarmem i narasta do pełnej głośności."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seu som começa baixinho %lld min antes do alarme e sobe até o volume máximo."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O seu som começa suavemente %lld min antes do alarme e sobe até ao volume máximo."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunetul tău începe încet cu %lld min înainte de alarmă și crește până la volum maxim."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш звук начинается тихо за %lld мин до будильника и нарастает до полной громкости."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tvoj zvuk začne potichu %lld min pred budíkom a zosilnie na plnú hlasitosť."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ditt ljud börjar mjukt %lld min före larmet och stiger till full volym."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เสียงของคุณจะเริ่มเบาๆ %lld นาทีก่อนเวลาปลุก แล้วค่อยๆ ดังขึ้นจนสุด"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sesin alarmdan %lld dk önce yumuşakça başlar ve tam ses düzeyine yükselir."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш звук починається тихо за %lld хв до будильника і наростає до повної гучності."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Âm thanh bắt đầu nhỏ %lld phút trước báo thức và tăng dần đến âm lượng tối đa."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "声音会在闹钟前 %lld 分钟轻轻响起，并逐渐升到最大音量。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聲音會在鬧鐘前 %lld 分鐘輕輕響起，並逐漸升到最大音量。"
-          }
-        }
-      }
-    },
-    "bedside_setup_fallback" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إذا أغلقت التطبيق أو قفلت الـ iPhone، يرن المنبه في وقته على أي حال، لكن دون الضوء."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si tanques l'app o bloqueges l'iPhone, l'alarma sona a l'hora igualment, només que sense la llum."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Když zavřeš aplikaci nebo zamkneš iPhone, budík zazvoní včas i tak, jen bez světla."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lukker du appen eller låser din iPhone, ringer alarmen stadig til tiden, bare uden lyset."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wenn du die App schließt oder das iPhone sperrst, klingelt der Wecker trotzdem pünktlich, nur ohne Licht."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αν κλείσεις την εφαρμογή ή κλειδώσεις το iPhone, το ξυπνητήρι χτυπά κανονικά στην ώρα του, απλώς χωρίς το φως."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If you close the app or lock the iPhone, the alarm still rings on time, just without the light."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si cierras la app o bloqueas el iPhone, la alarma suena a su hora igualmente, solo que sin la luz."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jos suljet sovelluksen tai lukitset iPhonen, herätys soi silti ajallaan, mutta ilman valoa."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si tu fermes l'app ou verrouilles l'iPhone, l'alarme sonne quand même à l'heure, juste sans la lumière."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "אם תסגרו את האפליקציה או תנעלו את ה-iPhone, ההשכמה עדיין תצלצל בזמן, רק בלי האור."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "अगर आप ऐप बंद करते हैं या iPhone लॉक करते हैं, तब भी अलार्म समय पर बजेगा, बस रोशनी के बिना।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ako zatvoriš aplikaciju ili zaključaš iPhone, alarm i dalje zvoni na vrijeme, samo bez svjetla."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ha bezárod az appot vagy lezárod az iPhone-t, az ébresztő így is időben megszólal, csak fény nélkül."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jika kamu menutup aplikasi atau mengunci iPhone, alarm tetap berbunyi tepat waktu, hanya tanpa cahaya."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se chiudi l'app o blocchi l'iPhone, la sveglia suona comunque in orario, solo senza la luce."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アプリを閉じたりiPhoneをロックしたりしても、アラームは時間どおりに鳴ります。ライトは点きません。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "앱을 닫거나 iPhone을 잠가도 알람은 제시간에 울려요. 조명만 켜지지 않아요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jika anda menutup apl atau mengunci iPhone, penggera tetap berbunyi tepat pada masanya, cuma tanpa cahaya."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lukker du appen eller låser iPhone, ringer alarmen likevel til riktig tid, bare uten lyset."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sluit je de app of vergrendel je de iPhone, dan gaat het alarm toch op tijd af, alleen zonder licht."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeśli zamkniesz aplikację lub zablokujesz iPhone'a, alarm i tak zadzwoni o czasie, tylko bez światła."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se você fechar o app ou bloquear o iPhone, o alarme toca na hora mesmo assim, só sem a luz."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se fechar a app ou bloquear o iPhone, o alarme toca à hora na mesma, só sem a luz."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dacă închizi aplicația sau blochezi iPhone-ul, alarma sună totuși la timp, doar fără lumină."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Если закрыть приложение или заблокировать iPhone, будильник всё равно зазвонит вовремя, только без света."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keď zatvoríš aplikáciu alebo zamkneš iPhone, budík zazvoní načas aj tak, len bez svetla."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Om du stänger appen eller låser iPhone ringer larmet ändå i tid, bara utan ljuset."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ถ้าคุณปิดแอปหรือล็อก iPhone นาฬิกาปลุกยังดังตรงเวลา เพียงแต่ไม่มีแสง"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uygulamayı kapatır veya iPhone'u kilitlersen alarm yine zamanında çalar, sadece ışık olmadan."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Якщо закрити застосунок або заблокувати iPhone, будильник однаково задзвонить вчасно, лише без світла."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nếu bạn đóng ứng dụng hoặc khóa iPhone, báo thức vẫn reo đúng giờ, chỉ là không có ánh sáng."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "如果你关闭应用或锁定 iPhone，闹钟仍会准时响起，只是没有光照。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "如果你關閉 App 或鎖定 iPhone，鬧鐘仍會準時響起，只是沒有光照。"
-          }
-        }
-      }
-    },
-    "bedside_setup_fallback_legacy" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إذا أغلقت Sunrise، يرن المنبه كإشعار فقط، وقد يكتمه الوضع الصامت أو التركيز."
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si tanques Sunrise, l'alarma només sona com a notificació, que el mode silenciós o una Concentració poden silenciar."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Když Sunrise zavřeš, budík zazvoní jen jako oznámení, které tichý režim nebo Soustředění můžou ztlumit."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lukker du Sunrise, ringer alarmen kun som en notifikation, som lydløs tilstand eller et fokus kan gøre lydløs."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wenn du Sunrise wegwischst, klingelt der Wecker nur als Mitteilung, die der Stummmodus oder ein Fokus stummschalten können."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αν κλείσεις το Sunrise, το ξυπνητήρι χτυπά μόνο ως γνωστοποίηση, την οποία η αθόρυβη λειτουργία ή μια Εστίαση μπορεί να σιγήσει."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If you swipe Sunrise away, the alarm only rings as a notification, which Silent mode or a Focus can mute."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si cierras Sunrise, la alarma solo suena como notificación, que el modo silencio o una Concentración pueden silenciar."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jos suljet Sunrisen, herätys soi vain ilmoituksena, jonka äänetön tila tai keskittyminen voi mykistää."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Si tu fermes Sunrise, l'alarme ne sonne que par une notification, que le mode Silencieux ou une Concentration peuvent couper."
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "אם תסגרו את Sunrise, ההשכמה תצלצל רק כעדכון, שמצב שקט או ריכוז עלולים להשתיק."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "अगर आप Sunrise बंद करते हैं, तो अलार्म केवल सूचना के रूप में बजेगा, जिसे साइलेंट मोड या कोई फ़ोकस म्यूट कर सकता है।"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ako zatvoriš Sunrise, alarm zvoni samo kao obavijest, koju bešumni način ili Fokus mogu utišati."
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ha bezárod a Sunrise-t, az ébresztő csak értesítésként szól, amit a néma mód vagy egy Fókusz elnémíthat."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jika kamu menutup Sunrise, alarm hanya berbunyi sebagai notifikasi, yang bisa dibisukan mode Senyap atau Fokus."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se chiudi Sunrise, la sveglia suona solo come notifica, che la modalità Silenzioso o una Full immersion possono silenziare."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunriseを閉じると、アラームは通知としてしか鳴らず、消音モードや集中モードで消音されることがあります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunrise를 닫으면 알람이 알림으로만 울리고, 무음 모드나 집중 모드가 이를 무음으로 만들 수 있어요."
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jika anda menutup Sunrise, penggera hanya berbunyi sebagai pemberitahuan, yang boleh disenyapkan oleh mod Senyap atau Fokus."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lukker du Sunrise, ringer alarmen bare som et varsel, som lydløs modus eller en fokus kan dempe."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veeg je Sunrise weg, dan gaat het alarm alleen af als melding, die de stille modus of een focus kan dempen."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeśli zamkniesz Sunrise, alarm zadzwoni tylko jako powiadomienie, które tryb cichy lub Skupienie mogą wyciszyć."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se você fechar o Sunrise, o alarme só toca como notificação, que o modo Silencioso ou um Foco podem silenciar."
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se fechar o Sunrise, o alarme só toca como notificação, que o modo silencioso ou um Foco podem silenciar."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dacă închizi Sunrise, alarma sună doar ca notificare, pe care modul Silențios sau o Concentrare o pot amuți."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Если смахнуть Sunrise, будильник зазвонит только уведомлением, которое бесшумный режим или Фокусирование могут заглушить."
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keď Sunrise zatvoríš, budík zazvoní len ako hlásenie, ktoré tichý režim alebo Sústredenie môžu stlmiť."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Om du stänger Sunrise ringer larmet bara som en notis, som ljudlöst läge eller en fokusinställning kan tysta."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ถ้าคุณปัดปิด Sunrise นาฬิกาปลุกจะดังเฉพาะเป็นการแจ้งเตือน ซึ่งโหมดเงียบหรือโฟกัสอาจปิดเสียงได้"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sunrise'ı kapatırsan alarm yalnızca bildirim olarak çalar; bunu Sessiz mod veya bir Odak sessize alabilir."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Якщо закрити Sunrise, будильник задзвонить лише сповіщенням, яке беззвучний режим або Зосередження можуть приглушити."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nếu bạn vuốt đóng Sunrise, báo thức chỉ reo dưới dạng thông báo, mà chế độ Im lặng hoặc Tập trung có thể tắt tiếng."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "如果你划掉 Sunrise，闹钟只会以通知形式响起，而静音模式或专注模式可能会将其静音。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "如果你滑掉 Sunrise，鬧鐘只會以通知形式響起，而靜音模式或專注模式可能會將其靜音。"
-          }
-        }
-      }
-    },
-    "bedside_setup_later" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لاحقًا"
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Més tard"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Později"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senere"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Später"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αργότερα"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Later"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Más tarde"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Myöhemmin"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plus tard"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "אחר כך"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "बाद में"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kasnije"
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Később"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nanti"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Più tardi"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "あとで"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "나중에"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nanti"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senere"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Later"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Później"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Depois"
-          }
-        },
-        "pt-PT" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mais tarde"
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mai târziu"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Позже"
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Neskôr"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senare"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ภายหลัง"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sonra"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пізніше"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Để sau"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "稍后"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "稍後"
           }
         }
       }

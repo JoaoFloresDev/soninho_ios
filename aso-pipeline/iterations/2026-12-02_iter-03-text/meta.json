@@ -436,7 +436,17 @@
     "version": "1.5.0",
     "id": "66a4b646-5874-45b0-9ffa-d2f655de1709",
     "state": "PREPARE_FOR_SUBMISSION",
-    "release_type": "AFTER_APPROVAL"
+    "release_type": "AFTER_APPROVAL",
+    "build": {
+      "version": "15",
+      "id": "1efc232e-0f39-4726-bd08-759778e2258f",
+      "processing_state": "VALID",
+      "uploaded": "2026-12-03T07:09:53-08:00",
+      "attached": true,
+      "checked_at": "2026-12-03T12:20:00-03:00",
+      "app_commit": "7e7072f",
+      "tag": "release/1.5.0"
+    }
   },
   "carrier_plan": {
     "editable_version": {
@@ -445,7 +455,17 @@
       "state": "PREPARE_FOR_SUBMISSION",
       "release_type": "AFTER_APPROVAL",
       "app_info_id": "c757580b-4e34-460a-954b-f4ee88321679",
-      "created": "2026-12-03 (coordenador, via API)"
+      "created": "2026-12-03 (coordenador, via API)",
+      "build": {
+        "version": "15",
+        "id": "1efc232e-0f39-4726-bd08-759778e2258f",
+        "processing_state": "VALID",
+        "uploaded": "2026-12-03T07:09:53-08:00",
+        "attached": true,
+        "checked_at": "2026-12-03T12:20:00-03:00",
+        "app_commit": "7e7072f",
+        "tag": "release/1.5.0"
+      }
     },
     "live": {
       "version": "1.4.0",
@@ -469,6 +489,10 @@
         "Slumber fixes"
       ],
       "reading": "confounder da medição (não isolável), não bloqueio"
+    },
+    "blocker_resolved": {
+      "at": "2026-12-03",
+      "detail": "whatsNew + listing corrigido nos 39 locales aplicados (120/120 read-back, gate G exit 0); build 15 VALID anexado à 1.5.0 — versão submetível. Submissão para review 03/12, release automático após aprovação."
     }
   },
   "quarantine": {
@@ -512,7 +536,7 @@
       "variante 1 com despertador ≤ #8 no D14 → considerar relogio no subtitle do BR (relogio despertador 50)"
     ],
     "d0_check_at": "2026-12-04",
-    "d0_check_note": "dia seguinte ao deploy (03/12); 1.5.0 ainda sem build e não submetida — submissão prevista 03-04/12 com release automático após aprovação. O aso-d0-recorder re-agenda até a portadora ficar READY_FOR_SALE; checkpoints D7/D14/D28 recalculados a partir do live_at."
+    "d0_check_note": "dia seguinte ao deploy (03/12). Build 15 (VALID) anexado à 1.5.0 em 03/12; submissão para review em 03/12 com release automático após aprovação. O aso-d0-recorder re-agenda até a portadora ficar READY_FOR_SALE; checkpoints D7/D14/D28 recalculados a partir do live_at."
   },
   "research_done": true,
   "research_files": [
@@ -637,6 +661,12 @@
       "Nota de medição (não proibição): PPO 'Sunrise Prints A-B-C 2026-10-19' rodando 20/10/2026 → 18/01/2027 atravessa o D0 e live_at+30 — confounder; leitura do texto = 'ganhou, não isolável'.",
       "Nota de medição: portadora 1.5.0 não é só texto (fix/wake-experience, paywall sem trial, Slumber fixes) + listing reescrito nos 39 locales no mesmo build — aceito pelo João 03/12; confounder.",
       "Qualquer outro PPO ou release até live_at + 30 será lido como confounder."
-    ]
+    ],
+    "coherence": {
+      "at": "2026-12-03T12:20:00-03:00",
+      "final": false,
+      "pass": true,
+      "result": "PASS (decided=applied=verified: 120/120 campos planejados = proposed no GET de 03/12 após o build; verifier 444/444; gate G re-rodado exit 0; age rating 9/9 respondido)"
+    }
   }
 }

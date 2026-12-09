@@ -7,8 +7,8 @@
 //  alarm's light minutes raises the screen from black through red and orange
 //  to a warm white, with the brightness, ending at the alarm time.
 //
-//  Shared because two places need it: the Alarms tab starts it and the app
-//  root draws it (below the ringing overlay, so the alarm screen still lands
+//  Shared because two places need it: the Sleep tab starts it (with the night,
+//  or from the tracking screen) and the app root draws it (below the ringing overlay, so the alarm screen still lands
 //  on top). Nothing here can ring the alarm — AlarmKit / notifications do that
 //  on their own, app open or not.
 //
@@ -75,7 +75,7 @@ final class BedsideSunriseViewModel: ObservableObject {
 
     // MARK: - Public Methods
 
-    /// The plan the Alarms tab would start right now (nil = no alarm with the
+    /// The plan the Sleep tab would start right now (nil = no alarm with the
     /// light on in the next hours).
     func upcomingPlan(now: Date = Date()) -> BedsideSunrisePlan? {
         BedsideSunrisePlan.next(from: storage.loadAlarms(), now: now)

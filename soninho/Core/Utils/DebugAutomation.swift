@@ -23,6 +23,9 @@ import Foundation
 ///     -WakeTestLightMinutes 2              #   ...sunrise light minutes (default 2)
 ///     -WakeTestRampMinutes 1               #   ...gradual sound minutes (default 1)
 ///     -WakeTestBedside 1                   #   ...and open the bedside light through the real path
+///     -QASleepLightSeed 20                 # one enabled test alarm in 8 h with this light (0 = off)
+///     -QAOpenTab sleep                     # land on the Sleep tab
+///     -QATrackingPreview 1                 # tracking screen without motion (simulator has no accelerometer)
 @MainActor
 enum DebugAutomation {
 
@@ -83,6 +86,16 @@ enum DebugAutomation {
 
         if arguments.bool(forKey: "StatsTestSeedNights") {
             seedNights()
+        }
+
+        if arguments.object(forKey: "QASleepLightSeed") != nil {
+            seedSleepLightAlarm(lightMinutes: max(0, arguments.integer(forKey: "QASleepLightSeed")))
+        }
+
+        if arguments.string(forKey: "QAOpenTab") == "sleep" {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                NotificationCenter.default.post(name: .didRequestSwitchToSleepTab, object: nil)
+            }
         }
 
         if arguments.bool(forKey: "SleepTestStopTracking") {
@@ -172,6 +185,22 @@ enum DebugAutomation {
         records.append(night(daysAgo: 3, bedHour: 22.75, hours: 8.0, still: false, events: 44))
         records.sort { $0.endTime > $1.endTime }
         StorageService.shared.saveSleepRecords(records)
+    }
+
+    /// One enabled one-off test alarm 8 h ahead with the given light minutes,
+    /// stored only (no ring scheduled) — drives the Sleep tab light row.
+    private static func seedSleepLightAlarm(lightMinutes: Int) {
+        resetTestAlarms()
+        let alarm = AlarmModel(
+            time: Date().addingTimeInterval(8 * 3600),
+            isEnabled: true,
+            isSmartAlarm: false,
+            repeatDays: [],
+            label: testLabel,
+            sunriseLightMinutes: lightMinutes
+        )
+        StorageService.shared.saveAlarm(alarm)
+        NotificationCenter.default.post(name: .didChangeAlarms, object: nil)
     }
 
     private static func resetTestAlarms() {

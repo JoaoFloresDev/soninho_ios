@@ -11,6 +11,7 @@ import SwiftUI
 struct SleepTrackerView: View {
     // MARK: - Properties
     @StateObject private var viewModel = SleepTrackerViewModel()
+    @StateObject private var lightViewModel = SleepLightViewModel()
     @StateObject private var wakeGreeting = WakeGreetingManager.shared
     @State private var showingStopConfirmation = false
     @State private var showingCancelConfirmation = false
@@ -34,6 +35,12 @@ struct SleepTrackerView: View {
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
+            #if DEBUG
+            .onAppear {
+                // The simulator has no accelerometer: show the night screen for QA.
+                if UserDefaults.standard.bool(forKey: "QATrackingPreview") { viewModel.isTracking = true }
+            }
+            #endif
             .confirmationDialog(
                 String(localized: "tracker_stop_title"),
                 isPresented: $showingStopConfirmation,
@@ -124,11 +131,14 @@ struct SleepTrackerView: View {
                 .padding(.bottom, 24)
             }
 
+            // Sunrise light for tonight, set right where the night starts.
+            SleepLightRow(viewModel: lightViewModel)
+                .padding(.horizontal, AppSpacing.screenHorizontal)
+                .padding(.top, 8)
+
             // Fixed bottom button — floats above the glass tab bar.
             Button {
-                withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                    viewModel.startTracking()
-                }
+                startNight()
             } label: {
                 HStack(spacing: 8) {
                     Image(systemName: "moon.zzz.fill")
@@ -148,6 +158,18 @@ struct SleepTrackerView: View {
             .padding(.horizontal, AppSpacing.screenHorizontal)
             .padding(.top, 8)
             .padding(.bottom, 12)
+        }
+    }
+
+    // MARK: - Actions
+    /// One tap starts the night: tracking, and the bedside light when
+    /// tonight's alarm has it on (the light does not depend on tracking).
+    private func startNight() {
+        withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+            viewModel.startTracking()
+        }
+        if lightViewModel.isLightOn {
+            _ = BedsideSunriseViewModel.shared.start(source: "sleep_tab")
         }
     }
 
@@ -289,13 +311,20 @@ struct SleepTrackerView: View {
                     Spacer(minLength: 8)
                         .frame(height: 8)
 
-                    // Status
+                    // Status, with the rare actions behind "⋯"
                     Text(viewModel.trackingStatusMessage)
                         .font(AppFonts.subheadline())
                         .foregroundStyle(AppColors.textSecondary)
+                        .frame(maxWidth: .infinity)
+                        .overlay(alignment: .trailing) {
+                            SleepTrackingMoreMenu { showingCancelConfirmation = true }
+                        }
 
                     // Timer Display
                     trackingTimerDisplay
+
+                    // Way back to the light after it was closed mid-night
+                    SleepLightResumePill()
 
                     // Current Phase
                     currentPhaseDisplay
@@ -332,17 +361,6 @@ struct SleepTrackerView: View {
                     .clipShape(RoundedRectangle(cornerRadius: AppSpacing.buttonCornerRadius, style: .continuous))
                 }
                 .buttonStyle(ScaleButtonStyle())
-                .contentShape(Rectangle())
-
-                Button {
-                    showingCancelConfirmation = true
-                } label: {
-                    Text(String(localized: "tracker_cancel_session"))
-                        .font(AppFonts.subheadline())
-                        .foregroundStyle(AppColors.textSecondary)
-                        .frame(minHeight: 44)
-                }
-                .buttonStyle(.plain)
                 .contentShape(Rectangle())
             }
             .padding(.horizontal, AppSpacing.screenHorizontal)
@@ -398,7 +416,21 @@ struct SleepTrackerView: View {
     /// Until the engine has calibrated on this night, the phase is only a
     /// placeholder — showing "Light Sleep" in the first minutes would be
     /// invented. The reading also settles a couple of minutes behind live.
+    /// Calibrating is plain text: a capsule there read as a button.
+    @ViewBuilder
     private var currentPhaseDisplay: some View {
+        if viewModel.isCalibrated {
+            phaseLabel
+                .padding(.horizontal, 20)
+                .padding(.vertical, 10)
+                .glassCapsule(tint: viewModel.currentPhase.color.opacity(0.25))
+                .animation(.easeInOut(duration: 0.5), value: viewModel.currentPhase)
+        } else {
+            phaseLabel
+        }
+    }
+
+    private var phaseLabel: some View {
         HStack(spacing: 8) {
             if viewModel.isCalibrated {
                 Circle()
@@ -425,11 +457,6 @@ struct SleepTrackerView: View {
                 .monospacedDigit()
             }
         }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 10)
-        .glassCapsule(tint: (viewModel.isCalibrated ? viewModel.currentPhase.color : AppColors.textSecondary).opacity(0.25))
-        .animation(.easeInOut(duration: 0.5), value: viewModel.currentPhase)
-        .animation(.easeInOut(duration: 0.5), value: viewModel.isCalibrated)
     }
 
     // MARK: - Tracking Tip Card
