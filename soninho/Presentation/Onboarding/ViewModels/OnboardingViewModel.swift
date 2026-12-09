@@ -76,6 +76,13 @@ final class OnboardingViewModel: ObservableObject {
         }
     }
 
+    /// Persists the done-flag when the post-onboarding paywall is presented. Safe to
+    /// write live: the app root is picked from it only at launch (`soninhoApp.init`);
+    /// the analytics and the session count stay in `completeOnboarding()`.
+    func markReachedPaywall() {
+        storageService.hasCompletedOnboarding = true
+    }
+
     func completeOnboarding() {
         Analytics.onboardingCompleted(
             steps: pages.count,

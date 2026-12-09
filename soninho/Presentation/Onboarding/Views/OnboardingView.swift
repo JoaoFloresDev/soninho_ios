@@ -113,6 +113,9 @@ struct OnboardingView: View {
             return
         }
         PaywallAnalytics.source = "onboarding"
+        // Last step seen: onboarding is done for good even if the app is killed on the
+        // paywall (next launch opens the app; the paywall stays on the PRO pill).
+        viewModel.markReachedPaywall()
         withAnimation(Self.stageTransition) { showPaywall = true }
     }
 
