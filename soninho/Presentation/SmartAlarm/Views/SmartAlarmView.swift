@@ -15,6 +15,10 @@ struct SmartAlarmView: View {
     @ObservedObject private var store = StoreKitManager.shared
     @State private var showPremium = false
     @Environment(\.scenePhase) private var scenePhase
+    @ObservedObject private var poll = FeaturePollService.shared
+    @State private var showPollOther = false
+    /// Sleep tracking on: the poll card stays away (and the once-only showing is not spent).
+    @AppStorage(StorageKeys.isCurrentlyTracking) private var isTrackingSleep = false
 
     // MARK: - View Body
     var body: some View {
@@ -41,6 +45,12 @@ struct SmartAlarmView: View {
 
                         // Alarms List
                         alarmsSection
+
+                        // One-tap feature poll — last block of the tab, never above the alarms
+                        // (5 distinct days, 7 days installed, once only: FeaturePollRule).
+                        if poll.shouldShow(pollID: "premium_v1", isBlocked: isTrackingSleep || showPremium) {
+                            FeaturePollCard(config: SunriseFeaturePoll.config) { showPollOther = true }
+                        }
                     }
                     // Title and cards share the screen inset.
                     .padding(.horizontal, AppSpacing.screenHorizontal)
@@ -49,6 +59,11 @@ struct SmartAlarmView: View {
                 .softScrollEdge()
             }
             .onAppear { Analytics.screen("alarm") }
+            .sheet(isPresented: $showPollOther) {
+                SunriseSuggestionSheet(source: "poll_other") { sent in
+                    if sent { withAnimation(.easeInOut(duration: 0.3)) { poll.closeAfterOther() } }
+                }
+            }
             .task { await viewModel.refreshReliability() }
             .onChange(of: scenePhase) { _, phase in
                 // Back from Settings: the notice follows what the user changed.

@@ -109,9 +109,12 @@ final class ReviewService {
         defaults.set(now.timeIntervalSince1970, forKey: Constants.lastPositiveKey)
         let count = defaults.integer(forKey: Constants.positiveCountKey) + (sameMorning ? 0 : 1)
         defaults.set(count, forKey: Constants.positiveCountKey)
-        guard !isRequestPending, isEligible(positiveCount: count, now: Date()) else { return false }
+        // A session that showed the feature poll leaves the review ask for the next aha.
+        guard !isRequestPending, !FeaturePollService.shared.isCardVisibleThisSession,
+              isEligible(positiveCount: count, now: Date()) else { return false }
 
         isRequestPending = true
+        FeaturePollService.shared.noteReviewRequested()
         Task { @MainActor in
             defer { self.isRequestPending = false }
             guard await self.waitForWakeUpScreensToLeave() else { return }

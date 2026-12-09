@@ -27,6 +27,12 @@ struct SettingsView: View {
                 // Sleep Settings Section
                 sleepSettingsSection
 
+                // Suggest an idea — its own group, never next to "Avaliar" (feature poll, 08/12/2026)
+                SuggestIdeaSettingsSection {
+                    Label(String(localized: "suggest_idea.row"), systemImage: "lightbulb.fill")
+                        .foregroundStyle(AppColors.textPrimary)
+                }
+
                 // Support Section
                 supportSection
 
