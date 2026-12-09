@@ -1,0 +1,569 @@
+{
+  "_note": "qa-planner 2026-12-08 (hotfix 1.5.1, branch hotfix/sleep-tap-format). Written by hand: the app has no project.yml, so `state_tree.py init` cannot draft it. Plan: qa/2026-12-08_plan.md.",
+  "schema": 1,
+  "app": "soninho",
+  "bundle_id": "com.gambitstudio.soninho",
+  "xcodeproj": "soninho.xcodeproj",
+  "scheme": "soninho",
+  "ui_target": "soninhoUITests",
+  "ui_dir": "soninhoUITests",
+  "executable": "soninho",
+  "core_is_calculation": false,
+  "_core_is_calculation_why": "core value = an alarm that rings + a sleep ESTIMATE from motion/sound heuristics (SleepStagingEngine, SmartWakeDecider). No external published reference to pin it to; the unit tests in soninhoTests pin the app's own tuning, so no qa/reference_tests.json.",
+  "launch_arguments": [
+    "-AppleLanguages",
+    "(en)",
+    "-AppleLocale",
+    "en_US",
+    "-hasCompletedOnboarding",
+    "YES"
+  ],
+  "_launch_arguments_why": "The onboarding Continue button (OnboardingView.swift:82, AppButton without accessibilityIdentifier) cannot be driven by id, and its label 'Continue' is the same as the paywall CTA (paywall.purchase, 'paywall.continue' = 'Continue'), so a label in next_ids would buy on the paywall. Every test starts past onboarding through the argument domain (StorageKeys.hasCompletedOnboarding, read in StorageService.swift:61); the real first run is the state `first_run_onboarding`, which relaunches with -hasCompletedOnboarding NO (argument domain: the last value wins) and walks the pages by swipe.",
+  "launch_environment": {},
+  "onboarding": {
+    "present": false,
+    "next_ids": [
+      "onboarding.getStarted"
+    ],
+    "option_prefix": "",
+    "option_ids": [],
+    "max_answers": 1,
+    "max_steps": 4,
+    "why": "3 benefit pages, no question (OnboardingViewModel.swift:31-47), then the paywall pushes in (OnboardingView.swift:110-117). Walked by the state first_run_onboarding, not by walkOnboarding (see _launch_arguments_why)."
+  },
+  "paywall": {
+    "present": true,
+    "after_onboarding": false,
+    "root_ids": [
+      "paywall.purchase",
+      "paywall.retry"
+    ],
+    "plan_prefix": "paywall.plan.",
+    "plan_exclude": [],
+    "min_plans": 2,
+    "cta_ids": [
+      "paywall.purchase"
+    ],
+    "close_ids": [
+      "paywall.close"
+    ],
+    "restore_ids": [
+      "paywall.restore"
+    ],
+    "legal_ids": [
+      "paywall.privacy",
+      "paywall.terms"
+    ],
+    "legal_labels": [],
+    "exit_offer_dismiss_ids": [],
+    "open_from_app": [
+      {
+        "tab": 3
+      },
+      {
+        "tap_id": "settings.premium",
+        "scroll": true
+      }
+    ],
+    "why": "Own PaywallView (Presentation/Paywall/Views/PaywallView.swift) on PaywallKit's StoreKitManager: plans paywall.plan.yearly + paywall.plan.weekly (existing app keeps weekly; Products.storekit has no intro offer), CTA paywall.purchase, X paywall.close after 1 s, footer paywall.restore / paywall.privacy / paywall.terms. after_onboarding=false only because the onboarding paywall is walked by the state first_run_onboarding."
+  },
+  "main": {
+    "root_ids": [],
+    "tab_ids": [],
+    "crawl_seconds_per_tab": 60,
+    "crawl_depth": 2,
+    "deny_ids": [],
+    "deny_label_pattern": "(delete|remove|reset|erase|clear all|log ?out|sign ?out|apagar|excluir|remover|limpar|redefinir|share|compartilhar|rate|avaliar|write a review|mail|contact|contato|feedback|purchase|subscribe|buy|assinar|comprar|restore|restaurar)",
+    "extra_close_ids": [
+      "bedside.exit",
+      "bedside.setup.later"
+    ],
+    "why": "TabView with 4 tabs (MainTabView.swift): 0 Alarm, 1 Sleep, 2 Stats, 3 Settings; no tab ids, the harness taps the tab bar by index. Bedside sunrise light is a full-screen overlay (soninhoApp.swift:70) closed only by bedside.exit."
+  },
+  "deep_links": [],
+  "_deep_links_why": "No CFBundleURLTypes in soninho/Info.plist and no .onOpenURL in the source: test_06 skips.",
+  "flows": [
+    {
+      "name": "sleep_tab_open",
+      "why": "the hotfix's screen: open the Sleep tab from the Alarm tab, come back, open it again (SleepTrackerView idle state; Start is covered by the crawl and cancels in the simulator, no accelerometer)",
+      "steps": [
+        {
+          "tab": 1
+        },
+        {
+          "pause": 3
+        },
+        {
+          "tab": 0
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tab": 1
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tab": 3
+        }
+      ]
+    },
+    {
+      "name": "alarm_sheet_cancel_then_sleep_tab",
+      "why": "test_04 froze twice right after this sequence (new-alarm sheet opened and cancelled twice, then the Sleep tab): sheet → Cancel → sheet → Cancel → Sleep tab → Alarm tab",
+      "steps": [
+        {
+          "tab": 0
+        },
+        {
+          "tap_id": "alarm.add"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "action": "dismiss"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id": "alarm.add"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "action": "dismiss"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tab": 1
+        },
+        {
+          "pause": 3
+        },
+        {
+          "tab": 0
+        },
+        {
+          "assert_id": "alarm.add"
+        }
+      ]
+    },
+    {
+      "name": "alarm_create_save_relaunch",
+      "why": "core action: new alarm with gradual sound → Save asks notifications + AlarmKit in context (harness denies both) → nightstand setup sheet (Later) → alarm persists across a relaunch and the Alarm tab says it can be silenced (alarm.reliability, AlarmReliabilityBanner.swift:72; SmartAlarmViewModel.saveAlarm:252-310)",
+      "steps": [
+        {
+          "tab": 0
+        },
+        {
+          "tap_id": "alarm.add"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "tap_id": "alarm.gradual",
+          "scroll": true
+        },
+        {
+          "tap_id": "alarm.save"
+        },
+        {
+          "pause": 2.5
+        },
+        {
+          "tab": 0
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tab": 0
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "tap_id_if_exists": "bedside.setup.later"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "action": "relaunch"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tab": 0
+        },
+        {
+          "wait_id": "alarm.reliability",
+          "timeout": 12
+        },
+        {
+          "assert_id": "alarm.add"
+        }
+      ]
+    },
+    {
+      "name": "gated_mission_paywall",
+      "why": "free user picks a locked Premium wake mission in the new-alarm sheet → offer paywall (source gate_mission_<id>, WakeUpSettingsSection.swift:56-63) → every plan → close; a new alarm starts WITH shake selected (SmartAlarmViewModel.swift:241-243, 'a mission already saved keeps working'), so the walk is: typing (locked) → paywall; math (free) selects; shake, now locked because mission != shake → paywall; Cancel leaves the sheet. Paywall waits are long on purpose: under load the cover from inside the sheet took > 12 s (08/12/2026)",
+      "steps": [
+        {
+          "tab": 0
+        },
+        {
+          "tap_id": "alarm.add"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "tap_id": "alarm.mission.typing",
+          "scroll": true
+        },
+        {
+          "wait_id": "paywall.purchase",
+          "timeout": 30
+        },
+        {
+          "pause": 2.5
+        },
+        {
+          "action": "paywall"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id": "alarm.mission.math",
+          "scroll": true
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id": "alarm.mission.shake",
+          "scroll": true
+        },
+        {
+          "wait_id": "paywall.purchase",
+          "timeout": 30
+        },
+        {
+          "pause": 2.5
+        },
+        {
+          "action": "paywall"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "action": "dismiss"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "assert_id": "alarm.add"
+        }
+      ]
+    },
+    {
+      "name": "settings_paywall_restore_relaunch",
+      "why": "Settings: premium row opens the offer paywall (source settings) → restore with nothing to restore ('No purchases to restore' alert) → close; reminder + auto-start toggles (notification prompt denied) survive a relaunch",
+      "steps": [
+        {
+          "tab": 3
+        },
+        {
+          "tap_id": "settings.premium",
+          "scroll": true
+        },
+        {
+          "wait_id": "paywall.purchase",
+          "timeout": 10
+        },
+        {
+          "pause": 2.5
+        },
+        {
+          "tap_id": "paywall.restore"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "action": "dismiss"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id_if_exists": "paywall.close"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id": "settings.reminder.toggle",
+          "scroll": true
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tab": 3
+        },
+        {
+          "tap_id": "settings.autostart.toggle",
+          "scroll": true
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "action": "relaunch"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tab": 3
+        },
+        {
+          "assert_id": "settings.autostart.toggle"
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "name": "first_run_onboarding",
+      "why": "REAL first run: relaunch with -hasCompletedOnboarding NO → 3 onboarding pages by swipe (one swipe back) → Get Started → onboarding paywall (source onboarding) → every plan → X → Alarm tab",
+      "launch_arguments": [
+        "-hasCompletedOnboarding",
+        "NO"
+      ],
+      "expect_any_ids": [],
+      "steps": [
+        {
+          "pause": 2
+        },
+        {
+          "swipe": "left"
+        },
+        {
+          "swipe": "right"
+        },
+        {
+          "swipe": "left"
+        },
+        {
+          "swipe": "left"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tap_id": "onboarding.getStarted"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "action": "paywall"
+        },
+        {
+          "wait_id": "alarm.add",
+          "timeout": 10
+        }
+      ],
+      "crawl_seconds": 20
+    },
+    {
+      "name": "stats_seeded_nights",
+      "why": "populated Stats: DEBUG -StatsTestSeedNights seeds a reliable night, a nightstand night, a nap and an 8 h night (DebugAutomation.swift:178) → limited-data honesty views → night detail push",
+      "launch_arguments": [
+        "-StatsTestSeedNights",
+        "1"
+      ],
+      "expect_any_ids": [],
+      "steps": [
+        {
+          "tab": 2
+        },
+        {
+          "pause": 2
+        },
+        {
+          "tap_id": "stats.history.night",
+          "scroll": true
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "action": "back"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "tab": 2
+        }
+      ],
+      "crawl_seconds": 45
+    },
+    {
+      "name": "smart_alarm_seeded",
+      "why": "populated Alarm tab: DEBUG -SmartWakeTestAlarmMinutes 30 seeds an enabled smart alarm (DebugAutomation.swift:96); -QAReliability notificationsOff pins the silenced-alarm notice (SmartAlarmViewModel.swift:328) so alarm.reliability proves the alarm is there → sunrise light card + alarm card; crawl edits it",
+      "launch_arguments": [
+        "-SmartWakeTestAlarmMinutes",
+        "30",
+        "-QAReliability",
+        "notificationsOff"
+      ],
+      "expect_any_ids": [],
+      "steps": [
+        {
+          "pause": 2
+        },
+        {
+          "tab": 0
+        },
+        {
+          "wait_id": "alarm.reliability",
+          "timeout": 12
+        }
+      ],
+      "crawl_seconds": 45
+    },
+    {
+      "name": "bedside_light_seeded",
+      "why": "bedside sunrise light open (DEBUG -BedsideTestAlarmMinutes 10 → BedsideSunriseViewModel.debugStart) → full-screen overlay → Exit returns to the app",
+      "launch_arguments": [
+        "-BedsideTestAlarmMinutes",
+        "10"
+      ],
+      "expect_any_ids": [
+        "bedside.exit",
+        "bedside.clock",
+        "bedside.screen"
+      ],
+      "steps": [
+        {
+          "pause": 1.5
+        },
+        {
+          "tap_id": "bedside.exit"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "wait_id": "alarm.add",
+          "timeout": 8
+        }
+      ],
+      "crawl_seconds": 15
+    },
+    {
+      "name": "premium_look_owned_paywall",
+      "why": "premium look (DEBUG -QAPremiumUI, PremiumBadge.swift:39) → toolbar badge alarm.premium → PaywallView mode .owned (paywall.rate + manage + legal, no plans) → X",
+      "launch_arguments": [
+        "-QAPremiumUI"
+      ],
+      "expect_any_ids": [
+        "alarm.premium"
+      ],
+      "steps": [
+        {
+          "tab": 0
+        },
+        {
+          "tap_id": "alarm.premium"
+        },
+        {
+          "wait_id": "paywall.rate",
+          "timeout": 8
+        },
+        {
+          "assert_id": "paywall.manage"
+        },
+        {
+          "tap_id": "paywall.close"
+        },
+        {
+          "pause": 1
+        },
+        {
+          "assert_id": "alarm.add"
+        }
+      ],
+      "crawl_seconds": 15
+    }
+  ],
+  "not_covered": [
+    "THE HOTFIX ITSELF (SleepSoundMonitor mic tap in the hardware format, re-arm on route change): the simulator has no accelerometer, MotionSleepMonitor.start returns at `guard motionManager.isAccelerometerAvailable` (MotionSleepMonitor.swift:180) before startAudio, so Start on the Sleep tab cancels the night and the tap is never installed. Covered by soninhoTests/SleepAudioTapFormatTests (unit) and by a real night on the device (qa-runner, plan row P0).",
+    "microphone grant branch: the harness answers every system prompt with deny; the mic prompt is never reached in the simulator anyway (see above)",
+    "alarm ringing screen + wake missions (AlarmRingingView, alarm.dismiss, math/shake/typing/memory): needs a fired alarm with notifications/AlarmKit authorized; the harness denies them. Device scenario in the plan.",
+    "smart wake early ring and tracked night save (review aha `night_tracked`): needs accelerometer + a night ≥ SleepNightRecorder.minimumDuration",
+    "purchase completion (would leave the StoreKit persona premium for the next tests; qa-runner purchase scenarios cover it)",
+    "returning user AFTER a real onboarding: the argument domain (-hasCompletedOnboarding) masks the persisted flag on every relaunch of a test; test_05 proves the relaunch lands on the tabs, the persistence of hasCompletedOnboarding stays with the qa-runner relaunch scenario",
+    "onboarding Continue button by id: it has none (OnboardingView.swift:82) — pages are walked by swipe; listed in 'Corrigir antes do QA'",
+    "deep links: the app registers none"
+  ],
+  "_ids_in_source": [
+    "alarm.add",
+    "alarm.dismiss",
+    "alarm.gradual",
+    "alarm.mission.<none|math|shake|typing|memory>",
+    "alarm.premium",
+    "alarm.reliability",
+    "alarm.reliability.settings",
+    "alarm.save",
+    "alarm.sunriseLight.duration",
+    "alarm.sunriseLight.start",
+    "alarm.toggle.<uuid>",
+    "bedside.clock",
+    "bedside.exit",
+    "bedside.screen",
+    "bedside.setup",
+    "bedside.setup.later",
+    "bedside.setup.start",
+    "bedside.status",
+    "onboarding.getStarted",
+    "paywall.close",
+    "paywall.manage",
+    "paywall.plan.weekly",
+    "paywall.plan.yearly",
+    "paywall.privacy",
+    "paywall.purchase",
+    "paywall.rate",
+    "paywall.restore",
+    "paywall.retry",
+    "paywall.start",
+    "paywall.terms",
+    "settings.autostart.time",
+    "settings.autostart.toggle",
+    "settings.premium",
+    "settings.premium.active",
+    "settings.reminder.time",
+    "settings.reminder.toggle",
+    "stats.dataNote",
+    "stats.history.night",
+    "stats.limitedBanner",
+    "stats.limitedData"
+  ]
+}
