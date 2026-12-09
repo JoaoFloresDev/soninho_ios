@@ -114,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/JoaoFloresDev/PaywallKit.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "2dc0139d35ce5c4e7bdc58ef34f1d843a2ac7ca4"
+        "revision" : "2dc0139d35ce5c4e7bdc58ef34f1d843a2ac7ca4",
+        "version" : "1.0.2"
       }
     },
     {

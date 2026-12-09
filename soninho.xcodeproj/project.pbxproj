@@ -641,8 +641,8 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/JoaoFloresDev/PaywallKit.git";
 			requirement = {
-				branch = main;
-				kind = branch;
+				kind = exactVersion;
+				version = 1.0.2;
 			};
 		};
 		B61DDDA315477BCBA42C4829 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
