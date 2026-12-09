@@ -95,6 +95,14 @@ enum DebugAutomation {
         }
     }
 
+    /// Data the `-gambitState` states need, written synchronously in App.init so
+    /// the first frame already shows it (TestStates).
+    static func applyTestStateSeeds() {
+        if TestStates.seedsNights {
+            seedNights()
+        }
+    }
+
     // MARK: - Private Methods
 
     private static func seedAlarm(minutesFromNow: Int) {

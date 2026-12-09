@@ -27,7 +27,14 @@ struct SoninhoApp: App {
             yearly: AppConstants.yearlyProductId
         )
 
-        let skipOnboarding = StorageService.shared.hasCompletedOnboarding
+        #if DEBUG
+        // -gambitState <name>: open straight in a named state, animations off
+        // (tools/sim-capture/capture_states.py). Before anything reads state.
+        GambitTestState.bootstrap()
+        DebugAutomation.applyTestStateSeeds()
+        #endif
+
+        let skipOnboarding = TestStates.onboardingCompleteOverride ?? StorageService.shared.hasCompletedOnboarding
         _isOnboardingComplete = State(initialValue: skipOnboarding)
         configureAppearance()
         configureNotifications()
@@ -51,7 +58,9 @@ struct SoninhoApp: App {
         WindowGroup {
             ZStack {
                 Group {
-                    if isOnboardingComplete {
+                    if let paywallMode = TestStates.rootPaywallMode {
+                        PaywallView(isPresented: .constant(true), mode: paywallMode)
+                    } else if isOnboardingComplete {
                         MainTabView()
                             .environmentObject(storageService)
                             .environmentObject(notificationService)
@@ -85,6 +94,7 @@ struct SoninhoApp: App {
             .animation(.spring(response: 0.4), value: notificationService.isAlarmRinging)
             .animation(.easeInOut(duration: 0.6), value: bedsideLight.isActive)
             .preferredColorScheme(.dark)
+            .gambitTestMode()
             .onChange(of: isOnboardingComplete) { _, newValue in
                 storageService.hasCompletedOnboarding = newValue
             }

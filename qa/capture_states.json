@@ -1,0 +1,18 @@
+{
+ "_note": "States of -gambitState (soninho/Core/Utils/TestStates.swift). Captured with zero taps by _GambitStudio/tools/sim-capture/capture_states.py. baseline_args = how to reach the same screen with test mode OFF (only where no tap is needed), for the glass/fidelity comparison.",
+ "app": "sunrise",
+ "bundle_id": "com.gambitstudio.soninho",
+ "launch_arguments": ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"],
+ "states": [
+  {"name": "onboarding.1", "job": "new user, first screen: what the app promises", "baseline_args": ["-hasCompletedOnboarding", "NO"]},
+  {"name": "onboarding.2", "job": "new user, page 2: the smart wake window"},
+  {"name": "onboarding.3", "job": "new user, page 3: sleep estimate, CTA Get started"},
+  {"name": "paywall", "job": "after onboarding: decide whether to subscribe or close (X after 1 s)", "wait": 1.2},
+  {"name": "paywall.owned", "job": "subscriber opens Premium from Settings: confirms what is active", "wait": 1.2},
+  {"name": "tab.alarm", "job": "returning user: set or check tomorrow's alarm", "baseline_args": ["-hasCompletedOnboarding", "YES"]},
+  {"name": "tab.sleep", "job": "bedtime: start tracking the night"},
+  {"name": "tab.stats", "job": "morning: read last nights (seeded DEBUG-SEED nights)"},
+  {"name": "tab.settings", "job": "adjust sleep settings / open Premium"},
+  {"name": "premium", "job": "subscriber on the Alarm tab: premium marker visible", "baseline_args": ["-hasCompletedOnboarding", "YES", "-QAPremiumUI"]}
+ ]
+}
