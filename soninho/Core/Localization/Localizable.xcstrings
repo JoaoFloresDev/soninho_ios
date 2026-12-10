@@ -3763,15 +3763,9 @@
         }
       }
     },
-    "" : {
-
-    },
-    "·" : {
-
-    },
-    "%.0fh" : {
-
-    },
+    "" : {},
+    "·" : {},
+    "%.0fh" : {},
     "%@ - %@" : {
       "localizations" : {
         "en" : {
@@ -3792,9 +3786,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld/%lld" : {
       "localizations" : {
         "en" : {
@@ -3805,9 +3797,7 @@
         }
       }
     },
-    "%lld%%" : {
-
-    },
+    "%lld%%" : {},
     "action_all" : {
       "localizations" : {
         "ar" : {
@@ -5057,9 +5047,7 @@
         }
       }
     },
-    "Alarm" : {
-
-    },
+    "Alarm" : {},
     "alarm_add" : {
       "localizations" : {
         "ar" : {
@@ -15259,205 +15247,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اترك Sunrise مفتوحًا. إذا خرجت من التطبيق أو قفلت الـ iPhone، يتوقف الضوء، لكن المنبه يرن على أي حال."
+            "value" : "اترك التطبيق مفتوحًا للضوء. سيرنّ المنبه في كل الأحوال."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén Sunrise obert. Si surts de l'app o bloqueges l'iPhone, la llum s'atura, però l'alarma sona igualment."
+            "value" : "Deixa l'app oberta per a la llum. L'alarma sona igualment."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nech Sunrise otevřený. Když aplikaci opustíš nebo zamkneš iPhone, světlo se zastaví, ale budík zazvoní i tak."
+            "value" : "Nechte aplikaci otevřenou kvůli světlu. Budík zazvoní tak jako tak."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hold Sunrise åben. Forlader du appen eller låser iPhone, stopper lyset, men alarmen ringer stadig."
+            "value" : "Hold appen åben for lyset. Alarmen ringer under alle omstændigheder."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lass Sunrise geöffnet. Wenn du die App verlässt oder das iPhone sperrst, stoppt das Licht, der Wecker klingelt aber trotzdem."
+            "value" : "Lass die App für das Licht offen. Der Wecker klingelt so oder so."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κράτησε το Sunrise ανοιχτό. Αν βγεις από την εφαρμογή ή κλειδώσεις το iPhone, το φως σταματά, αλλά το ξυπνητήρι χτυπά κανονικά."
+            "value" : "Άφησε την εφαρμογή ανοιχτή για το φως. Το ξυπνητήρι χτυπάει έτσι κι αλλιώς."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep Sunrise open. If you leave the app or lock the iPhone, the light stops, but the alarm still rings."
+            "value" : "Keep the app open for the light. The alarm rings either way."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén Sunrise abierta. Si sales de la app o bloqueas el iPhone, la luz se detiene, pero la alarma suena igual."
+            "value" : "Deja la app abierta para la luz. La alarma suena igual."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pidä Sunrise auki. Jos poistut sovelluksesta tai lukitset iPhonen, valo pysähtyy, mutta herätys soi silti."
+            "value" : "Pidä sovellus auki valoa varten. Herätys soi joka tapauksessa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Garde Sunrise ouvert. Si tu quittes l'app ou verrouilles l'iPhone, la lumière s'arrête, mais l'alarme sonne quand même."
+            "value" : "Gardez l'app ouverte pour la lumière. L'alarme sonne quoi qu'il arrive."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "השאירו את Sunrise פתוח. אם יוצאים מהאפליקציה או נועלים את ה-iPhone, האור נעצר, אבל ההשכמה עדיין מצלצלת."
+            "value" : "השאירו את האפליקציה פתוחה בשביל האור. השעון המעורר יצלצל בכל מקרה."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise खुला रखें। ऐप से बाहर जाने या iPhone लॉक करने पर रोशनी रुक जाती है, लेकिन अलार्म फिर भी बजेगा।"
+            "value" : "रोशनी के लिए ऐप खुला रखें। अलार्म हर हाल में बजेगा।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ostavi Sunrise otvoren. Ako izađeš iz aplikacije ili zaključaš iPhone, svjetlo se zaustavlja, ali alarm i dalje zvoni."
+            "value" : "Ostavite aplikaciju otvorenom za svjetlo. Alarm zvoni u svakom slučaju."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hagyd nyitva a Sunrise-t. Ha kilépsz az appból vagy lezárod az iPhone-t, a fény leáll, de az ébresztő így is szól."
+            "value" : "Hagyd nyitva az appot a fényhez. Az ébresztő mindenképp megszólal."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biarkan Sunrise terbuka. Jika kamu keluar dari aplikasi atau mengunci iPhone, cahaya berhenti, tapi alarm tetap berbunyi."
+            "value" : "Biarkan aplikasi terbuka untuk cahayanya. Alarm tetap berbunyi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tieni Sunrise aperta. Se esci dall'app o blocchi l'iPhone, la luce si ferma, ma la sveglia suona comunque."
+            "value" : "Tieni l'app aperta per la luce. La sveglia suona comunque."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunriseを開いたままにしてください。アプリを離れたりiPhoneをロックしたりするとライトは止まりますが、アラームは鳴ります。"
+            "value" : "ライトのためにアプリを開いたままに。アラームはどちらでも鳴ります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise를 열어 두세요. 앱을 나가거나 iPhone을 잠그면 조명은 멈추지만 알람은 울려요."
+            "value" : "빛을 위해 앱을 열어 두세요. 알람은 어떤 경우에도 울립니다."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biarkan Sunrise terbuka. Jika anda keluar dari apl atau mengunci iPhone, cahaya berhenti, tetapi penggera tetap berbunyi."
+            "value" : "Biarkan apl terbuka untuk cahaya. Penggera tetap berbunyi."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hold Sunrise åpen. Går du ut av appen eller låser iPhone, stopper lyset, men alarmen ringer likevel."
+            "value" : "Ha appen åpen for lyset. Alarmen ringer uansett."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Houd Sunrise open. Verlaat je de app of vergrendel je de iPhone, dan stopt het licht, maar het alarm gaat nog steeds af."
+            "value" : "Houd de app open voor het licht. De wekker gaat hoe dan ook af."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nie zamykaj Sunrise. Gdy wyjdziesz z aplikacji lub zablokujesz iPhone'a, światło się zatrzyma, ale alarm i tak zadzwoni."
+            "value" : "Zostaw aplikację otwartą dla światła. Budzik i tak zadzwoni."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deixe o Sunrise aberto. Se você sair do app ou bloquear o iPhone, a luz para, mas o alarme toca do mesmo jeito."
+            "value" : "Deixe o app aberto para a luz. O alarme toca de qualquer jeito."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deixe o Sunrise aberto. Se sair da app ou bloquear o iPhone, a luz para, mas o alarme toca na mesma."
+            "value" : "Deixe a app aberta para a luz. O alarme toca de qualquer forma."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ține Sunrise deschisă. Dacă ieși din aplicație sau blochezi iPhone-ul, lumina se oprește, dar alarma sună oricum."
+            "value" : "Lasă aplicația deschisă pentru lumină. Alarma sună oricum."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не закрывайте Sunrise. Если выйти из приложения или заблокировать iPhone, свет остановится, но будильник всё равно зазвонит."
+            "value" : "Оставьте приложение открытым для света. Будильник прозвонит в любом случае."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nechaj Sunrise otvorený. Keď aplikáciu opustíš alebo zamkneš iPhone, svetlo sa zastaví, ale budík zazvoní aj tak."
+            "value" : "Nechajte aplikáciu otvorenú kvôli svetlu. Budík zazvoní tak či tak."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Håll Sunrise öppen. Om du lämnar appen eller låser iPhone stannar ljuset, men larmet ringer ändå."
+            "value" : "Ha appen öppen för ljuset. Larmet ringer ändå."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด Sunrise ค้างไว้ ถ้าออกจากแอปหรือล็อก iPhone แสงจะหยุด แต่นาฬิกาปลุกยังดัง"
+            "value" : "เปิดแอปไว้เพื่อแสงไฟ นาฬิกาปลุกจะดังอยู่แล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise'ı açık tut. Uygulamadan çıkarsan veya iPhone'u kilitlersen ışık durur ama alarm yine çalar."
+            "value" : "Işık için uygulamayı açık tut. Alarm her durumda çalar."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не закривайте Sunrise. Якщо вийти із застосунку чи заблокувати iPhone, світло зупиниться, але будильник однаково задзвонить."
+            "value" : "Залиште застосунок відкритим для світла. Будильник продзвенить у будь-якому разі."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy để Sunrise mở. Nếu bạn rời ứng dụng hoặc khóa iPhone, ánh sáng sẽ dừng, nhưng báo thức vẫn reo."
+            "value" : "Để ứng dụng mở để có ánh sáng. Báo thức vẫn reo dù thế nào."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请保持 Sunrise 打开。离开应用或锁定 iPhone 后光照会停止，但闹钟仍会响。"
+            "value" : "灯光需要保持 App 打开。闹钟无论如何都会响。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請保持 Sunrise 開啟。離開 App 或鎖定 iPhone 後光照會停止，但鬧鐘仍會響。"
+            "value" : "燈光需要保持 App 開啟。鬧鐘無論如何都會響。"
           }
         }
       }
@@ -15467,205 +15455,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "وصّل الـ iPhone بالشاحن لتبقى الشاشة مضاءة طوال الليل."
+            "value" : "صِل هاتفك بالشاحن لتبقى الشاشة مضاءة."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Connecta l'iPhone al carregador perquè la pantalla es quedi encesa tota la nit."
+            "value" : "Connecta el mòbil al carregador perquè la pantalla es quedi encesa."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Připoj iPhone k nabíječce, aby obrazovka mohla svítit celou noc."
+            "value" : "Připojte telefon k nabíječce, aby displej zůstal zapnutý."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sæt din iPhone til opladning, så skærmen kan være tændt hele natten."
+            "value" : "Sæt telefonen til opladning, så skærmen forbliver tændt."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schließ dein iPhone ans Ladegerät an, damit der Bildschirm die ganze Nacht anbleiben kann."
+            "value" : "Häng dein Handy ans Ladegerät, damit der Bildschirm an bleibt."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σύνδεσε το iPhone στον φορτιστή για να μείνει η οθόνη αναμμένη όλη τη νύχτα."
+            "value" : "Βάλε το κινητό στον φορτιστή για να μένει αναμμένη η οθόνη."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Plug in your iPhone so the screen can stay on all night."
+            "value" : "Plug in your phone so the screen stays on."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conecta el iPhone al cargador para que la pantalla siga encendida toda la noche."
+            "value" : "Conecta el móvil al cargador para que la pantalla siga encendida."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kytke iPhone laturiin, jotta näyttö voi pysyä päällä koko yön."
+            "value" : "Laita puhelin lataukseen, jotta näyttö pysyy päällä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Branche ton iPhone pour que l'écran reste allumé toute la nuit."
+            "value" : "Branchez votre téléphone pour que l'écran reste allumé."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "חברו את ה-iPhone למטען כדי שהמסך יוכל להישאר דולק כל הלילה."
+            "value" : "חברו את הטלפון למטען כדי שהמסך יישאר דלוק."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhone को चार्जर से लगाएँ ताकि स्क्रीन पूरी रात चालू रह सके।"
+            "value" : "स्क्रीन चालू रहे, इसके लिए फ़ोन को चार्जर पर लगाएँ।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spoji iPhone na punjač da zaslon može ostati upaljen cijelu noć."
+            "value" : "Stavite mobitel na punjač da zaslon ostane upaljen."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tedd töltőre az iPhone-t, hogy a képernyő egész éjjel bekapcsolva maradhasson."
+            "value" : "Tedd töltőre a telefont, hogy a kijelző bekapcsolva maradjon."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sambungkan iPhone ke pengisi daya agar layar bisa menyala sepanjang malam."
+            "value" : "Colokkan ponsel ke pengisi daya agar layar tetap menyala."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collega l'iPhone al caricatore così lo schermo può restare acceso tutta la notte."
+            "value" : "Metti il telefono in carica perché lo schermo resti acceso."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "画面を一晩中つけておけるよう、iPhoneを充電器につないでください。"
+            "value" : "画面がつき続けるよう、スマホを充電器につないでください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "화면이 밤새 켜져 있을 수 있도록 iPhone을 충전기에 연결하세요."
+            "value" : "화면이 켜져 있도록 휴대폰을 충전기에 연결하세요."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cas iPhone anda supaya skrin boleh kekal menyala sepanjang malam."
+            "value" : "Cas telefon anda supaya skrin kekal menyala."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koble iPhone til lader så skjermen kan være på hele natten."
+            "value" : "Sett telefonen på lading så skjermen forblir på."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sluit je iPhone aan op de lader zodat het scherm de hele nacht aan kan blijven."
+            "value" : "Sluit je telefoon aan zodat het scherm aan blijft."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podłącz iPhone'a do ładowarki, żeby ekran mógł świecić całą noc."
+            "value" : "Podłącz telefon do ładowarki, by ekran pozostał włączony."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Coloque o iPhone no carregador para a tela poder ficar ligada a noite toda."
+            "value" : "Coloque o celular no carregador para a tela ficar ligada."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ligue o iPhone ao carregador para o ecrã poder ficar ligado a noite toda."
+            "value" : "Ligue o telemóvel ao carregador para o ecrã ficar ligado."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pune iPhone-ul la încărcat ca ecranul să poată rămâne aprins toată noaptea."
+            "value" : "Pune telefonul la încărcat ca ecranul să rămână aprins."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поставьте iPhone на зарядку, чтобы экран мог работать всю ночь."
+            "value" : "Поставьте телефон на зарядку, чтобы экран оставался включённым."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pripoj iPhone k nabíjačke, aby obrazovka mohla svietiť celú noc."
+            "value" : "Pripojte telefón k nabíjačke, aby displej zostal zapnutý."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sätt iPhone på laddning så att skärmen kan vara på hela natten."
+            "value" : "Sätt telefonen på laddning så att skärmen förblir på."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เสียบชาร์จ iPhone เพื่อให้หน้าจอเปิดได้ตลอดคืน"
+            "value" : "เสียบชาร์จโทรศัพท์ไว้เพื่อให้หน้าจอเปิดอยู่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekranın bütün gece açık kalabilmesi için iPhone'u şarja tak."
+            "value" : "Ekran açık kalsın diye telefonunu şarja tak."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поставте iPhone на зарядку, щоб екран міг світитися всю ніч."
+            "value" : "Поставте телефон на зарядку, щоб екран залишався увімкненим."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy cắm sạc iPhone để màn hình có thể sáng suốt đêm."
+            "value" : "Cắm sạc điện thoại để màn hình luôn sáng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请给 iPhone 接上充电器，屏幕才能整夜保持亮起。"
+            "value" : "给手机接上充电器，屏幕就会一直亮着。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請將 iPhone 接上充電器，螢幕才能整夜保持亮起。"
+            "value" : "幫手機接上充電器，螢幕就會一直亮著。"
           }
         }
       }
@@ -17126,18 +17114,10 @@
         }
       }
     },
-    "Date" : {
-
-    },
-    "End" : {
-
-    },
-    "Goal" : {
-
-    },
-    "Hours" : {
-
-    },
+    "Date" : {},
+    "End" : {},
+    "Goal" : {},
+    "Hours" : {},
     "insight_improve_efficiency" : {
       "localizations" : {
         "ar" : {
@@ -19426,9 +19406,7 @@
         }
       }
     },
-    "OK" : {
-
-    },
+    "OK" : {},
     "onboarding_continue" : {
       "localizations" : {
         "ar" : {
@@ -20890,9 +20868,7 @@
         }
       }
     },
-    "Opens Soninho and starts tracking your sleep night." : {
-
-    },
+    "Opens Soninho and starts tracking your sleep night." : {},
     "paywall_annual_period" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -43212,15 +43188,9 @@
         }
       }
     },
-    "Stage" : {
-
-    },
-    "Start" : {
-
-    },
-    "Start sleep night" : {
-
-    },
+    "Stage" : {},
+    "Start" : {},
+    "Start sleep night" : {},
     "stats_average_quality" : {
       "localizations" : {
         "ar" : {
@@ -50294,9 +50264,7 @@
         }
       }
     },
-    "Stop alarm" : {
-
-    },
+    "Stop alarm" : {},
     "sunrise_light_edit_description" : {
       "localizations" : {
         "ar" : {
@@ -53005,9 +52973,7 @@
         }
       }
     },
-    "tip_category_%@" : {
-
-    },
+    "tip_category_%@" : {},
     "tip_category_environment" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -81179,6 +81145,424 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "放在床頭櫃上時，iPhone 感覺不到你的動作，因此今晚的睡眠資料會標示為有限。"
+          }
+        }
+      }
+    },
+    "bedside_keep_phone_close" : {
+      "comment" : "Bedside light tip: keep the phone close for a better analysis",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your phone as close to you as you can for a better sleep analysis."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deixe o celular o mais perto de você para uma análise de sono melhor."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deixe o telemóvel o mais perto de si para uma análise de sono melhor."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deja el móvil lo más cerca de ti posible para un mejor análisis del sueño."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gardez votre téléphone au plus près de vous pour une meilleure analyse du sommeil."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leg dein Handy möglichst nah zu dir, für eine bessere Schlafanalyse."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tieni il telefono il più vicino possibile a te per un'analisi del sonno migliore."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houd je telefoon zo dicht mogelijk bij je voor een betere slaapanalyse."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ha telefonen så nära dig som möjligt för en bättre sömnanalys."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold telefonen så tæt på dig som muligt for en bedre søvnanalyse."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ha telefonen så nær deg som mulig for en bedre søvnanalyse."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pidä puhelin mahdollisimman lähellä itseäsi, niin saat paremman unianalyysin."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trzymaj telefon jak najbliżej siebie, by analiza snu była lepsza."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mějte telefon co nejblíž u sebe pro lepší analýzu spánku."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Majte telefón čo najbližšie pri sebe pre lepšiu analýzu spánku."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd a telefont minél közelebb magadhoz a jobb alváselemzésért."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține telefonul cât mai aproape de tine pentru o analiză mai bună a somnului."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Držite mobitel što bliže sebi za bolju analizu sna."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κράτα το κινητό όσο πιο κοντά σου γίνεται για καλύτερη ανάλυση ύπνου."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha iyi bir uyku analizi için telefonunu olabildiğince yakınında tut."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Держите телефон как можно ближе к себе — так анализ сна будет точнее."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тримайте телефон якомога ближче до себе — так аналіз сну буде точнішим."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضع هاتفك أقرب ما يمكن منك للحصول على تحليل نوم أفضل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השאירו את הטלפון כמה שיותר קרוב אליכם לניתוח שינה טוב יותר."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "बेहतर नींद विश्लेषण के लिए फ़ोन को जितना हो सके अपने पास रखें।"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางโทรศัพท์ให้ใกล้ตัวคุณที่สุดเพื่อการวิเคราะห์การนอนที่ดีขึ้น"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để điện thoại càng gần bạn càng tốt để phân tích giấc ngủ chính xác hơn."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letakkan ponsel sedekat mungkin dengan Anda untuk analisis tidur yang lebih baik."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letakkan telefon sedekat mungkin dengan anda untuk analisis tidur yang lebih baik."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "より良い睡眠分析のために、スマホをできるだけ近くに置いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 정확한 수면 분석을 위해 휴대폰을 최대한 가까이 두세요."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把手机尽量放在离你近的地方，睡眠分析会更准确。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把手機盡量放在離你近的地方，睡眠分析會更準確。"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deixa el mòbil tan a prop teu com puguis per a una millor anàlisi del son."
+          }
+        }
+      }
+    },
+    "bedside_back" : {
+      "comment" : "Bedside light screen: leave the screen (turns the light off)",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltar"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltar"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retour"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indietro"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terug"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilbage"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilbake"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Takaisin"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wróć"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zpět"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Späť"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vissza"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Înapoi"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Natrag"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πίσω"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geri"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назад"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назад"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رجوع"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חזרה"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "वापस"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กลับ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quay lại"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kembali"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kembali"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "戻る"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "뒤로"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tornar"
           }
         }
       }

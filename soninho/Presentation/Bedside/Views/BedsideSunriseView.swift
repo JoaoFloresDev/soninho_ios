@@ -73,7 +73,11 @@ struct BedsideSunriseView: View {
 
                 Spacer(minLength: AppSpacing.xl)
 
-                infoCard
+                // Tips only while waiting: once the sunrise starts the
+                // screen is just the light, the clock and the way out.
+                if viewModel.isWaiting {
+                    infoCard
+                }
                 exitButton
             }
             .padding(.horizontal, AppSpacing.screenHorizontal)
@@ -130,11 +134,8 @@ struct BedsideSunriseView: View {
                     ? String(localized: "bedside_charging")
                     : String(localized: "bedside_plug_in")
             )
-            if let minutes = viewModel.soundRampMinutes {
-                infoRow(icon: "speaker.wave.2", text: String(localized: "bedside_sound_note \(minutes)"))
-            }
             infoRow(icon: "iphone", text: String(localized: "bedside_keep_open"))
-            infoRow(icon: "waveform.path", text: String(localized: "bedside_stats_note_readings"))
+            infoRow(icon: "bed.double", text: String(localized: "bedside_keep_phone_close"))
         }
         .padding(AppSpacing.md)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -162,7 +163,7 @@ struct BedsideSunriseView: View {
         Button {
             viewModel.stop()
         } label: {
-            Text(String(localized: "bedside_exit"))
+            Text(String(localized: "bedside_back"))
                 .font(AppFonts.headline())
                 .foregroundStyle(foreground)
                 .multilineTextAlignment(.center)
@@ -176,6 +177,6 @@ struct BedsideSunriseView: View {
                 .stroke(foreground.opacity(0.4), lineWidth: 1)
         )
         .accessibilityIdentifier("bedside.exit")
-        .accessibilityLabel(String(localized: "bedside_exit"))
+        .accessibilityLabel(String(localized: "bedside_back"))
     }
 }

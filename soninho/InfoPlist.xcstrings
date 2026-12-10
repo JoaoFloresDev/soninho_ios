@@ -634,205 +634,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستمع Sunrise إلى أصوات مثل الشخير أثناء نومك لتقدير ليلتك. يتم تحليل الصوت على الـ iPhone ولا يُسجَّل أبدًا."
+            "value" : "نستمع إلى أصوات مثل الشخير أثناء نومك لتقدير ليلتك. يُحلَّل الصوت على هاتفك ولا يُسجَّل أبدًا."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise escolta sons com els roncs mentre dorms per estimar la teva nit. El so s'analitza al teu iPhone i mai no es grava."
+            "value" : "Escoltem sons com els roncs mentre dorms per estimar la teva nit. El so s'analitza al mòbil i mai no es grava."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise během spánku poslouchá zvuky jako chrápání, aby odhadl tvou noc. Zvuk se analyzuje v tvém iPhonu a nikdy se nenahrává."
+            "value" : "Posloucháme zvuky jako chrápání, zatímco spíte, abychom odhadli vaši noc. Zvuk se analyzuje v telefonu a nikdy se nenahrává."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise lytter efter lyde som snorken, mens du sover, for at anslå din nat. Lyden analyseres på din iPhone og optages aldrig."
+            "value" : "Vi lytter efter lyde som snorken, mens du sover, for at vurdere din nat. Lyden analyseres på telefonen og optages aldrig."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise hört im Schlaf auf Geräusche wie Schnarchen, um deine Nacht zu schätzen. Der Ton wird auf deinem iPhone analysiert und nie aufgenommen."
+            "value" : "Wir hören auf Geräusche wie Schnarchen, während du schläfst, um deine Nacht einzuschätzen. Der Ton wird auf deinem Handy analysiert und nie aufgenommen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Sunrise ακούει ήχους όπως το ροχαλητό ενώ κοιμάσαι, για να εκτιμήσει τη νύχτα σου. Ο ήχος αναλύεται στο iPhone σου και δεν καταγράφεται ποτέ."
+            "value" : "Ακούμε ήχους όπως το ροχαλητό ενώ κοιμάσαι για να εκτιμήσουμε τη νύχτα σου. Ο ήχος αναλύεται στο κινητό σου και δεν ηχογραφείται ποτέ."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise listens for sounds like snoring while you sleep to estimate your night. Sound is analyzed on your iPhone and never recorded."
+            "value" : "We listen for sounds like snoring while you sleep to estimate your night. Sound is analyzed on your phone and never recorded."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise escucha sonidos como los ronquidos mientras duermes para estimar tu noche. El sonido se analiza en tu iPhone y nunca se graba."
+            "value" : "Escuchamos sonidos como los ronquidos mientras duermes para estimar tu noche. El sonido se analiza en tu móvil y nunca se graba."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise kuuntelee unen aikana ääniä, kuten kuorsausta, arvioidakseen yösi. Ääni analysoidaan iPhonessasi eikä sitä koskaan tallenneta."
+            "value" : "Kuuntelemme ääniä, kuten kuorsausta, nukkuessasi arvioidaksemme yösi. Ääni analysoidaan puhelimessasi eikä sitä koskaan tallenneta."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise écoute les sons comme les ronflements pendant ton sommeil pour estimer ta nuit. Le son est analysé sur ton iPhone et n'est jamais enregistré."
+            "value" : "Nous écoutons les sons comme le ronflement pendant votre sommeil pour estimer votre nuit. Le son est analysé sur votre téléphone et jamais enregistré."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise מקשיב לקולות כמו נחירות בזמן שאתם ישנים כדי להעריך את הלילה שלכם. הקול מנותח ב-iPhone שלכם ולעולם לא מוקלט."
+            "value" : "אנחנו מאזינים לקולות כמו נחירות בזמן השינה כדי להעריך את הלילה שלכם. הקול מנותח בטלפון ולעולם לא מוקלט."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "आपकी रात का अनुमान लगाने के लिए Sunrise सोते समय खर्राटों जैसी आवाज़ें सुनता है। आवाज़ का विश्लेषण आपके iPhone पर होता है और इसे कभी रिकॉर्ड नहीं किया जाता।"
+            "value" : "आपकी रात का अनुमान लगाने के लिए हम सोते समय खर्राटों जैसी आवाज़ें सुनते हैं। आवाज़ का विश्लेषण आपके फ़ोन पर होता है और उसे कभी रिकॉर्ड नहीं किया जाता।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise tijekom spavanja osluškuje zvukove poput hrkanja kako bi procijenio tvoju noć. Zvuk se analizira na tvom iPhoneu i nikad se ne snima."
+            "value" : "Slušamo zvukove poput hrkanja dok spavate kako bismo procijenili vašu noć. Zvuk se analizira na mobitelu i nikad se ne snima."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Sunrise alvás közben figyeli a hangokat, például a horkolást, hogy megbecsülje az éjszakádat. A hangot az iPhone-od elemzi, és soha nem rögzíti."
+            "value" : "Alvás közben hangokat, például horkolást figyelünk, hogy megbecsüljük az éjszakádat. A hangot a telefonod elemzi, és soha nem rögzítjük."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise mendengarkan suara seperti dengkuran saat kamu tidur untuk memperkirakan malammu. Suara dianalisis di iPhone-mu dan tidak pernah direkam."
+            "value" : "Kami mendengarkan suara seperti dengkuran saat Anda tidur untuk memperkirakan malam Anda. Suara dianalisis di ponsel dan tidak pernah direkam."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise ascolta suoni come il russare mentre dormi per stimare la tua notte. Il suono viene analizzato sul tuo iPhone e non viene mai registrato."
+            "value" : "Ascoltiamo suoni come il russare mentre dormi per stimare la tua notte. L'audio viene analizzato sul telefono e mai registrato."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunriseは睡眠中にいびきなどの音を聞き取り、夜の睡眠を推定します。音はiPhone上で分析され、録音されることはありません。"
+            "value" : "睡眠中のいびきなどの音を聞き取り、夜の睡眠を推定します。音はスマホ上で分析され、録音されることはありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise는 잠자는 동안 코골이 같은 소리를 듣고 밤 수면을 추정해요. 소리는 iPhone에서 분석되며 절대 녹음되지 않아요."
+            "value" : "수면 중 코골이 같은 소리를 듣고 밤을 추정합니다. 소리는 휴대폰에서 분석되며 절대 녹음되지 않습니다."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise mendengar bunyi seperti dengkuran semasa anda tidur untuk menganggar malam anda. Bunyi dianalisis pada iPhone anda dan tidak pernah dirakam."
+            "value" : "Kami mendengar bunyi seperti dengkuran semasa anda tidur untuk menganggar malam anda. Bunyi dianalisis pada telefon dan tidak pernah dirakam."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise lytter etter lyder som snorking mens du sover, for å anslå natten din. Lyden analyseres på iPhone og blir aldri tatt opp."
+            "value" : "Vi lytter etter lyder som snorking mens du sover for å anslå natten din. Lyden analyseres på telefonen og tas aldri opp."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise luistert tijdens je slaap naar geluiden zoals snurken om je nacht in te schatten. Het geluid wordt op je iPhone geanalyseerd en nooit opgenomen."
+            "value" : "We luisteren naar geluiden zoals snurken terwijl je slaapt om je nacht in te schatten. Geluid wordt op je telefoon geanalyseerd en nooit opgenomen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise nasłuchuje dźwięków, np. chrapania, podczas snu, aby oszacować Twoją noc. Dźwięk jest analizowany na iPhonie i nigdy nie jest nagrywany."
+            "value" : "Nasłuchujemy dźwięków, takich jak chrapanie, gdy śpisz, by ocenić Twoją noc. Dźwięk jest analizowany na telefonie i nigdy nie jest nagrywany."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Sunrise ouve sons como o ronco enquanto você dorme para estimar sua noite. O som é analisado no seu iPhone e nunca é gravado."
+            "value" : "Ouvimos sons como o ronco enquanto você dorme para estimar sua noite. O som é analisado no seu celular e nunca é gravado."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Sunrise ouve sons como o ressonar enquanto dorme para estimar a sua noite. O som é analisado no seu iPhone e nunca é gravado."
+            "value" : "Ouvimos sons como o ressonar enquanto dorme para estimar a sua noite. O som é analisado no seu telemóvel e nunca é gravado."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise ascultă sunete precum sforăitul cât dormi, pentru a-ți estima noaptea. Sunetul e analizat pe iPhone-ul tău și nu e înregistrat niciodată."
+            "value" : "Ascultăm sunete precum sforăitul cât dormi pentru a-ți estima noaptea. Sunetul este analizat pe telefon și nu este înregistrat niciodată."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise слушает звуки вроде храпа, пока вы спите, чтобы оценить вашу ночь. Звук анализируется на вашем iPhone и никогда не записывается."
+            "value" : "Мы слушаем звуки вроде храпа, пока вы спите, чтобы оценить вашу ночь. Звук анализируется на телефоне и никогда не записывается."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise počas spánku počúva zvuky ako chrápanie, aby odhadol tvoju noc. Zvuk sa analyzuje v tvojom iPhone a nikdy sa nenahráva."
+            "value" : "Počúvame zvuky ako chrápanie, kým spíte, aby sme odhadli vašu noc. Zvuk sa analyzuje v telefóne a nikdy sa nenahráva."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise lyssnar efter ljud som snarkning medan du sover för att uppskatta din natt. Ljudet analyseras på din iPhone och spelas aldrig in."
+            "value" : "Vi lyssnar efter ljud som snarkning medan du sover för att uppskatta din natt. Ljudet analyseras på telefonen och spelas aldrig in."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise ฟังเสียงต่างๆ เช่น เสียงกรน ขณะที่คุณนอน เพื่อประมาณการนอนของคุณ เสียงจะถูกวิเคราะห์บน iPhone ของคุณและไม่ถูกบันทึกไว้"
+            "value" : "เราฟังเสียง เช่น เสียงกรน ขณะคุณนอนเพื่อประเมินคืนของคุณ เสียงจะถูกวิเคราะห์ในโทรศัพท์และไม่ถูกบันทึกไว้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise, gecen hakkında tahmin yapmak için uyurken horlama gibi sesleri dinler. Ses iPhone'unda analiz edilir ve asla kaydedilmez."
+            "value" : "Gecenizi tahmin etmek için uyurken horlama gibi sesleri dinleriz. Ses telefonunuzda analiz edilir ve asla kaydedilmez."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise слухає звуки на кшталт хропіння, поки ви спите, щоб оцінити вашу ніч. Звук аналізується на вашому iPhone і ніколи не записується."
+            "value" : "Ми слухаємо звуки на кшталт хропіння, поки ви спите, щоб оцінити вашу ніч. Звук аналізується на телефоні й ніколи не записується."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise lắng nghe các âm thanh như tiếng ngáy khi bạn ngủ để ước tính đêm của bạn. Âm thanh được phân tích trên iPhone của bạn và không bao giờ được ghi lại."
+            "value" : "Chúng tôi nghe các âm thanh như tiếng ngáy khi bạn ngủ để ước tính đêm của bạn. Âm thanh được phân tích trên điện thoại và không bao giờ được ghi lại."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise 会在你睡觉时聆听打鼾等声音，以估算你的夜间睡眠。声音在你的 iPhone 上分析，绝不会被录制。"
+            "value" : "我们会在你睡觉时聆听打鼾等声音来估算你的夜晚。声音只在手机上分析，从不录音。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise 會在你睡覺時聆聽打鼾等聲音，以估算你的夜間睡眠。聲音在你的 iPhone 上分析，絕不會被錄製。"
+            "value" : "我們會在你睡覺時聆聽打鼾等聲音來估算你的夜晚。聲音只在手機上分析，從不錄音。"
           }
         }
       }
@@ -843,205 +843,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستخدم Sunrise حركتك في السرير لتقدير نومك وتحديد توقيت المنبه الذكي."
+            "value" : "نستخدم حركتك في السرير لتقدير نومك وضبط توقيت المنبه الذكي."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise fa servir els teus moviments al llit per estimar el teu son i triar el moment de l'alarma intel·ligent."
+            "value" : "Fem servir els teus moviments al llit per estimar el son i ajustar l'alarma intel·ligent."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise používá tvé pohyby v posteli k odhadu spánku a k načasování chytrého budíku."
+            "value" : "Vaše pohyby v posteli používáme k odhadu spánku a načasování chytrého budíku."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise bruger dine bevægelser i sengen til at anslå din søvn og time den smarte alarm."
+            "value" : "Vi bruger dine bevægelser i sengen til at vurdere din søvn og time den smarte alarm."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise nutzt deine Bewegungen im Bett, um deinen Schlaf zu schätzen und den smarten Alarm zu timen."
+            "value" : "Wir nutzen deine Bewegungen im Bett, um deinen Schlaf einzuschätzen und den smarten Wecker zu timen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Sunrise χρησιμοποιεί τις κινήσεις σου στο κρεβάτι για να εκτιμήσει τον ύπνο σου και να συγχρονίσει το έξυπνο ξυπνητήρι."
+            "value" : "Χρησιμοποιούμε τις κινήσεις σου στο κρεβάτι για να εκτιμήσουμε τον ύπνο σου και να συγχρονίσουμε το έξυπνο ξυπνητήρι."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise uses your movement in bed to estimate your sleep and to time the smart alarm."
+            "value" : "We use your movement in bed to estimate your sleep and to time the smart alarm."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise usa tus movimientos en la cama para estimar tu sueño y elegir el momento de la alarma inteligente."
+            "value" : "Usamos tus movimientos en la cama para estimar tu sueño y ajustar la alarma inteligente."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise käyttää liikkeitäsi sängyssä arvioidakseen untasi ja ajoittaakseen älyherätyksen."
+            "value" : "Käytämme liikkeitäsi sängyssä arvioidaksemme untasi ja ajoittaaksemme älyherätyksen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise utilise tes mouvements dans le lit pour estimer ton sommeil et choisir le moment de l'alarme intelligente."
+            "value" : "Nous utilisons vos mouvements au lit pour estimer votre sommeil et caler l'alarme intelligente."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise משתמש בתנועות שלכם במיטה כדי להעריך את השינה שלכם ולתזמן את השעון המעורר החכם."
+            "value" : "אנחנו משתמשים בתנועות שלכם במיטה כדי להעריך את השינה ולתזמן את השעון המעורר החכם."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise बिस्तर पर आपकी हलचल से आपकी नींद का अनुमान लगाता है और स्मार्ट अलार्म का समय तय करता है।"
+            "value" : "आपकी नींद का अनुमान लगाने और स्मार्ट अलार्म का समय तय करने के लिए हम बिस्तर पर आपकी हलचल का उपयोग करते हैं।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise koristi tvoje pokrete u krevetu kako bi procijenio tvoj san i odredio trenutak pametnog alarma."
+            "value" : "Vaše pokrete u krevetu koristimo za procjenu sna i tempiranje pametnog alarma."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Sunrise az ágyban végzett mozgásod alapján becsüli az alvásodat, és ehhez igazítja az okos ébresztő időzítését."
+            "value" : "Az ágyban tett mozdulataidból becsüljük az alvásodat és időzítjük az okos ébresztőt."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise menggunakan gerakanmu di tempat tidur untuk memperkirakan tidurmu dan menentukan waktu alarm pintar."
+            "value" : "Kami menggunakan gerakan Anda di tempat tidur untuk memperkirakan tidur dan mengatur waktu alarm pintar."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise usa i tuoi movimenti nel letto per stimare il sonno e scegliere il momento della sveglia intelligente."
+            "value" : "Usiamo i tuoi movimenti a letto per stimare il sonno e regolare la sveglia intelligente."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunriseはベッドでの体の動きを使って睡眠を推定し、スマートアラームのタイミングを決めます。"
+            "value" : "ベッドでの動きから睡眠を推定し、スマートアラームのタイミングを合わせます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise는 침대에서의 움직임으로 수면을 추정하고 스마트 알람이 울릴 시점을 정해요."
+            "value" : "침대에서의 움직임으로 수면을 추정하고 스마트 알람 시간을 맞춥니다."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise menggunakan pergerakan anda di atas katil untuk menganggar tidur anda dan menentukan masa penggera pintar."
+            "value" : "Kami menggunakan pergerakan anda di atas katil untuk menganggar tidur dan menetapkan masa penggera pintar."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise bruker bevegelsene dine i sengen til å anslå søvnen din og tilpasse tidspunktet for den smarte alarmen."
+            "value" : "Vi bruker bevegelsene dine i sengen til å anslå søvnen og tidsstyre den smarte alarmen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise gebruikt je bewegingen in bed om je slaap in te schatten en de slimme wekker op het juiste moment te laten afgaan."
+            "value" : "We gebruiken je bewegingen in bed om je slaap in te schatten en de slimme wekker te timen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise wykorzystuje Twoje ruchy w łóżku, aby oszacować sen i dobrać moment inteligentnego alarmu."
+            "value" : "Korzystamy z Twoich ruchów w łóżku, by ocenić sen i dobrać moment inteligentnego budzika."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Sunrise usa seus movimentos na cama para estimar seu sono e acertar o momento do alarme inteligente."
+            "value" : "Usamos seus movimentos na cama para estimar seu sono e acertar o momento do alarme inteligente."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Sunrise usa os seus movimentos na cama para estimar o seu sono e acertar o momento do alarme inteligente."
+            "value" : "Usamos os seus movimentos na cama para estimar o seu sono e acertar o momento do alarme inteligente."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise folosește mișcările tale în pat pentru a-ți estima somnul și a alege momentul alarmei inteligente."
+            "value" : "Folosim mișcările tale din pat pentru a-ți estima somnul și a potrivi alarma inteligentă."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise использует ваши движения в кровати, чтобы оценить сон и выбрать момент для умного будильника."
+            "value" : "Мы используем ваши движения в кровати, чтобы оценить сон и выбрать момент для умного будильника."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise používa tvoje pohyby v posteli na odhad spánku a načasovanie inteligentného budíka."
+            "value" : "Vaše pohyby v posteli používame na odhad spánku a načasovanie inteligentného budíka."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise använder dina rörelser i sängen för att uppskatta din sömn och tajma det smarta larmet."
+            "value" : "Vi använder dina rörelser i sängen för att uppskatta sömnen och tajma det smarta larmet."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise ใช้การขยับตัวบนเตียงของคุณเพื่อประมาณการนอนและกำหนดจังหวะของปลุกอัจฉริยะ"
+            "value" : "เราใช้การเคลื่อนไหวของคุณบนเตียงเพื่อประเมินการนอนและตั้งเวลาปลุกอัจฉริยะ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise, uykunu tahmin etmek ve akıllı alarmın zamanlamasını belirlemek için yataktaki hareketlerini kullanır."
+            "value" : "Uykunu tahmin etmek ve akıllı alarmın zamanlamasını ayarlamak için yataktaki hareketlerini kullanırız."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise використовує ваші рухи в ліжку, щоб оцінити сон і вибрати момент для розумного будильника."
+            "value" : "Ми використовуємо ваші рухи в ліжку, щоб оцінити сон і вибрати момент для розумного будильника."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise dùng cử động của bạn trên giường để ước tính giấc ngủ và canh thời điểm cho báo thức thông minh."
+            "value" : "Chúng tôi dùng chuyển động của bạn trên giường để ước tính giấc ngủ và canh giờ cho báo thức thông minh."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise 利用你在床上的动作来估算睡眠，并确定智能闹钟的响铃时机。"
+            "value" : "我们利用你在床上的动作来估算睡眠，并为智能闹钟选择时机。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunrise 利用你在床上的動作來估算睡眠，並決定智慧鬧鐘的響鈴時機。"
+            "value" : "我們利用你在床上的動作來估算睡眠，並為智慧鬧鐘選擇時機。"
           }
         }
       }
