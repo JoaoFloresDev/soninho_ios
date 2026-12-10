@@ -56,11 +56,8 @@ struct SleepTrackerView: View {
                 }
                 Button(String(localized: "tracker_cancel"), role: .cancel) {}
             } message: {
-                // Under the recorder's minimum the night is discarded — saying
-                // "will be saved and analyzed" there was a promise not kept.
-                Text(viewModel.elapsedTime < SleepNightRecorder.minimumDuration
-                     ? String(localized: "tracker_stop_too_short")
-                     : String(localized: "tracker_stop_message"))
+                // Every session is saved, short ones too (João 10/12/2026).
+                Text(String(localized: "tracker_stop_message"))
             }
             .confirmationDialog(
                 String(localized: "tracker_cancel_title"),

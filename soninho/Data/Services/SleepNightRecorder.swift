@@ -14,15 +14,10 @@ import Foundation
 @MainActor
 enum SleepNightRecorder {
 
-    // MARK: - Constants
-    /// Below this the "night" was a mis-tap: no record, no streak, no
-    /// analytics — a 3-second session must not consume a streak day.
-    static let minimumDuration: TimeInterval = 15 * 60
-
     // MARK: - Public Methods
 
     /// Finishes the tracked night if one is running. Returns the record it
-    /// saved, nil when there was nothing to finish or too little to keep.
+    /// saved, nil when there was nothing to finish.
     @discardableResult
     static func finishTrackedNight(endTime: Date = Date()) -> SleepRecord? {
         let defaults = UserDefaults.standard
@@ -39,7 +34,9 @@ enum SleepNightRecorder {
         let monitor = MotionSleepMonitor.shared
         let duration = endTime.timeIntervalSince(startTime)
 
-        guard duration >= minimumDuration else {
+        // Every session that ran is saved and listed, short ones too
+        // (João 10/12/2026); only a clock that went backwards is dropped.
+        guard duration > 0 else {
             monitor.stopMonitoring()
             return nil
         }

@@ -24,6 +24,7 @@ import Foundation
 ///     -WakeTestRampMinutes 1               #   ...gradual sound minutes (default 1)
 ///     -WakeTestBedside 1                   #   ...and open the bedside light through the real path
 ///     -QASleepLightSeed 20                 # one enabled test alarm in 8 h with this light (0 = off)
+///     -SleepTestFinishSessionMinutes 2    # save a session of N minutes that just ended
 ///     -QAOpenTab sleep                     # land on the Sleep tab
 ///     -QATrackingPreview 1                 # tracking screen without motion (simulator has no accelerometer)
 @MainActor
@@ -96,6 +97,17 @@ enum DebugAutomation {
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
                 NotificationCenter.default.post(name: .didRequestSwitchToSleepTab, object: nil)
             }
+        }
+
+        // A session of N minutes that just ended, through the real save path
+        // (the simulator has no accelerometer, so a live session cancels).
+        let shortSession = arguments.double(forKey: "SleepTestFinishSessionMinutes")
+        if shortSession > 0 {
+            let defaults = UserDefaults.standard
+            defaults.set(true, forKey: StorageKeys.isCurrentlyTracking)
+            defaults.set(Date().addingTimeInterval(-shortSession * 60), forKey: StorageKeys.trackingStartTime)
+            let record = SleepNightRecorder.finishTrackedNight()
+            print("[SleepTest] finished \(shortSession) min session saved=\(record != nil)")
         }
 
         if arguments.bool(forKey: "SleepTestStopTracking") {
