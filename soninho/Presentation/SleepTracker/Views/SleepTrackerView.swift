@@ -162,14 +162,15 @@ struct SleepTrackerView: View {
     }
 
     // MARK: - Actions
-    /// One tap starts the night: tracking, and the bedside light when
-    /// tonight's alarm has it on (the light does not depend on tracking).
+    /// Starts the night (tracking only). Permissions are asked first, here,
+    /// on the normal-brightness Sleep tab. The dawn light never opens by
+    /// itself: the user turns it on from the tracking screen (João 10/12/2026).
     private func startNight() {
-        withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-            viewModel.startTracking()
-        }
-        if lightViewModel.isLightOn {
-            _ = BedsideSunriseViewModel.shared.start(source: "sleep_tab")
+        Task { @MainActor in
+            await PermissionPrompt.requestSleepPermissions()
+            withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                viewModel.startTracking()
+            }
         }
     }
 

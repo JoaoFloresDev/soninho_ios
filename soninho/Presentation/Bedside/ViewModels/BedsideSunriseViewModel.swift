@@ -5,7 +5,11 @@
 //  Drives the bedside sunrise light: while the screen is open (iPhone on the
 //  nightstand, charging), it keeps the display awake and dim, then over the
 //  alarm's light minutes raises the screen from black through red and orange
-//  to a warm white, with the brightness, ending at the alarm time.
+//  to a warm white, ending at the alarm time.
+//
+//  Brightness (João 10/12/2026): while waiting the screen brightness is never
+//  touched — the user's own level stays. Only when the sunrise starts does the
+//  screen go to full brightness; the user's level comes back when it ends.
 //
 //  Shared because two places need it: the Sleep tab starts it (with the night,
 //  or from the tracking screen) and the app root draws it (below the ringing overlay, so the alarm screen still lands
@@ -48,6 +52,8 @@ final class BedsideSunriseViewModel: ObservableObject {
     private var timer: AnyCancellable?
     private var cancellables = Set<AnyCancellable>()
     private var userBrightness: Double?
+    /// True once this screen raised the brightness (the sunrise started).
+    private var isBrightnessRaised = false
     private var isForcedFull = false
     private var isSceneActive = true
     private var lastPlanRefresh = Date.distantPast
@@ -88,7 +94,8 @@ final class BedsideSunriseViewModel: ObservableObject {
         guard !isActive, let plan = upcomingPlan() else { return false }
         self.plan = plan
         refreshAlarm(for: plan)
-        userBrightness = ScreenLight.brightness
+        userBrightness = nil
+        isBrightnessRaised = false
         isForcedFull = false
         lastPlanRefresh = Date()
         isActive = true
@@ -115,10 +122,7 @@ final class BedsideSunriseViewModel: ObservableObject {
         WakeRampPlayer.shared.stop()
         ScreenLight.keepAwake(false)
         ScreenLight.setBatteryMonitoring(false)
-        if let userBrightness, isSceneActive {
-            ScreenLight.setBrightness(userBrightness)
-        }
-        userBrightness = nil
+        restoreUserBrightness()
         light = SunriseLightCurve.state(progress: 0)
     }
 
@@ -167,9 +171,7 @@ final class BedsideSunriseViewModel: ObservableObject {
         light = SunriseLightCurve.state(progress: progress)
         isCharging = ScreenLight.isCharging
 
-        if isSceneActive {
-            ScreenLight.setBrightness(light.brightness)
-        }
+        applyBrightness()
 
         if let alarm, !isForcedFull {
             WakeRampPlayer.shared.startIfDue(alarm, alarmDate: plan.alarmDate, now: current, source: "bedside")
@@ -201,6 +203,31 @@ final class BedsideSunriseViewModel: ObservableObject {
         )
     }
 
+    /// Waiting: the user's brightness, untouched. Sunrise: full brightness.
+    /// Never while a system permission prompt is up, and never from behind.
+    private func applyBrightness() {
+        guard isSceneActive, !PermissionPrompt.isPending else { return }
+        if isWaiting {
+            restoreUserBrightness()
+            return
+        }
+        if !isBrightnessRaised {
+            userBrightness = ScreenLight.brightness
+            isBrightnessRaised = true
+        }
+        ScreenLight.setBrightness(SunriseLightCurve.fullBrightness)
+    }
+
+    /// Gives the screen back the level the user had before the sunrise.
+    private func restoreUserBrightness() {
+        defer {
+            userBrightness = nil
+            isBrightnessRaised = false
+        }
+        guard isBrightnessRaised, let userBrightness, isSceneActive else { return }
+        ScreenLight.setBrightness(userBrightness)
+    }
+
     private func refreshAlarm(for plan: BedsideSunrisePlan) {
         alarm = storage.loadAlarms().first { $0.id == plan.alarmId }
         soundRampMinutes = alarm.flatMap { WakeRampCurve.duration(for: $0) }.map { Int($0 / 60) }
@@ -211,7 +238,7 @@ final class BedsideSunriseViewModel: ObservableObject {
     private func logTick(_ current: Date) {
         let second = Calendar.current.component(.second, from: current)
         guard isWaiting ? second == 0 : second % 10 == 0 else { return }
-        print("[Bedside] progress=\(String(format: "%.2f", light.progress)) target=\(String(format: "%.2f", light.brightness)) screen=\(String(format: "%.2f", ScreenLight.brightness)) charging=\(isCharging) ramp=\(WakeRampPlayer.shared.isRamping)")
+        print("[Bedside] progress=\(String(format: "%.2f", light.progress)) raised=\(isBrightnessRaised) screen=\(String(format: "%.2f", ScreenLight.brightness)) charging=\(isCharging) ramp=\(WakeRampPlayer.shared.isRamping)")
     }
 
     /// A smart alarm can ring before the fixed time: the light then goes to
@@ -239,7 +266,8 @@ final class BedsideSunriseViewModel: ObservableObject {
     func debugStart(alarmDate: Date, durationMinutes: Int) {
         guard !isActive else { return }
         plan = BedsideSunrisePlan(alarmId: UUID(), alarmDate: alarmDate, durationMinutes: durationMinutes)
-        userBrightness = ScreenLight.brightness
+        userBrightness = nil
+        isBrightnessRaised = false
         lastPlanRefresh = .distantFuture
         isActive = true
         ScreenLight.keepAwake(true)

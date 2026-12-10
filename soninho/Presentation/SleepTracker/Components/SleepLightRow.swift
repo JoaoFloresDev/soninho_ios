@@ -134,8 +134,8 @@ struct SleepLightRow: View {
 }
 
 // MARK: - Sleep Light Resume Pill
-/// On the tracking screen: tonight's alarm has the light on but the light is
-/// not on screen (closed mid-night, app relaunched, night started by itself).
+/// On the tracking screen: the only way into the dawn light. Shown while
+/// tonight's alarm has the light on and the light is not on screen.
 struct SleepLightResumePill: View {
     // MARK: - Properties
     @ObservedObject private var bedside = BedsideSunriseViewModel.shared
